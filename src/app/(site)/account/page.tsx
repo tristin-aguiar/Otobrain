@@ -3,19 +3,20 @@ import { getSessionProfile } from "@/lib/supabase/server";
 
 async function save(formData: FormData) {
   "use server";
-  const { supabase, user } = await getSessionProfile();
+  const { supabase, user, isAdmin } = await getSessionProfile();
   if (!user) return;
   const raw = String(formData.get("pgy") ?? "");
   const pgy = raw === "" ? null : Number(raw);
   const update: Record<string, unknown> = { display_name: String(formData.get("display_name") || ""), pgy };
+  // Only an admin can set a program (the database enforces this too).
   const program = String(formData.get("program") || "").trim();
-  if (program) update.program = program;
+  if (isAdmin && program) update.program = program;
   await supabase.from("profiles").update(update).eq("id", user.id);
   revalidatePath("/", "layout");
 }
 
 export default async function AccountPage() {
-  const { user, profile } = await getSessionProfile();
+  const { user, profile, isAdmin } = await getSessionProfile();
   return (
     <>
       <header className="stack" style={{ gap: 6 }}>
@@ -29,8 +30,8 @@ export default async function AccountPage() {
         </label>
         <label className="field">
           Program
-          <input name="program" defaultValue={profile?.program ?? ""} placeholder="e.g. MCW Otolaryngology" disabled={!!profile?.program && profile.role !== "admin"} />
-          <span className="hint">Program-only posts are shown based on this. Once set, ask the site admin to change it.</span>
+          <input name="program" defaultValue={profile?.program ?? ""} placeholder="e.g. MCW Otolaryngology" disabled={!isAdmin} />
+          <span className="hint">{isAdmin ? "Program-only posts are shown based on this." : profile?.program ? "Program-only posts are shown based on this. Ask the site admin to change it." : "Ask the site admin to add your program. Program-only posts appear once it is set."}</span>
         </label>
         <label className="field">
           Training level
