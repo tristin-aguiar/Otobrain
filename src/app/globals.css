@@ -44,7 +44,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* Surfaces */
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
 .card h2,.card h3{font-size:15px;font-weight:600}
-.card ul,.card ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted2);line-height:1.45}
+.card ul{list-style-type:disc}
+.card ul,.card ol{margin:0;padding-left:18px;list-style-position:outside;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted2);line-height:1.45}
 .private{background:var(--priv-bg);border:1px solid var(--priv-border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;color:var(--priv);font-size:13px}
 .private textarea{border-color:var(--priv-input)}
 .warn{background:var(--warn-bg);color:var(--warn);border-radius:8px;padding:10px 14px;font-size:13px}
@@ -93,12 +94,22 @@ details.site[open] summary .chev{transform:rotate(90deg)}
 .check input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent)}
 .done-text{color:var(--muted);text-decoration:line-through}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:var(--accent-soft);color:var(--accent-ink)}
+input,textarea{caret-color:var(--accent)}
+a{text-underline-offset:2px}
 
 /* Tables */
 .table-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow-x:auto}
 table.data{width:100%;min-width:620px;border-collapse:collapse;font-size:14px}
 table.data th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:12px 14px;border-bottom:1px solid var(--border)}
 table.data td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.data{font-variant-numeric:tabular-nums}
+@media(min-width:900px){table.data .col-title{min-width:200px}}
+/* Subspecialty is already a filter above the table; drop its column when space is short. */
+@media(max-width:1599px){.hide-md{display:none}}
+table.data th{white-space:nowrap}
+.row-link{font-weight:500;color:var(--accent-ink);text-decoration:none}
+.row-link:hover{text-decoration:underline;text-underline-offset:3px}
 table.data tr:last-child td{border-bottom:0}
 
 /* Progress */

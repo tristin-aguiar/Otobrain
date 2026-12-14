@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Linkify from "@/components/Linkify";
 import Markdown from "@/components/Markdown";
 import Notes from "@/components/Notes";
 import { getSessionProfile } from "@/lib/supabase/server";
@@ -133,7 +134,7 @@ export async function PostView({ slug }: { slug: string }) {
       {p.source && p.category !== "Motivation" && (
         <section className="card" style={{ gap: 6 }}>
           <span className="muted" style={{ fontSize: 12, fontWeight: 600, textTransform: "uppercase", letterSpacing: ".06em" }}>Source</span>
-          <span style={{ fontSize: 14 }}>{p.source}</span>
+          <span style={{ fontSize: 14, overflowWrap: "anywhere" }}><Linkify text={p.source} /></span>
         </section>
       )}
       <Notes itemType="post" itemId={p.id} path={`/this-week/${p.slug}`} label="My notes on this post" placeholder="How this applies to my patients, what to bring up at didactics…" />

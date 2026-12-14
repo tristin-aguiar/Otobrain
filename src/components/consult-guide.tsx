@@ -67,7 +67,7 @@ export async function ConsultGuideEntry({ slug, quick }: { slug: string; quick: 
 
       {has(g.consult_question) && (
         <section style={{ ...box, padding: "14px 20px" }} aria-label="Consult question">
-          <span className="small muted" style={{ fontWeight: 600 }}>1. Consult question</span>
+          <h2 className="muted" style={{ fontSize: 13, fontWeight: 600 }}>1. Consult question</h2>
           <div style={{ marginTop: 6 }}><RichText lines={g.consult_question} size={17} /></div>
         </section>
       )}
