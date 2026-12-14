@@ -12,7 +12,7 @@ Never paste passwords or keys into a chat. They go only into the Supabase and Ve
 4. Open `supabase/migrations/0001_v1_schema.sql` in this repository on GitHub, click **Copy raw file**, paste it into the editor and click **Run**. It should say "Success. No rows returned".
 5. Click **New query** again and do the same with `supabase/migrations/0002_program_lock_and_authors.sql`.
 6. Do the same once more with `supabase/migrations/0003_grant_signed_in_access.sql`. Newer Supabase projects need this so signed-in users can reach the tables.
-   Then run the remaining files in order the same way, `0004` through `0008`. `0008_security_fixes.sql` makes programs admin-set, limits chapter uploads to PDFs under 50 MB, and hides images from unpublished radiology studies.
+   Then run the remaining files in order the same way, `0004` through `0009`. `0008_security_fixes.sql` makes programs admin-set, limits chapter uploads to PDFs under 50 MB, and hides images from unpublished radiology studies; `0009_function_hardening.sql` tidies up database function permissions.
 7. Open **Project Settings** → **API** (may be called **API Keys** or **Data API**). Keep this tab open: you need the **Project URL** and the **anon public** key (newer projects may call it the **publishable** key).
 
 ## 2. Put the site online (Vercel)
