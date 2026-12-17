@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Notes from "@/components/Notes";
+import { ChapterCitedIn } from "@/components/Resources";
 import { ChapterFile, PreReadingChecklist } from "@/components/ChapterTools";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { saveProgress, updateChapter } from "@/lib/curriculum-actions";
@@ -147,6 +148,8 @@ export default async function CurriculumPage({ searchParams }: { searchParams: P
                 <span style={{ fontSize: 13, fontWeight: 600 }}>Chapter file</span>
                 <ChapterFile chapterId={sel.id} userId={user!.id} fileName={selProg?.file_path ?? null} url={fileUrl} />
               </div>
+
+              <ChapterCitedIn chapterId={sel.id} />
 
               <PreReadingChecklist key={sel.id} chapterId={sel.id} items={checklist} initial={selProg?.checklist_done || []} />
 

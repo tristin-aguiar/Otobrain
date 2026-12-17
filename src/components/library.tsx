@@ -4,6 +4,7 @@ import Notes from "@/components/Notes";
 import Checklist from "@/components/Checklist";
 import Linkify from "@/components/Linkify";
 import { ConsultGuideEntry } from "@/components/consult-guide";
+import ResourcesPanel, { resourceCount } from "@/components/Resources";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { SECTIONS, TAG_CLASS, type Field, type Section } from "@/lib/library";
 import { blocksToText, fmtDate, linesToText, qaToText, rowsToText, sectionsToText, type Block, type QA, type Section as Sec } from "@/lib/format";
@@ -281,7 +282,7 @@ function renderField(f: Field, v: any) {
   }
 }
 
-export async function LibraryEntry({ sectionKey, slug, filter, depth }: { sectionKey: string; slug: string; filter?: string; depth?: string }) {
+export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { sectionKey: string; slug: string; filter?: string; depth?: string; tab?: string }) {
   const sec = getSection(sectionKey);
   if (sec.key === "consult-guides") return <ConsultGuideEntry slug={slug} quick={depth === "quick"} />;
   const { supabase, isAdmin, rows, subsites } = await loadIndex(sec);
@@ -295,6 +296,16 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth }: { sectio
   const chips = sec.fields.filter((f) => f.show === "chips" && entry[f.name]);
   const body = sec.fields.filter((f) => !["title", "tag", "chips", "lead", "none"].includes(f.show) && (!f.depth || deep));
   const lead = sec.fields.find((f) => f.show === "lead");
+  const showResources = !!sec.resources && tab === "resources";
+  const resCount = sec.resources ? await resourceCount(sec.resources, entry.id) : 0;
+  const tabHref = (t?: string) => {
+    const p = new URLSearchParams();
+    if (t) p.set("tab", t);
+    if (filter) p.set("f", filter);
+    if (deep && !t) p.set("d", "deep");
+    const s = p.toString();
+    return qBase + (s ? "?" + s : "");
+  };
 
   return (
     <>
@@ -330,11 +341,25 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth }: { sectio
               </div>
             )}
           </header>
-          {body.map((f) => renderField(f, entry[f.name]))}
-          {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
-            <div className="empty">This {sec.noun} has no content yet.</div>
+          {sec.resources && (
+            <nav className="tabs" aria-label="Entry views">
+              <Link href={tabHref()} className={"tab" + (!showResources ? " on" : "")} aria-current={!showResources ? "page" : undefined}>Entry</Link>
+              <Link href={tabHref("resources")} className={"tab" + (showResources ? " on" : "")} aria-current={showResources ? "page" : undefined}>
+                Resources{resCount > 0 && <span className="tab-count">{resCount}</span>}
+              </Link>
+            </nav>
           )}
-          <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
+          {showResources ? (
+            <ResourcesPanel itemType={sec.resources!} itemId={entry.id} path={qBase} />
+          ) : (
+            <>
+              {body.map((f) => renderField(f, entry[f.name]))}
+              {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
+                <div className="empty">This {sec.noun} has no content yet.</div>
+              )}
+              <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
+            </>
+          )}
         </article>
       </div>
     </>
