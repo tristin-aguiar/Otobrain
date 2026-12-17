@@ -175,3 +175,15 @@ table.data tr:last-child td{border-bottom:0}
   .book-cards::-webkit-scrollbar{display:none}
   .book-cards>*{flex:0 0 72%;padding:12px 14px;gap:8px}
 }
+
+/* Entry tabs and the Resources tab */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--border)}
+.tab{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 14px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;font-weight:600;text-decoration:none;color:var(--muted2)}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent)}
+.tab-count{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--chip);color:var(--muted2);font-size:12px}
+.tab.on .tab-count{background:var(--accent-soft);color:var(--accent-ink)}
+.res-item{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 0}
+.res-title{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:600;line-height:1.35;text-decoration:none;color:var(--link)}
+a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
+.res-summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink);min-height:32px;display:flex;align-items:center}

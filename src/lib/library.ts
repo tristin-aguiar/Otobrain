@@ -38,6 +38,7 @@ export type Section = {
   groupBy: { field: string; label: string; options?: string[]; labels?: Record<string, string> };  // options = fixed order; else subsites
   filter?: { field: string; label: string; options: string[] };
   depthToggle?: boolean;
+  resources?: "pathology" | "consult_guide" | "radiology" | "basic_science";  // shows the Resources tab
   fields: Field[];
 };
 
@@ -62,6 +63,7 @@ export const SECTIONS: Record<Section["key"], Section> = {
     titleField: "name",
     groupBy: { field: "subsite_id", label: "Subsite" },
     filter: { field: "subspecialty", label: "Subspecialty", options: SUBSPECIALTIES },
+    resources: "pathology",
     fields: [
       { name: "name", label: "Entity name", type: "text", show: "title", required: true },
       { name: "subsite_id", label: "Anatomical subsite", type: "subsite", show: "tag" },

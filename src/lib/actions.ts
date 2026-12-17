@@ -64,6 +64,11 @@ export async function deleteEntry(sectionKey: Section["key"], id: number) {
   const { supabase, isAdmin } = await getSessionProfile();
   if (!isAdmin) throw new Error("Only the site admin can delete shared content.");
   await supabase.from(sec.table).delete().eq("id", id);
+  // Clear this entry's resource attachments and related-page links.
+  await Promise.all([
+    supabase.from("resource_links").delete().eq("item_type", sec.noteType).eq("item_id", id),
+    supabase.from("library_links").delete().or(`and(from_type.eq.${sec.noteType},from_id.eq.${id}),and(to_type.eq.${sec.noteType},to_id.eq.${id})`),
+  ]);
   revalidatePath(`/${sec.key}`, "layout");
   redirect(`/${sec.key}`);
 }
