@@ -1,0 +1,248 @@
+{
+ "slug": "subglottic-stenosis",
+ "name": "Subglottic stenosis",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.6",
+ "board_yield": "high",
+ "definition": "Narrowing of the airway within the cricoid ring, acquired (mostly after intubation), autoimmune, congenital or idiopathic, causing exertional dyspnea and stridor.",
+ "refs": [
+  {
+   "key": "sp_lts",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554561/",
+   "authors": "Sutton AE, et al",
+   "title": "Laryngotracheal Stenosis",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "sp_sgs",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK563265/",
+   "authors": "Jagpal N, Sommerfeldt J, Shabbir N",
+   "title": "Subglottic Stenosis",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "gelbard2020",
+   "pmid": "31670805",
+   "doi": "10.1001/jamaoto.2019.3022",
+   "authors": "Gelbard A, Anderson C, Berry LD, et al",
+   "title": "Comparative treatment outcomes for patients with idiopathic subglottic stenosis",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2020,
+   "design": "International prospective cohort, 810 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "tierney2023",
+   "pmid": "36939627",
+   "doi": "10.1002/ohn.190",
+   "authors": "Tierney WS, Huang LC, Chen SC, et al",
+   "title": "Comparative treatment outcomes for idiopathic subglottic stenosis: 5-year update",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2023,
+   "design": "Prospective cohort, 487 patients, 5 years",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "manica2013",
+   "pmid": "23378383",
+   "doi": "10.1002/lary.23771",
+   "authors": "Manica D, Schweiger C, Maróstica PJ, et al",
+   "title": "Association between length of intubation and subglottic stenosis in children",
+   "journal": "Laryngoscope",
+   "year": 2013,
+   "design": "Prospective cohort, 142 children",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "leung2007",
+   "pmid": "17316831",
+   "doi": "10.1016/j.ijporl.2007.01.014",
+   "authors": "Leung R, Berkowitz RG",
+   "title": "Incidence of severe acquired subglottic stenosis in newborns",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2007,
+   "design": "Statewide retrospective study, 34 infants",
+   "level": "4"
+  },
+  {
+   "key": "quinn2019",
+   "pmid": "31199488",
+   "doi": "10.1093/rheumatology/kez217",
+   "authors": "Quinn KA, Gelbard A, Sibley C, et al",
+   "title": "Subglottic stenosis and endobronchial disease in granulomatosis with polyangiitis",
+   "journal": "Rheumatology (Oxford)",
+   "year": 2019,
+   "design": "Multicenter cohort, 962 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "delgado2026",
+   "pmid": "41351436",
+   "doi": "10.1002/lary.70300",
+   "authors": "Delgado Rendon E, Saleem N, Weiss N, et al",
+   "title": "In-office steroid injections for idiopathic subglottic stenosis: a systematic review",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Systematic review, 14 studies, 371 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "odell2023",
+   "pmid": "36692123",
+   "doi": "10.1002/lary.30578",
+   "authors": "O'Dell K, Huang V, Acevedo J, et al",
+   "title": "Serial in-office steroid injections for airway stenosis: long-term benefit and cost analysis",
+   "journal": "Laryngoscope",
+   "year": 2023,
+   "design": "Retrospective cohort, 49 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "gyawali2025",
+   "pmid": "40677958",
+   "doi": "10.1002/lio2.70203",
+   "authors": "Gyawali BR, Dutta H, Devkota A, et al",
+   "title": "Comparison of outcomes between primary laryngotracheal reconstruction and partial cricotracheal resection in moderate grade pediatric subglottic stenosis: a systematic review and meta-analysis",
+   "journal": "Laryngoscope Investig Otolaryngol",
+   "year": 2025,
+   "design": "Meta-analysis, 24 studies, 281 children",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "turayeva2026",
+   "pmid": "42362421",
+   "doi": "10.1016/j.jvoice.2026.06.006",
+   "authors": "Turayeva A, Papulova N, Mukhamadiyeva G, et al",
+   "title": "Endoscopic and open surgical therapeutic outcomes of subglottic stenosis: a systematic review",
+   "journal": "J Voice",
+   "year": 2026,
+   "design": "Systematic review, 21 studies, 2,867 patients",
+   "level": "4",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**After intubation (adults):** in about 625,000 ventilated US adults, new laryngeal or tracheal stenosis was diagnosed on readmission within 45 days in 1.98 per 1,000 discharges; ventilation over 96 hours and female sex were more common in those affected [1].",
+    "**After intubation (children):** in 142 children intubated over 24 hours, 11.3% developed subglottic stenosis; each extra 5 days of intubation raised the risk by 50.3% [5]. Severe acquired stenosis needing open surgery occurred in 4.95 per 100,000 live births [6].",
+    "**Idiopathic (iSGS):** in an international cohort of 810 patients, 98.5% were women, 97.2% White, median age 50 [3].",
+    "**Autoimmune:** subglottic stenosis occurs in 10% of patients with granulomatosis with polyangiitis, who are more often female and younger [7].",
+    "**Other risk factors:** multiple or unplanned intubations, obesity, diabetes and GERD [2]. Congenital stenosis is linked with trisomy 21, CHARGE and 22q11 deletion [2]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Ischemia:** tracheal mucosal capillary perfusion pressure is about 30 mmHg; cuff pressure above this can cause ischemia within 15 minutes [2].",
+    "**Wound healing:** epithelial disruption recruits inflammatory cells, forms granulation tissue and activates fibroblasts; excess collagen and scar contraction produce fixed narrowing, and deeper injury can involve perichondrium and cartilage [1].",
+    "**Anatomy:** the subglottis sits inside the complete, non-distensible cricoid ring, so mucosal swelling or scar narrows it directly [1]. In children it is the narrowest part of the airway [2].",
+    "**Size criteria:** stenosis in neonates is a subglottic diameter under 4 mm at term or 3 mm if premature; adult lumens reach 11.6 mm in women and 15 mm in men [2].",
+    "**Idiopathic disease** is a diagnosis of exclusion after ruling out intubation injury, autoimmune disease, infection, radiation and tumor [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** progressive exertional dyspnea, noisy breathing, stridor and cough, often misattributed to asthma [1]. Ask about the duration and difficulty of prior intubations and the timing of symptoms after extubation [1].",
+    "**Voice:** often relatively preserved with isolated subglottic or tracheal stenosis; hoarseness suggests glottic involvement [1].",
+    "**Children:** stridor can be inspiratory or biphasic [2]; more than 44% of PICU patients have stridor after extubation [2].",
+    "**GPA clues:** saddle-nose deformity was more common in GPA patients with subglottic stenosis (28% vs 10%) [7]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Asthma or COPD:** the most common misdiagnosis; does not respond as expected [1].",
+    "**Posterior glottic stenosis:** interarytenoid scar mimics bilateral vocal fold paralysis [1].",
+    "**Tracheal stenosis, tracheomalacia, airway tumor** [1].",
+    "**Autoimmune causes:** GPA, sarcoidosis, relapsing polychondritis, amyloidosis, IgG4-related disease [2].",
+    "**Children:** laryngomalacia, subglottic hemangioma, vocal fold paralysis [2]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Endoscopy:** flexible laryngoscopy for vocal fold mobility; direct laryngoscopy and bronchoscopy to document length, grade, cartilage integrity and other airway levels [1].",
+    "**Myer-Cotton grade** (endotracheal tube sizing): grade 1 is 0% to 50% obstruction, grade 2 is 51% to 70%, grade 3 is 71% to 99%, grade 4 is complete [2]. It ignores length, vocal fold mobility and comorbidity [1].",
+    "**Pulmonary function:** flow-volume loops may flatten both limbs in fixed obstruction, but a normal loop does not exclude stenosis; serial peak flow helps surveillance [1].",
+    "**Labs:** autoimmune screening when the cause is unclear; GPA is present in 10% of those with the disease's airway form [7]. Specific tests (for example ANCA) are standard practice but their yield in apparent iSGS is not well quantified (gap).",
+    "**Imaging:** CT for length and extralaryngeal disease [1]. Sensitivity and specificity data are lacking (gap)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Stabilize the airway first if the patient is in distress [1]. Evidence: level 5.",
+    "**Step 2.** Scope, grade and find the cause; screen for autoimmune disease [1][7]. Evidence: level 3 to 5.",
+    "**Step 3.** Mild symptoms (grade 1 to 2): observe with spirometry or peak flow [2]. Evidence: level 5.",
+    "**Step 4.** Adult iSGS needing surgery: choose between dilation (quick, most repeat surgery), endoscopic resection with medical therapy, and cricotracheal resection (fewest repeat operations, more perioperative risk, worse voice) [3][4]. Evidence: prospective cohort (level 2).",
+    "**Step 5.** Children with grade 3 or severe grade 2: laryngotracheal reconstruction or partial cricotracheal resection [10]. Evidence: level 3."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**iSGS outcomes at 3 years (810 patients):** recurrent surgery after cricotracheal resection 1.2%, endoscopic resection with medical therapy 12.4%, dilation 28.0%; dilation was inferior to endoscopic resection (hazard ratio 3.16) [3].",
+    "**At 5 years (487 patients):** repeat surgery was 5% after cricotracheal resection, 30% after endoscopic resection with medical therapy and 50% after dilation [4].",
+    "**Trade-off:** cricotracheal resection gave the best breathing and general quality of life but the worst voice score and the greatest perioperative risk [3].",
+    "**Serial in-office steroid injection:** across 14 studies (371 patients), triamcinolone was most used, with longer surgery-free intervals and no major complications, but regimens varied [8]. In 49 patients, the surgery-free interval rose from 13.5 to 42 months and 79% needed no further surgery [9].",
+    "**Mitomycin C** injection is used less because of adverse effects [2].",
+    "**Children:** decannulation was 83.93% after laryngotracheal reconstruction and 96.59% after partial cricotracheal resection (not significantly different); reconstruction had more restenosis [10].",
+    "**All ages:** across 21 studies, endoscopic procedures needed revision in 36% vs 13% after open resection [11]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Rheumatology:** for GPA and other autoimmune causes [7].",
+    "**Thoracic surgery and interventional pulmonology:** for tracheal involvement and resection [1].",
+    "**Anesthesia:** shared airway planning [1].",
+    "**Speech-language pathology:** baseline voice and swallowing before reconstruction [1].",
+    "**Neonatology and PICU:** cuff pressure monitoring and limiting intubation time [2][5]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic CRICOID** (Otobrain mnemonic, not from the literature): Cuff pressure kills mucosa, Rule out GPA, Idiopathic is in middle-aged women, Cotton grade 1 to 4, Outcomes trade voice for durability, Intubation days matter, Dilation is fastest but recurs most.",
+    "Adult-onset 'asthma' that never responds: think subglottic stenosis [1].",
+    "Each extra 5 intubation days in a child raises the risk by half [5].",
+    "Pitfall: promising one dilation will fix iSGS; half need another operation within 5 years [4].",
+    "Pitfall: missing GPA in a young woman with a saddle nose [7]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Patient-centered trials:** the NoAAC cohort recruited through an online patient community and now reports 5-year outcomes [3][4].",
+    "**Office steroid injection** as an adjunct to delay surgery [8][9].",
+    "**Guidelines:** ACCP (2024/2025), Korean (2025/2026) and European Laryngological Society documents now guide adult stenosis care [1].",
+    "**Controversy:** which endoscopic technique is best and how to standardize steroid regimens [8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 48-year-old woman has 2 years of worsening exertional dyspnea treated as asthma. Laryngoscopy shows a smooth circumferential subglottic scar, grade 2; ANCA is negative. She chooses endoscopic resection with office steroid injections and understands she may need more procedures [3]. (Composite case.)",
+    "**Atypical:** a former 26-week preemie, now 8 months old, has biphasic stridor after 3 weeks of intubation. Bronchoscopy shows grade 3 stenosis; a partial cricotracheal resection leads to decannulation [10]. (Composite case.)"
+   ]
+  }
+ ]
+}
