@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { UrgencyDotClient as UrgencyDot } from "@/components/UrgencyDotClient";
 import { notFound } from "next/navigation";
 import Notes from "@/components/Notes";
 import Checklist from "@/components/Checklist";
@@ -22,7 +23,7 @@ export function getSection(key: string): Section {
 
 async function loadIndex(sec: Section) {
   const { supabase, isAdmin } = await getSessionProfile();
-  const cols = ["id", "slug", sec.titleField, sec.groupBy.field, sec.filter?.field, "published"].filter(Boolean).join(", ");
+  const cols = Array.from(new Set(["id", "slug", sec.titleField, sec.groupBy.field, sec.filter?.field, "subsite_id", "published"].filter(Boolean))).join(", ");
   const [{ data: rows }, { data: subsites }] = await Promise.all([
     supabase.from(sec.table).select(cols).order(sec.titleField),
     supabase.from("subsites").select("*").order("sort"),
@@ -114,36 +115,62 @@ function SideList({ sec, groups, activeSlug, filter }: { sec: Section; groups: R
 
 // ---------- List page ---------------------------------------------------
 
+
 export async function LibraryIndex({ sectionKey, filter }: { sectionKey: string; filter?: string }) {
   const sec = getSection(sectionKey);
   const { isAdmin, rows, subsites } = await loadIndex(sec);
-  const groups = groupRows(sec, rows, subsites, filter);
+  const groups = groupRows(sec, rows, subsites, filter).filter((g) => g.items.length > 0);
   const count = groups.reduce((n, g) => n + g.items.length, 0);
+  const q = filter ? `?f=${encodeURIComponent(filter)}` : "";
+  const subsiteName = (id: number | null) => subsites.find((s) => s.id === id)?.name;
+  const isGuides = sec.key === "consult-guides";
+  if (rows.length === 0 && !isAdmin) {
+    return (
+      <>
+        <Header sec={sec} isAdmin={isAdmin} />
+        <div className="empty">{sec.title} is being written. It will appear here once the first {sec.noun === "entry" ? "entries are" : sec.noun + "s are"} published.</div>
+      </>
+    );
+  }
   return (
     <>
       <Header sec={sec} isAdmin={isAdmin} />
       <FilterChips sec={sec} active={filter} base={`/${sec.key}`} />
-      <div className="split">
-        <div className="side">
-          <SideList sec={sec} groups={groups} filter={filter} />
+      {count === 0 ? (
+        <div className="empty">
+          {rows.length === 0
+            ? <>No {sec.noun === "entry" ? "entries" : sec.noun + "s"} yet. <Link href={`/${sec.key}/new`}>Add the first one</Link>.</>
+            : "Nothing matches this filter yet."}
         </div>
-        <div className="body">
-          {count === 0 ? (
-            <div className="empty">
-              {rows.length === 0
-                ? isAdmin
-                  ? <>No {sec.noun === "entry" ? "entries" : sec.noun + "s"} yet. <Link href={`/${sec.key}/new`}>Add the first one</Link>.</>
-                  : "Content is being written. Check back soon."
-                : "Nothing matches this filter yet."}
-            </div>
-          ) : (
-            <div className="card">
-              <h2>{count} {count === 1 ? sec.noun : sec.noun === "entry" ? "entries" : sec.noun + "s"}{filter ? ` · ${filter}` : ""}</h2>
-              <p className="muted small" style={{ margin: 0 }}>Pick one from the list to open it.</p>
-            </div>
+      ) : (
+        <div className="index-groups">
+          {groups.map((g) => (
+            <section key={String(g.key)} aria-label={g.name} className="index-group">
+              <h2 className="group-title">{g.name} <span className="muted">{g.items.length}</span></h2>
+              <ul className="list-rows">
+                {g.items.map((r) => (
+                  <li key={r.id}>
+                    <Link href={`/${sec.key}/${r.slug}${q}`} className="list-row">
+                      {isGuides && <UrgencyDot urgency={r.urgency} />}
+                      <span className="list-row-title">{r[sec.titleField]}</span>
+                      <span className="list-row-meta">
+                        {!r.published && <span className="tag tag-draft">Draft</span>}
+                        {isGuides ? (r.subsite_id && <span className="hide-sm">{subsiteName(r.subsite_id)}</span>) : sec.filter && r[sec.filter.field] && <span>{r[sec.filter.field]}</span>}
+                        <span aria-hidden="true" className="chev-right">›</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          {isGuides && (
+            <p className="small muted legend">
+              <UrgencyDot urgency="Emergent" /> Emergent <UrgencyDot urgency="Urgent" /> Urgent <UrgencyDot urgency="Routine" /> Routine
+            </p>
           )}
         </div>
-      </div>
+      )}
     </>
   );
 }

@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
+import { Inter, IBM_Plex_Serif } from "next/font/google";
+import ServiceWorker from "@/components/ServiceWorker";
 import "./globals.css";
+
+// Fonts are bundled with the site at build time, so pages don't wait on Google.
+const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans", display: "swap" });
+const plex = IBM_Plex_Serif({ subsets: ["latin"], weight: ["500", "600"], variable: "--font-serif", display: "swap" });
 
 export const metadata: Metadata = {
   title: { default: "Otobrain", template: "%s · Otobrain" },
@@ -28,16 +34,11 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const theme = (await cookies()).get("theme")?.value === "dark" ? "t-dark" : "t-light";
   return (
-    <html lang="en" className={theme}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body>{children}</body>
+    <html lang="en" className={`${theme} ${inter.variable} ${plex.variable}`}>
+      <body>
+        {children}
+        <ServiceWorker />
+      </body>
     </html>
   );
 }

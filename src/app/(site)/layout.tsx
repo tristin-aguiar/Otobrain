@@ -1,29 +1,28 @@
 import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import Sidebar from "@/components/Sidebar";
-import { getSessionProfile, createClient } from "@/lib/supabase/server";
+import TabBar from "@/components/TabBar";
+import { getSessionProfile } from "@/lib/supabase/server";
+import { hiddenLibrarySections } from "@/lib/library-visibility";
 
-async function signOut() {
-  "use server";
-  const supabase = await createClient();
-  await supabase.auth.signOut();
-  redirect("/login");
-}
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
-  const { user, profile, isAdmin } = await getSessionProfile();
+  const { supabase, user, profile, isAdmin } = await getSessionProfile();
   if (!user) redirect("/login");
   const theme = (await cookies()).get("theme")?.value === "dark" ? "dark" : "light";
+  const hidden = await hiddenLibrarySections(supabase, isAdmin);
   return (
     <div className="shell">
+      <a href="#main" className="skip-link">Skip to content</a>
       <Sidebar
         name={profile?.display_name || user.email || "Account"}
         program={profile?.program ?? null}
         isAdmin={isAdmin}
         theme={theme}
-        signOut={signOut}
+        hiddenSections={hidden}
       />
-      <main className="main">{children}</main>
+      <main className="main" id="main">{children}</main>
+      <TabBar />
     </div>
   );
 }

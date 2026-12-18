@@ -2,7 +2,7 @@
   "name": "Otobrain",
   "short_name": "Otobrain",
   "description": "Otolaryngology residency tracking and shared learning library",
-  "start_url": "/this-week",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
@@ -16,6 +16,6 @@
   "shortcuts": [
     { "name": "Consult guides", "url": "/consult-guides" },
     { "name": "Curriculum", "url": "/curriculum" },
-    { "name": "Pathology", "url": "/pathology" }
+    { "name": "Search", "url": "/search" }
   ]
 }
