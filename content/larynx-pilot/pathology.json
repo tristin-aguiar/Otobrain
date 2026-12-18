@@ -6,44 +6,76 @@
     "icd10": "J38.2",
     "board_yield": "high",
     "definition": "Bilateral, roughly symmetric benign swellings of the vocal fold mucosa caused by repeated phonotrauma; the most common benign lesion in children and in heavy voice users.",
-    "sources": ["cpg_hoarseness", "sp_dysphonia", "sp_functional", "sp_vocalcords", "sp_strobe"],
-    "further_reading": [59, 283],
+    "sources": [
+      "cpg_hoarseness",
+      "sp_dysphonia",
+      "sp_vocalcords",
+      "sr_peds_nodules",
+      "sp_strobe"
+    ],
+    "further_reading": [
+      59,
+      283
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Dysphonia is more prevalent in teachers, older adults and other people with heavy vocal demands [2].",
-        "Nodules occur most often in adult women and in school-age children, especially boys [1].",
-        "High-risk groups: singers, teachers, coaches, call-center workers and children who yell [1][3]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Repeated high-impact collision of the vocal folds (phonotrauma) injures the superficial lamina propria (Reinke space) [3][4].",
-        "Lesions form at the midpoint of the membranous vocal fold (junction of the anterior and middle thirds), the point of greatest contact force and vibratory amplitude [4].",
-        "Early lesions are soft and edematous; chronic lesions become firm and fibrotic, which predicts a poorer response to therapy alone [3]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Hoarseness, breathiness, vocal fatigue, loss of upper range and delayed voice onset, typically worse after heavy voice use [2][3].",
-        "Stroboscopy: bilateral, symmetric mid-membranous swellings with an hourglass closure pattern and mostly preserved mucosal wave [5].",
-        "Symmetry is the clue: a unilateral or asymmetric lesion should raise concern for a polyp, cyst or neoplasm [1][5]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Vocal fold polyp (usually unilateral), intracordal cyst with contralateral reactive lesion, Reinke edema, early papilloma, leukoplakia or carcinoma [1][2]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy is the key test; perform it when dysphonia does not resolve or improve within 4 weeks, or right away if a serious cause is suspected [1].",
-        "Videostroboscopy when the voice complaint is out of proportion to the exam, and to separate nodules from cysts and polyps [1][5].",
-        "Do not obtain CT or MRI before the larynx has been visualized [1][2].",
-        "Perceptual voice assessment and patient-reported scores such as the VHI-10 track outcomes [2]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Voice therapy with a speech-language pathologist is first line, including in children [1][2].",
-        "Vocal hygiene: hydration, reducing yelling and throat clearing, voice rest around heavy use [3].",
-        "Phonomicrosurgery is reserved for lesions that persist despite an adequate trial of voice therapy, followed by therapy to prevent recurrence [2]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Speech-language pathologist for evaluation and therapy; a singing voice specialist for performers [1][2]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "The 2018 AAO-HNS guideline emphasizes early voice therapy and laryngoscopy before imaging or empiric antireflux treatment [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Voice disorders are more prevalent in teachers, singers, older adults and others with heavy vocal demands [2].",
+          "In children, nodules are a leading cause of dysphonia, with a male predominance in most pediatric series [4]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "Repetitive trauma from vocal fold collision (phonotrauma) causes inflammatory changes in the vocal folds [3].",
+          "Early nodules are erythematous and edematous; chronic nodules become firmer and fibrotic [3].",
+          "They form on the free edge at the junction of the anterior and middle thirds of the membranous fold, where contact force is greatest (textbook teaching; confirm in Cummings ch. 59)."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Hoarseness, breathiness and vocal fatigue, typically worse after heavy voice use [2].",
+          "Bilateral, roughly symmetric swellings on the free edges; stroboscopy shows how they affect closure and the mucosal wave [5].",
+          "Symmetry is the clue: a unilateral or asymmetric lesion points toward a polyp, cyst or neoplasm [3]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Vocal fold polyp, cyst, Reinke edema, papilloma, leukoplakia or carcinoma [1][3]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Perform laryngoscopy when dysphonia fails to resolve or improve within 4 weeks, or right away if a serious cause is suspected [1].",
+          "Perform laryngoscopy before prescribing voice therapy and share the findings with the speech-language pathologist [1].",
+          "Do not obtain CT or MRI for a primary voice complaint before the larynx has been visualized [1].",
+          "Stroboscopy shows vibratory abnormalities that continuous-light laryngoscopy can miss [1][5]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Speech therapy is often successful and is first line, even for benign vocal fold nodules [2].",
+          "Clinicians should advocate voice therapy for dysphonia from a cause amenable to it [1].",
+          "Surgery is an option for benign lesions that do not respond to speech therapy [2]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Speech-language pathologist for evaluation and therapy [1][2]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Systematic review data support voice therapy for children with nodules and dysphonia [4]."
+        ]
+      }
     ]
   },
   {
@@ -53,41 +85,73 @@
     "icd10": "J38.1",
     "board_yield": "high",
     "definition": "A usually unilateral, exophytic benign lesion of the superficial lamina propria, often after a single phonotraumatic event or hemorrhage, that typically needs surgical excision.",
-    "sources": ["cpg_hoarseness", "sp_dysphonia", "sp_vocalcords", "sp_strobe"],
-    "further_reading": [59, 283],
+    "sources": [
+      "rev_polyps",
+      "sp_dysphonia",
+      "sp_vocalcords",
+      "cpg_hoarseness"
+    ],
+    "further_reading": [
+      59,
+      283
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "More common in adult men than women; associated with smoking, heavy voice use and anticoagulant or antiplatelet use [2][3]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Vascular injury in the superficial lamina propria (Reinke space) from phonotrauma leads to hemorrhage, edema and organization into a polyp [3].",
-        "Types: hemorrhagic (red, vascular) and gelatinous or hyaline (translucent) [3].",
-        "Usually arises from the free edge of the mid-membranous fold [3]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Hoarseness, often sudden after a voice-straining event, with breathiness and diplophonia [2].",
-        "Stroboscopy: unilateral lesion of the free edge, incomplete closure and reduced mucosal wave at the lesion [4].",
-        "A small reactive swelling can appear on the opposite fold where it strikes the polyp [4]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Nodules (bilateral), vocal fold cyst, Reinke edema, granuloma (posterior, vocal process), papilloma, leukoplakia or carcinoma [1][2]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy for dysphonia that persists beyond 4 weeks, or sooner if a serious cause is suspected [1].",
-        "Stroboscopy to judge lesion depth and the effect on the mucosal wave [4].",
-        "Review anticoagulants and antiplatelet agents, especially with a hemorrhagic polyp [3]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Voice therapy first, before and after surgery [1][2].",
-        "Lesions that persist despite therapy are removed by microlaryngoscopy using a microflap technique that preserves the underlying lamina propria [2][3].",
-        "Smoking cessation and reflux control when present [3]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Speech-language pathologist before and after surgery [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "In-office laser treatment of selected polyps is an alternative to operating-room excision in some centers [3]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Most series report more men than women; in one large series 71% were men, though some studies report a female predominance [1].",
+          "Smoking is the most discussed cofactor; reflux and heavy voice use also contribute [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "The origin is phonotraumatic: mechanical strain ruptures vessels in the lamina propria, causing hemorrhage [1].",
+          "Histologic types: gelatinous (translucent), fibrous (organized) and angiomatous (hemorrhagic); shape sessile or pedunculated [1].",
+          "Angiomatous polyps predominate in men and gelatinous polyps in women [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Hoarseness and breathiness; vocal quality is graded with scales such as GRBAS [2].",
+          "Exophytic lesions, most often on the anterior free edge of the vocal fold; can be unilateral or bilateral [3]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Nodules, cyst, Reinke edema, granuloma, papilloma, leukoplakia or carcinoma [3][4]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Laryngoscopy when dysphonia persists beyond 4 weeks, or sooner if a serious cause is suspected [4].",
+          "Stroboscopy to assess vibratory effects of the lesion [4].",
+          "Review anticoagulant use, smoking and reflux [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Speech therapy is used with surgery, and therapy alone may be effective for some polyps [1].",
+          "Surgery (phonomicrosurgery) for lesions that do not respond to speech therapy [2].",
+          "Address smoking and reflux [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Speech-language pathologist before and after surgery [1][4]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Evidence for speech therapy as initial treatment of polyps is growing [1]."
+        ]
+      }
     ]
   },
   {
@@ -97,44 +161,75 @@
     "icd10": "J38.4",
     "board_yield": "high",
     "definition": "Diffuse, usually bilateral accumulation of gelatinous fluid in the superficial lamina propria (Reinke space), strongly linked to smoking, that lowers voice pitch.",
-    "sources": ["sp_reinke", "sp_vocalcords", "cpg_hoarseness"],
-    "further_reading": [59, 283],
+    "sources": [
+      "sp_reinke",
+      "sp_vocalcords",
+      "cpg_hoarseness"
+    ],
+    "further_reading": [
+      59,
+      283
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Smoking is the most significant risk factor; prolonged exposure drives development and recurrence [1].",
-        "Most prevalent in the fifth and sixth decades; up to 80% of patients are female [1].",
-        "Other associations: laryngopharyngeal reflux, voice overuse and hypothyroidism [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Reinke space is a subepithelial space of the true vocal fold, superficial to the vocal ligament, bounded above and below by the superior and inferior arcuate lines [1].",
-        "Chronic irritation increases capillary permeability, and fluid collects in the superficial lamina propria [1].",
-        "The added mass lowers the fundamental frequency, so patients (often women) present with a deep, husky voice [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Low-pitched, rough voice; large lesions can cause stridor or dyspnea [1].",
-        "Laryngoscopy: bilateral, pale, floppy, sausage-like swelling along the full membranous folds that flutters with respiration [1]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Bilateral polyps, nodules, hypothyroid vocal fold edema, leukoplakia or carcinoma in a smoker [1][3]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy with stroboscopy [1][3].",
-        "Look for leukoplakia or other suspicious changes, because the main risk factor (smoking) is also a cancer risk factor [1].",
-        "Consider thyroid function tests when the history suggests hypothyroidism [1].",
-        "VHI-10 to document voice handicap [1]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Smoking cessation first; edema can partly regress and recurrence is likely if smoking continues [1].",
-        "Voice therapy and reflux treatment when indicated [1].",
-        "Surgery for persistent symptoms or airway compromise: microflap aspiration of the gelatinous material and trimming of redundant mucosa [1].",
-        "Traditionally one side at a time, or both sides while preserving anterior commissure mucosa, to avoid an anterior glottic web [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Smoking cessation program; speech-language pathologist [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Office-based laser and microdebrider techniques are being used for selected patients [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Smoking is the most significant risk factor; prolonged exposure drives development and recurrence [1].",
+          "Most prevalent in the fifth and sixth decades; up to 80% of patients are female [1].",
+          "Associations include laryngopharyngeal reflux, vocal abuse and hypothyroidism [1][2]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "Reinke space is a subepithelial space of the true vocal fold, superficial to the vocal ligament, bounded by the superior and inferior arcuate lines [1].",
+          "Chronic smoke exposure alters vocal fold fibroblasts and the extracellular matrix of the superficial lamina propria, which swells [1].",
+          "The added mass slowly deepens the voice [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Slowly progressive deepening of the voice with hoarseness [1].",
+          "Severe disease can cause airway obstruction [1].",
+          "Laryngoscopy: bilateral, pale, edematous swelling of the superficial lamina propria along the membranous folds [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Bilateral polyps, nodules, hypothyroid vocal fold edema, leukoplakia or carcinoma in a smoker [1][3]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Laryngoscopy, usually flexible in the office, with stroboscopy when available [1][3].",
+          "Dysphonia in a heavy smoker requires a laryngeal exam to look for malignancy [1].",
+          "Patient-reported and perceptual scales (VHI-10, GRBAS, CAPE-V) track outcomes [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Treatment is multimodal: speech-language pathology, smoking cessation and surgery [1].",
+          "Lifestyle changes including smoking cessation are often the first step in milder cases [1].",
+          "Treat underlying contributors such as hypothyroidism, vocal abuse and reflux [2].",
+          "Surgery: incision along the arcuate line on the superior surface, then removal of the gelatinous material (cold instruments or microdebrider), in the office or the operating room [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Smoking cessation program; speech-language pathologist [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Recent literature compares office-based procedures with traditional microlaryngoscopy; best practices are still being established [1]."
+        ]
+      }
     ]
   },
   {
@@ -144,45 +239,76 @@
     "icd10": "D14.1",
     "board_yield": "high",
     "definition": "Benign, recurrent exophytic squamous papillomas of the airway caused mainly by HPV types 6 and 11, most often in the larynx, with juvenile-onset and adult-onset forms.",
-    "sources": ["sp_papilloma", "fda_papzimeos", "sp_stridor"],
-    "further_reading": [209, 314],
+    "sources": [
+      "sp_papilloma",
+      "fda_papzimeos"
+    ],
+    "further_reading": [
+      209,
+      314
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Bimodal: juvenile-onset (usually diagnosed in early childhood) and adult-onset forms; juvenile disease tends to be more aggressive [1].",
-        "Juvenile-onset disease is closely linked to vertical transmission during childbirth [1].",
-        "Risk factors for juvenile disease: first-born child, primigravid mother and recently acquired maternal genital warts [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Low-risk HPV 6 and 11 are the types most related to the disease; high-risk HPV 16 and 18 can be present [1].",
-        "Papillomas favor junctions of squamous and ciliated epithelium, such as the vocal folds, ventricle and laryngeal surface of the epiglottis [1].",
-        "Malignant transformation to squamous cell carcinoma occurs in up to 1% to 4% and is more common in adults [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Progressive hoarseness is the most common symptom; children can present with stridor and respiratory distress [1][3].",
-        "Exam: exophytic, wart-like, grape-cluster lesions with a central vascular core (punctate vessels) [1].",
-        "Children with RRP may be misdiagnosed with asthma or croup before laryngoscopy [3]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Croup, asthma and laryngomalacia in children; leukoplakia, dysplasia and squamous cell carcinoma in adults; polyps and nodules [1][3]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy, then operative microlaryngoscopy and bronchoscopy with biopsy and HPV typing [1].",
-        "CT chest when pulmonary spread is suspected [1].",
-        "Imaging is otherwise not routinely needed [1]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "No cure; repeated surgical debulking (microdebrider, CO2 or KTP laser, cold instruments) to keep the airway open and preserve voice [1].",
-        "Avoid tracheotomy when possible, because it is associated with distal spread [1].",
-        "Adjuvant options for frequent recurrence include intralesional cidofovir, bevacizumab and HPV vaccination [1].",
-        "FDA approved zopapogene imadenovec (Papzimeos) on Aug 14, 2025 for adults needing 3 or more surgeries per year; 51% (18 of 35) needed no surgery in the 12 months after treatment [2]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Pediatric otolaryngology and pulmonology for pulmonary disease; infectious disease or oncology for adjuvant systemic therapy [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Papzimeos is a non-replicating adenoviral vector immunotherapy that targets HPV 6 and 11; given as 4 subcutaneous injections over 12 weeks after debulking [2].",
-        "Its trial was single-arm and open-label; long-term durability and pediatric use are still being studied [2]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Incidence about 4.3 per 100,000 children and 1.8 per 100,000 adults [1].",
+          "Childhood-onset disease is the most aggressive form; adult-onset disease tends to be less aggressive [1].",
+          "Second most common benign laryngeal neoplasm in children and the second most frequent cause of childhood hoarseness [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "HPV 6 and 11 are the types most related to the disease; high-risk HPV 16 and 18 can be present [1].",
+          "Juvenile-onset disease is closely linked to vertical transmission during childbirth; risk factors are a primigravid mother, first-born child and recently acquired maternal genital warts [1].",
+          "Adult-onset transmission is thought to be through oral sex [1].",
+          "Malignant transformation to squamous cell carcinoma occurs in up to 1% to 4%, depends mostly on HPV type and is more common in adults [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Hoarseness, and in children stridor or respiratory distress [1].",
+          "Exophytic lesions with a vascular core, described as a clear grape with a visible seed [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Other causes of childhood hoarseness and stridor (nodules, croup, laryngomalacia); in adults leukoplakia, dysplasia and carcinoma [1]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Definitive diagnosis is by biopsy [1].",
+          "Imaging is usually not required; CT helps evaluate pulmonary papillomatosis before surgery [1].",
+          "Narrow-band imaging can help show lesions [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "No cure; suspension microlaryngoscopy with laser removal (preferably CO2 laser) is the gold standard; microdebriders and cold instruments are also used [1].",
+          "Protect normal tissue to avoid creating a new squamociliary junction, a site for papilloma growth [1].",
+          "Avoid tracheostomy unless needed to secure the airway, because it creates a transition zone and spread [1].",
+          "Adjuvant therapy (cidofovir, bevacizumab, interferon and others) is considered for more than 4 surgeries in 1 year, rapid regrowth or distal spread [1].",
+          "FDA approved zopapogene imadenovec (Papzimeos) on Aug 14, 2025 for adults needing 3 or more surgeries per year; 51% (18 of 35) needed no surgery in the 12 months after treatment [2]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Pulmonology when disease spreads to the lungs; oncology or infectious disease for systemic adjuvant therapy [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Papzimeos is a non-replicating adenoviral vector immunotherapy against HPV 6 and 11, given as 4 subcutaneous injections over 12 weeks after debulking [2].",
+          "Its trial was single-arm and open-label, so durability and pediatric use remain open questions [2]."
+        ]
+      }
     ]
   },
   {
@@ -192,45 +318,76 @@
     "icd10": "J38.01",
     "board_yield": "high",
     "definition": "Loss of motion of one vocal fold, usually from recurrent laryngeal nerve injury, causing glottic insufficiency with a breathy voice and aspiration risk.",
-    "sources": ["sp_rln_injury", "sp_glottic_insuff", "sp_rln_anat", "cpg_hoarseness"],
-    "further_reading": [56, 284],
+    "sources": [
+      "sp_glottic_insuff",
+      "sp_rln_injury",
+      "sp_rln_anat",
+      "cpg_hoarseness"
+    ],
+    "further_reading": [
+      56,
+      284
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Iatrogenic injury is a leading cause: thyroid and parathyroid surgery, anterior cervical spine surgery, carotid and cardiothoracic surgery [1][2].",
-        "Other causes: malignancy along the nerve course (lung, thyroid, esophagus, skull base), intubation, viral or idiopathic [1][2].",
-        "The left side is affected more often because the left recurrent laryngeal nerve loops under the aortic arch and has a longer course [3]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "The recurrent laryngeal nerve supplies all intrinsic laryngeal muscles except the cricothyroid [3].",
-        "The paralyzed fold sits in a paramedian or lateral position; the resulting glottic gap lets air escape and lowers airway protection [2].",
-        "Synkinesis after injury can leave a fold with tone but no purposeful motion [2]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Breathy, weak voice with vocal fatigue and short phonation time [2].",
-        "Coughing or choking with thin liquids from aspiration [2].",
-        "Laryngoscopy: an immobile fold, incomplete closure, possible bowing and a height mismatch [2]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Cricoarytenoid joint fixation (trauma, rheumatoid arthritis), arytenoid dislocation, laryngeal cancer invading the paraglottic space, superior laryngeal nerve paresis [2]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy confirms immobility [2][4].",
-        "If no obvious cause (such as recent neck surgery), image the nerve course: CT from the skull base to the aortic arch or upper chest [2].",
-        "Laryngeal electromyography helps separate paralysis from joint fixation and gives prognosis for recovery [2].",
-        "Swallow evaluation when aspiration is suspected [2]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Voice therapy for mild glottic gaps or while waiting for recovery [2].",
-        "Injection augmentation (for example hyaluronic acid, carboxymethylcellulose, calcium hydroxylapatite) medializes the fold and can be done in the office [2].",
-        "Permanent options after recovery is unlikely: medialization laryngoplasty (type I thyroplasty), with arytenoid adduction for a large posterior gap, or laryngeal reinnervation [2]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Speech-language pathologist for voice and swallowing; thoracic or thyroid surgery and oncology when a tumor is found [2]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Early temporary injection may lower the later need for permanent medialization [2].",
-        "Reinnervation (for example ansa cervicalis to recurrent laryngeal nerve) restores tone and bulk rather than motion [2]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Surgical injury to the recurrent laryngeal nerve (thyroid, parathyroid, anterior spine, cardiothoracic surgery) is a common cause [1][2].",
+          "Other causes include tumors along the nerve course, intubation, and central or vagal lesions [1].",
+          "The left nerve is more exposed: it loops under the aortic arch, behind the ligamentum arteriosum [3]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "The recurrent laryngeal nerve supplies all intrinsic laryngeal muscles except the cricothyroid [3].",
+          "The glottic gap lets air escape and lowers phonatory efficiency, giving a breathy, weak voice and reduced vocal endurance [1].",
+          "Vocal fold position alone cannot reliably localize a neural lesion [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Breathy, weak voice with reduced vocal endurance [1].",
+          "Coughing or choking from aspiration [1].",
+          "Laryngoscopy: an immobile vocal fold with incomplete closure [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Mechanical fixation of the cricoarytenoid joint, arytenoid dislocation and infiltrative disease [1]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Laryngoscopy documents vocal fold mobility; perform it before voice therapy [1][4].",
+          "Imaging generally covers the skull base through the thoracic inlet and aortic arch, plus brain imaging if neurologic signs are present [1].",
+          "Laryngeal electromyography and palpation under anesthesia separate neurogenic paralysis from fixation or dislocation [1].",
+          "Do not obtain CT or MRI before the larynx has been visualized [1][4]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Voice therapy, injection augmentation, framework surgery and reinnervation can be used alone or together [1].",
+          "Temporary injection augmentation is useful while recovery is still possible, or to preview the benefit of medialization [1].",
+          "Permanent options include medialization laryngoplasty (with arytenoid procedures for a posterior gap) and laryngeal reinnervation [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Speech-language pathologist for voice and swallowing; surgery or oncology when a tumor is the cause [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "A 2024 meta-analysis of 60 studies found intraoperative nerve monitoring was associated with lower odds of permanent recurrent laryngeal nerve injury than visual identification alone [1]."
+        ]
+      }
     ]
   },
   {
@@ -240,43 +397,73 @@
     "icd10": "J38.7",
     "board_yield": "high",
     "definition": "Retrograde flow of gastric contents (acid, pepsin, bile) into the larynx and pharynx causing chronic throat symptoms, often without heartburn.",
-    "sources": ["sp_lpr", "cpg_hoarseness"],
-    "further_reading": [60, 281],
+    "sources": [
+      "sp_lpr",
+      "cpg_hoarseness"
+    ],
+    "further_reading": [
+      60,
+      281
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "About 10% of patients seen in otolaryngology practices present with symptoms related to LPR [1].",
-        "Many patients with LPR do not report typical GERD symptoms such as heartburn [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Laryngeal epithelium is far more sensitive to acid-pepsin injury than esophageal mucosa [1].",
-        "Pepsin can be taken up by laryngeal epithelial cells and reactivated by later acid exposure, so nonacidic reflux may still cause injury [1].",
-        "Reduced epithelial cadherin and carbonic anhydrase III have been described in LPR [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Throat clearing, globus, chronic cough, hoarseness, postnasal drip sensation and dysphagia [1].",
-        "Laryngoscopy may show posterior laryngeal edema and erythema, pseudosulcus, ventricular obliteration and thick endolaryngeal mucus [1].",
-        "These signs are nonspecific and vary between observers [1]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Postnasal drip, allergic or irritant laryngitis, muscle tension dysphonia, chronic cough of other causes, eosinophilic esophagitis, laryngeal neoplasm [1]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Diagnosis is mainly clinical, using symptom history and laryngoscopy [1].",
-        "Validated scores: Reflux Symptom Index (RSI) and Reflux Finding Score (RFS) [1].",
-        "24-hour multichannel intraluminal impedance with dual pH probes detects acidic and nonacidic reflux when the diagnosis is unclear or treatment fails [1].",
-        "Do not prescribe antireflux medicine for isolated dysphonia without first visualizing the larynx [2]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Diet and lifestyle changes: weight loss, avoid late meals, alcohol, caffeine and trigger foods, elevate the head of the bed [1].",
-        "Medical treatment usually begins with an empirical trial of proton pump inhibitors; H2 blockers, alginates and prokinetics are also used [1].",
-        "Fundoplication for selected patients with confirmed reflux who respond only partially to medicine [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Gastroenterology for refractory symptoms, alarm symptoms or esophageal evaluation; speech-language pathologist for cough and voice [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Salivary pepsin testing is being studied as a noninvasive marker [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "About 10% of patients visiting otolaryngology clinics have LPR symptoms, and LPR contributes to hoarseness in up to 55% of affected patients [1].",
+          "Many patients do not report typical GERD symptoms such as heartburn [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "Reflux of gastric contents, including acid and pepsin, injures laryngeal mucosa [1].",
+          "Pepsin in nonacidic reflux may still cause injury, which may explain LPR without GERD [1].",
+          "Reduced epithelial cadherin and carbonic anhydrase III have been described in LPR [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Throat clearing, globus, chronic cough, hoarseness and dysphagia [1].",
+          "Laryngoscopy may show pseudosulcus vocalis, infraglottic edema, and thickening of the posterior commissure and postcricoid mucosa [1].",
+          "Findings are nonspecific [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Postnasal drip, allergic or irritant laryngitis, muscle tension dysphonia, chronic cough of other causes, eosinophilic esophagitis, laryngeal neoplasm [1]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Diagnosis rests mainly on history of chronic laryngeal symptoms and laryngoscopy [1].",
+          "The Reflux Symptom Index (RSI) is a validated patient-reported measure used to grade and monitor LPR [1].",
+          "Ambulatory 24-hour pharyngoesophageal pH monitoring, and salivary pepsin testing, support the diagnosis when it is unclear [1].",
+          "Do not prescribe antireflux medicine for isolated dysphonia without first visualizing the larynx [2]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Diet and lifestyle changes [1].",
+          "Medical treatment usually begins with an empirical trial of proton pump inhibitors; H2 blockers, prokinetics and mucosal protectants are also used [1].",
+          "Patients needing ongoing or increasing acid suppression may be candidates for Nissen fundoplication [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Gastroenterology for refractory symptoms, alarm symptoms or esophageal evaluation; speech-language pathologist for cough and voice [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Salivary pepsin is a noninvasive marker under active use and study [1]."
+        ]
+      }
     ]
   },
   {
@@ -286,44 +473,73 @@
     "icd10": "Q31.5",
     "board_yield": "high",
     "definition": "Dynamic inward collapse of supraglottic tissues during inspiration; the most common cause of stridor in infants.",
-    "sources": ["sp_lm", "sp_stridor"],
-    "further_reading": [208, 307],
+    "sources": [
+      "sp_lm",
+      "sp_stridor"
+    ],
+    "further_reading": [
+      208,
+      307
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "The most common cause of chronic stridor in infants [1][2].",
-        "Symptoms abate in most patients by 12 to 18 months of age without surgery [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "Leading theory: altered laryngeal tone from abnormal neuromuscular integration of the laryngeal nerves [1].",
-        "Collapse of a soft or redundant epiglottis, aryepiglottic folds and arytenoid mucosa into the airway on inspiration [1].",
-        "Findings: shortened aryepiglottic folds tethering an omega-shaped epiglottis, and redundant arytenoid tissue prolapsing over the glottis [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "High-pitched inspiratory stridor starting in the first weeks of life, worse with feeding, agitation, crying and lying supine [1][2].",
-        "Severe disease: failure to thrive, apnea, cyanosis, pectus excavatum or cor pulmonale [1]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Vocal fold paralysis, subglottic stenosis or hemangioma, laryngeal web or cleft, tracheomalacia, vascular ring [2]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Awake flexible laryngoscopy confirms the diagnosis [1].",
-        "About 5% have concurrent structural lower airway pathology that flexible laryngoscopy alone will not reliably show [1].",
-        "Microlaryngoscopy and bronchoscopy for severe symptoms or concern for synchronous airway lesions [1].",
-        "Modified barium swallow is preferred when feeding is affected, since aspiration may be silent [1].",
-        "Airway fluoroscopy is not recommended: low sensitivity and added radiation [1]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Mild disease: observation with weight checks; positional and thickened feeds when feeding is difficult [1].",
-        "Acid suppression is often used when reflux symptoms are present [1].",
-        "Supraglottoplasty is the initial treatment of choice for severe disease; the most frequent reasons are worsening airway symptoms and failure to thrive [1].",
-        "It is tailored to anatomy: dividing short aryepiglottic folds, removing redundant arytenoid mucosa, epiglottopexy, or a combination [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Feeding or swallow therapy; pulmonology and sleep medicine when sleep apnea is suspected [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Polysomnography can quantify obstructive sleep apnea in laryngomalacia, and supraglottoplasty may improve the apnea-hypopnea index [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "The leading cause of extrathoracic airway obstruction in infants [2].",
+          "Symptoms abate in most patients by 12 to 18 months without surgery [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "Leading theory: altered laryngeal tone from abnormal neuromuscular integration of the laryngeal nerves [1].",
+          "Collapse of a soft or redundant epiglottis, aryepiglottic folds and arytenoid mucosa into the airway on inspiration [1].",
+          "Findings: shortened aryepiglottic folds tethering an omega-shaped epiglottis, and redundant arytenoid tissue prolapsing over the glottis [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Inspiratory stridor appearing in the first weeks of life [2].",
+          "Severe symptoms include worsening airway obstruction and failure to thrive [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Vocal fold paralysis, subglottic stenosis or hemangioma, laryngeal web or cleft, tracheomalacia, vascular ring [2]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Awake flexible laryngoscopy confirms the diagnosis [1].",
+          "About 5% have concurrent structural lower airway pathology that flexible laryngoscopy alone will not reliably show [1].",
+          "Microlaryngoscopy and bronchoscopy for severe symptoms or concern for synchronous airway lesions [1].",
+          "Modified barium swallow is preferred when feeding is affected, since aspiration may be silent [1].",
+          "Airway fluoroscopy is not recommended: low sensitivity and added radiation [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Mild disease: monitor weight gain; positional and thickened feeds help feeding difficulty [1].",
+          "Supraglottoplasty is the initial treatment of choice for severe symptoms; the most frequent reasons are worsening airway symptoms and failure to thrive [1].",
+          "It is tailored to anatomy: dividing short aryepiglottic folds, removing redundant arytenoid mucosa, epiglottopexy, or a combination [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Speech therapist for swallow studies; sleep medicine when sleep apnea is suspected [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Polysomnography can quantify obstructive sleep apnea in laryngomalacia, and supraglottoplasty may improve the apnea-hypopnea index [1]."
+        ]
+      }
     ]
   },
   {
@@ -333,44 +549,74 @@
     "icd10": "J38.6",
     "board_yield": "high",
     "definition": "Narrowing of the airway between the vocal folds and the lower border of the cricoid cartilage, congenital or acquired, most often after prolonged intubation.",
-    "sources": ["sp_sgs", "sp_cricoid", "sp_stridor"],
-    "further_reading": [67, 211, 310],
+    "sources": [
+      "sp_sgs",
+      "sp_cricoid",
+      "sp_stridor"
+    ],
+    "further_reading": [
+      67,
+      211,
+      310
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Acquired stenosis is more common than congenital and is mainly iatrogenic, from prolonged intubation [1].",
-        "Idiopathic subglottic stenosis is most prevalent in white women around menopause [1].",
-        "Other causes: granulomatosis with polyangiitis, amyloidosis, sarcoidosis, relapsing polychondritis and other autoimmune disease [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "The cricoid is the only complete cartilaginous ring of the airway, so swelling inside it narrows the lumen with nowhere to expand [1][2].",
-        "Endotracheal tube cuff pressure above mucosal capillary pressure can cause ischemia in as little as 15 minutes, then necrosis, granulation and fibrosis [1].",
-        "Neonatal stenosis is defined as a subglottic diameter under 4 mm in term or 3 mm in premature infants [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Biphasic stridor, exertional dyspnea, recurrent or prolonged croup-like episodes in children, or failed extubation [1][3].",
-        "Adults with idiopathic stenosis are often first treated for asthma [1]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Croup, subglottic hemangioma, tracheomalacia, laryngeal web, asthma, tracheal stenosis or tumor [1][3]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Microlaryngoscopy and bronchoscopy with sizing using endotracheal tubes; grade with the Cotton-Myer system [1].",
-        "Cotton-Myer grades: I up to 50% obstruction, II 51% to 70%, III 71% to 99%, IV no detectable lumen [1].",
-        "Labs for systemic disease (for example ANCA) in adults without an intubation history [1].",
-        "CT neck and chest to define length and look for tracheal involvement [1]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Mild disease: observation [1].",
-        "Endoscopic: balloon dilation, radial laser incisions, steroid injection [1].",
-        "Open repair for severe or failed endoscopic disease: laryngotracheal reconstruction with cartilage grafts, or cricotracheal resection [1].",
-        "Tracheotomy for severe stenosis when definitive repair is not possible [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Rheumatology for autoimmune causes; anesthesia for shared airway planning; pulmonology [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "Cuff pressure monitoring and correct tube sizing are the main prevention strategies [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Acquired stenosis is more common than congenital and is mainly iatrogenic, from prolonged intubation [1].",
+          "Idiopathic subglottic stenosis is most prevalent in white women around menopause [1].",
+          "Other causes: granulomatosis with polyangiitis, amyloidosis, sarcoidosis, relapsing polychondritis and other autoimmune disease [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "The cricoid is the only complete cartilaginous ring of the airway, so swelling inside it narrows the lumen with nowhere to expand [1][2].",
+          "Endotracheal tube cuff pressure above mucosal capillary pressure can cause ischemia in as little as 15 minutes, then necrosis, granulation and fibrosis [1].",
+          "Neonatal stenosis is defined as a subglottic diameter under 4 mm in term or 3 mm in premature infants [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Ask about prior intubation, recurrent croup and exertional stridor [1].",
+          "Symptoms range from mild exertional dyspnea to progressive airway obstruction [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Croup, subglottic hemangioma, tracheomalacia, laryngeal web, asthma, tracheal stenosis or tumor [1][3]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Endoscopy with sizing: the smallest endotracheal tube that passes the stenosis is compared with the expected size, then graded by Cotton-Myer [1].",
+          "Cotton-Myer grades: 1 is 0% to 50% obstruction, 2 is 51% to 70%, 3 is 71% to 99%, 4 is complete obstruction [1].",
+          "Look for autoimmune disease (for example granulomatosis with polyangiitis) when there is no intubation history [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Grades 1 and 2 can often be observed or treated endoscopically [1].",
+          "Grades 3 and 4 often need more aggressive surgery such as laryngotracheal reconstruction or cricotracheal resection [1].",
+          "Tracheotomy for severe stenosis [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Rheumatology for autoimmune causes; anesthesia for shared airway planning; pulmonology [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "Tracheal mucosal capillary perfusion pressure is about 30 mmHg, so routine cuff pressure checks are key to prevention [1]."
+        ]
+      }
     ]
   },
   {
@@ -380,44 +626,74 @@
     "icd10": "C32.0",
     "board_yield": "high",
     "definition": "Squamous cell carcinoma arising on the true vocal folds; the most common site of laryngeal cancer, usually found early because hoarseness appears early.",
-    "sources": ["sp_lxca", "sp_glottic_ca", "cpg_hoarseness"],
-    "further_reading": [103, 104, 356],
+    "sources": [
+      "sp_lxca",
+      "sp_glottic_ca",
+      "cpg_hoarseness"
+    ],
+    "further_reading": [
+      103,
+      104,
+      356
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Squamous cell carcinoma makes up the vast majority of laryngeal cancers [1].",
-        "Tobacco and alcohol are the main risk factors and act synergistically [1].",
-        "The glottis is the most common laryngeal subsite [2]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "The glottis has sparse lymphatics, so early glottic cancers rarely spread to neck nodes [2].",
-        "Spread to the supraglottis, subglottis, paraglottic space and thyroid cartilage raises stage and nodal risk [1][2].",
-        "Precursor lesions: leukoplakia and dysplasia [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Persistent hoarseness is the earliest symptom [2].",
-        "Later: dyspnea, stridor, dysphagia, odynophagia, referred otalgia, hemoptysis or a neck mass [1][2]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Leukoplakia or dysplasia, papilloma, granuloma, polyp, granulomatous disease (tuberculosis, fungal) [1]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Laryngoscopy with stroboscopy; check vocal fold mobility [2][3].",
-        "Direct laryngoscopy with biopsy to confirm and map the tumor [1].",
-        "Contrast CT of the neck (or MRI) to assess cartilage, paraglottic and pre-epiglottic spread and nodes; chest imaging; PET-CT for advanced disease [1].",
-        "Staging (AJCC 8th edition, glottis): T1a one fold, T1b both folds, T2 extends to supraglottis or subglottis or impaired mobility, T3 fixed fold or paraglottic space or inner cortex of thyroid cartilage, T4a through the outer cortex or beyond the larynx, T4b prevertebral space, carotid encasement or mediastinum [1][2]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Early disease (T1 to T2): single modality, either radiation therapy or transoral laser microsurgery, with similar local control [1][2].",
-        "Advanced disease: larynx preservation with concurrent chemoradiation for selected T3, or total laryngectomy [1].",
-        "T4a with cartilage destruction is generally treated with total laryngectomy and adjuvant therapy [1].",
-        "Smoking cessation improves outcomes [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Head and neck tumor board: radiation oncology, medical oncology, speech-language pathology, dietitian, dental evaluation before radiation [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "The VA Larynx trial (1991) and RTOG 91-11 established organ-preservation approaches for advanced laryngeal cancer [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Laryngeal cancer is one of the most common head and neck malignancies, about 1% of all cancers worldwide [2].",
+          "Tobacco and alcohol are the main risk factors [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "Glottic cancers have a low rate of lymphatic spread because of a sparse submucosal lymphatic supply [2].",
+          "Laryngeal cartilage resists direct invasion, but thyroid cartilage invasion often occurs in T4a disease [2].",
+          "Precursor lesions include leukoplakia and dysplasia [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Persistent hoarseness is the earliest symptom [2].",
+          "Later: dyspnea, stridor, dysphagia, odynophagia, referred otalgia or a neck mass [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Leukoplakia or dysplasia, papilloma, granuloma, polyp, granulomatous disease (tuberculosis, fungal) [1]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Flexible endoscopy in clinic, noting involvement of one or both cords and cord mobility [2].",
+          "Direct laryngoscopy with biopsy [1].",
+          "Cross-sectional imaging of the neck and chest; PET-CT for advanced disease [1].",
+          "AJCC 8th edition glottic T stage: T1a one fold, T1b both folds, T2 spread to supraglottis or subglottis or impaired mobility, T3 fixed fold or paraglottic space or inner thyroid cartilage cortex, T4a through outer cortex or beyond the larynx, T4b prevertebral space, carotid encasement or mediastinum [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Early T1-T2: single modality, transoral laser microsurgery or radiotherapy; a Cochrane review found equivalent survival and local control [2].",
+          "Radiotherapy may be preferred for T1b-T2 tumors involving the anterior commissure or when endoscopic exposure is poor [2].",
+          "Advanced disease: chemoradiotherapy or total laryngectomy [2]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Head and neck tumor board: radiation oncology, medical oncology, speech-language pathology, dietitian, dental evaluation before radiation [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "The VA Larynx trial (1991) and RTOG 91-11 established organ-preservation approaches for advanced laryngeal cancer [1]."
+        ]
+      }
     ]
   },
   {
@@ -427,43 +703,73 @@
     "icd10": "J05.10",
     "board_yield": "high",
     "definition": "Rapidly progressive infection and swelling of the epiglottis and surrounding supraglottic structures that can obstruct the airway.",
-    "sources": ["sp_epiglottitis", "sp_stridor"],
-    "further_reading": [60, 336],
+    "sources": [
+      "sp_epiglottitis",
+      "sp_stridor"
+    ],
+    "further_reading": [
+      60,
+      336
+    ],
     "sections": [
-      {"title": "Epidemiology", "lines": [
-        "Now about 3 times more common in adults than children, after the Haemophilus influenzae type b (Hib) vaccine [1].",
-        "The childhood-to-adult case ratio fell from 2.6:1 in 1980 to 0.4:1 in 1993; vaccine failures still occur [1].",
-        "In adults, supraglottitis has an annual incidence near 3 per 100,000 and a mortality rate around 1% [1]."
-      ]},
-      {"title": "Pathophysiology", "lines": [
-        "In adults the inflammation usually extends beyond the epiglottis to the aryepiglottic folds, arytenoids, valleculae and tongue base, so supraglottitis is the more accurate term [1].",
-        "Organisms: H influenzae (including non-type b), Streptococcus pneumoniae, group A and C streptococci, Staphylococcus aureus and others [1]."
-      ]},
-      {"title": "Presenting findings", "lines": [
-        "Sore throat and odynophagia out of proportion to the oral exam, muffled voice, drooling, fever [1].",
-        "Children: toxic appearance, tripod or sniffing position, stridor [1][2].",
-        "Lateral neck x-ray may show the thumb sign (swollen epiglottis), but should not delay airway care [1]."
-      ]},
-      {"title": "Differential diagnosis", "lines": [
-        "Croup, bacterial tracheitis, retropharyngeal or peritonsillar abscess, foreign body, angioedema [1][2]."
-      ]},
-      {"title": "Complete workup", "lines": [
-        "Children with suspected epiglottitis: avoid agitating the child (no tongue depressor, IV or lying flat) until the airway is secured [1].",
-        "Stable adults: flexible laryngoscopy is often feasible and confirms the diagnosis [1].",
-        "Blood and epiglottic cultures after the airway is safe [1]."
-      ]},
-      {"title": "Treatment", "lines": [
-        "Airway first: in children, secure it in the operating room with anesthesia and otolaryngology ready for a surgical airway [1].",
-        "Adults are often managed with close monitoring in an ICU, with a low threshold for awake fiberoptic intubation or tracheotomy [1].",
-        "Empiric IV antibiotics such as a third-generation cephalosporin plus coverage for MRSA when indicated [1].",
-        "Corticosteroids are commonly given, but evidence for benefit is limited [1]."
-      ]},
-      {"title": "Consultations and multidisciplinary care", "lines": [
-        "Anesthesia, critical care and infectious disease [1]."
-      ]},
-      {"title": "Current research and recent advances", "lines": [
-        "There is no consensus on the timing and need for airway intervention in adults [1]."
-      ]}
+      {
+        "title": "Epidemiology",
+        "lines": [
+          "Now about 3 times more common in adults than children, after the Haemophilus influenzae type b (Hib) vaccine [1].",
+          "The childhood-to-adult case ratio fell from 2.6:1 in 1980 to 0.4:1 in 1993; vaccine failures still occur [1].",
+          "In adults, supraglottitis has an annual incidence near 3 per 100,000 and a mortality rate around 1% [1]."
+        ]
+      },
+      {
+        "title": "Pathophysiology",
+        "lines": [
+          "In adults the inflammation usually extends beyond the epiglottis to the aryepiglottic folds, arytenoids, valleculae and tongue base, so supraglottitis is the more accurate term [1].",
+          "Organisms: H influenzae (including non-type b), Streptococcus pneumoniae, group A and C streptococci, Staphylococcus aureus and others [1]."
+        ]
+      },
+      {
+        "title": "Presenting findings",
+        "lines": [
+          "Classic triad, the 3 Ds: drooling, dysphagia and distress [1].",
+          "Also stridor, hoarseness, sore throat and refusal to eat or drink; children may sit in the tripod position [1].",
+          "Lateral neck x-ray may show the thumb sign, but misses about 20% of cases and should never be obtained before the airway is controlled [1]."
+        ]
+      },
+      {
+        "title": "Differential diagnosis",
+        "lines": [
+          "Croup, bacterial tracheitis, retropharyngeal or peritonsillar abscess, foreign body, angioedema [1][2]."
+        ]
+      },
+      {
+        "title": "Complete workup",
+        "lines": [
+          "Children: avoid exams, lying flat, IV placement and imaging that may precipitate obstruction; never use a tongue blade [1].",
+          "Adults not in extremis: close monitoring and flexible laryngoscopy by otolaryngology with anesthesia available [1].",
+          "In adults, an epiglottic thickness over 7 mm on lateral x-ray is highly accurate [1]."
+        ]
+      },
+      {
+        "title": "Treatment",
+        "lines": [
+          "Secure the airway first; if intubation is not feasible, perform a tracheostomy [1].",
+          "Then give empiric antibiotics such as cefuroxime, ceftriaxone or cefotaxime [1].",
+          "Corticosteroids may reduce edema and shorten intensive care stays [1].",
+          "Many otolaryngologists observe adults with mild to moderate swelling in intensive care with antibiotics and steroids [1]."
+        ]
+      },
+      {
+        "title": "Consultations and multidisciplinary care",
+        "lines": [
+          "Anesthesia, critical care and infectious disease [1]."
+        ]
+      },
+      {
+        "title": "Current research and recent advances",
+        "lines": [
+          "There is no consensus on the timing and need for airway intervention in adults [1]."
+        ]
+      }
     ]
   }
 ]

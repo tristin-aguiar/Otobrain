@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "laryngeal-cartilages-and-joints",
+    "name": "Laryngeal cartilages and joints",
+    "discipline": "Anatomy",
+    "board_yield": "high",
+    "sources": ["sp_larynx", "sp_vocalcords", "sp_cricoid", "sp_sgs"],
+    "further_reading": [52, 274, 280],
+    "why_it_matters": "The cartilage framework sets the landmarks for airway access, framework surgery and cancer staging [1][3].",
+    "core_concept": "Three unpaired cartilages (thyroid, cricoid, epiglottis) and three paired cartilages (arytenoid, corniculate, cuneiform) form the laryngeal skeleton. The cricoid is the only complete ring and the foundation for the arytenoids. Two synovial joints move the larynx: the cricothyroid joint tilts the thyroid on the cricoid to tense the vocal folds, and the cricoarytenoid joint lets the arytenoids rotate and glide to open and close the glottis [1][2][3].",
+    "mechanisms": [
+      "The cricoid sits at the level of C6 and has a narrow anterior arch and a wide posterior lamina [1].",
+      "The cricothyroid joint connects the thyroid cartilage to the cricoid [1].",
+      "The arytenoid has a vocal process (attachment of the vocal ligament) and a muscular process (attachment of the cricoarytenoid muscles) [2].",
+      "Its ball-and-socket articulation with the cricoid lets the arytenoid rotate to adduct or abduct the vocal ligament [2]."
+    ],
+    "clinical": [
+      "In young children the cricoid is the narrowest part of the airway, so cricothyrotomy is contraindicated [4].",
+      "The superior horn of the thyroid cartilage attaches to the hyoid via the thyrohyoid membrane and lateral thyrohyoid ligament [2].",
+      "A calcified triticeous cartilage in the lateral thyrohyoid ligament can be mistaken for a foreign body on imaging [2]."
+    ],
+    "deep_dive": [
+      {"title": "Cartilage and tumor spread", "body": "Laryngeal cartilage resists direct tumor invasion, but thyroid cartilage invasion is common in T4a disease; erosion through the outer cortex upstages a tumor."}
+    ],
+    "high_yield": [
+      "Only complete cartilaginous ring of the airway: cricoid [3][4].",
+      "Cricoid level: C6 [1].",
+      "Vocal process of the arytenoid: attachment of the vocal ligament [2]."
+    ],
+    "questions": [
+      {"q": "Why is needle or surgical cricothyrotomy avoided in young children?", "a": "The cricoid is the narrowest part of the young child's airway, so injury there risks stenosis [4]."},
+      {"q": "Which arytenoid process receives the vocal ligament?", "a": "The vocal process [2]."}
+    ]
+  },
+  {
+    "slug": "intrinsic-laryngeal-muscles",
+    "name": "Intrinsic laryngeal muscles",
+    "discipline": "Anatomy",
+    "board_yield": "high",
+    "sources": ["sp_lar_muscles", "sp_lar_nerves"],
+    "further_reading": [52, 274],
+    "why_it_matters": "Knowing each muscle's action and nerve explains the exam findings in vocal fold paralysis and guides botulinum toxin injection [1].",
+    "core_concept": "The intrinsic muscles are the cricothyroid, thyroarytenoid, lateral and posterior cricoarytenoid, and interarytenoid. All are supplied by the recurrent laryngeal nerve except the cricothyroid, which is supplied by the external branch of the superior laryngeal nerve. The posterior cricoarytenoid is the only abductor [1][2].",
+    "mechanisms": [
+      "Adductors: thyroarytenoid (vocalis), lateral cricoarytenoid and interarytenoid [1].",
+      "Abductor: posterior cricoarytenoid, the sole abductor; it abducts and externally rotates the arytenoid [1].",
+      "Lateral cricoarytenoid: from the lateral cricoid to the muscular process; adducts and internally rotates the arytenoid [1].",
+      "Interarytenoid (transverse arytenoid): works with the lateral cricoarytenoid to keep the glottis closed [1].",
+      "Thyroarytenoid: from the inner thyroid cartilage to the arytenoid; forms the body of the vocal fold [1].",
+      "Cricothyroid: supplied by the external branch of the superior laryngeal nerve [1][2]."
+    ],
+    "clinical": [
+      "During breathing the vocal folds rest abducted to enlarge the glottis and lower the work of breathing [1].",
+      "Bilateral posterior cricoarytenoid weakness leaves both folds near the midline, causing airway obstruction [1]."
+    ],
+    "deep_dive": [
+      {"title": "Embryologic origin", "body": "The cricothyroid and cricopharyngeus derive from the fourth pharyngeal arch, which is why they share the superior laryngeal (fourth arch) innervation; the other intrinsic muscles follow the sixth arch nerve, the recurrent laryngeal nerve."}
+    ],
+    "high_yield": [
+      "Only abductor: posterior cricoarytenoid [1].",
+      "Only intrinsic muscle not supplied by the recurrent laryngeal nerve: cricothyroid [1][2]."
+    ],
+    "questions": [
+      {"q": "Which muscle opens the glottis?", "a": "Posterior cricoarytenoid, the only abductor [1]."},
+      {"q": "Which intrinsic muscle is spared in recurrent laryngeal nerve injury?", "a": "Cricothyroid (external branch of the superior laryngeal nerve) [1][2]."}
+    ]
+  },
+  {
+    "slug": "laryngeal-nerves",
+    "name": "Laryngeal nerves: superior and recurrent",
+    "discipline": "Anatomy",
+    "board_yield": "high",
+    "sources": ["sp_lar_nerves", "sp_rln_anat", "sp_larynx"],
+    "further_reading": [52, 55, 56],
+    "why_it_matters": "Thyroid, neck and chest operations put these nerves at risk; their courses predict which side and which functions are lost [1][2].",
+    "core_concept": "Both laryngeal nerves come from the vagus. The superior laryngeal nerve divides into an internal branch (sensation above the vocal folds) and an external branch (motor to the cricothyroid). The recurrent laryngeal nerve gives motor supply to the other intrinsic muscles and sensation below the folds; it loops around the right subclavian artery on the right and the aortic arch on the left [1].",
+    "mechanisms": [
+      "Internal branch of the superior laryngeal nerve pierces the thyrohyoid membrane and carries sensation from the mucosa above the vocal folds [1].",
+      "External branch runs with the superior thyroid vessels and supplies the cricothyroid [1].",
+      "Recurrent laryngeal nerves provide sensation below the vocal folds [1].",
+      "Right recurrent nerve loops around the right subclavian artery; left loops under the aortic arch behind the ligamentum arteriosum [1][2]."
+    ],
+    "clinical": [
+      "A nonrecurrent laryngeal nerve occurs with an aberrant right subclavian artery arising after the left subclavian from the aortic arch [2].",
+      "The left nerve's longer intrathoracic course exposes it to chest tumors and cardiac and aortic surgery [2][3].",
+      "External branch injury (often during superior pole ligation) weakens pitch control because the cricothyroid is lost [1]."
+    ],
+    "deep_dive": [
+      {"title": "Tracheoesophageal groove", "body": "The left recurrent nerve ascends within the groove between the trachea and esophagus before entering the larynx [3]. In one series the nerve lay in the groove more often on the left (77%) than the right (65%) [2]."}
+    ],
+    "high_yield": [
+      "Internal superior laryngeal nerve: pierces the thyrohyoid membrane, sensation above the folds [1].",
+      "Right recurrent nerve: around the subclavian artery; left: around the aortic arch [1].",
+      "Nonrecurrent nerve: right side, with an aberrant right subclavian artery [2]."
+    ],
+    "questions": [
+      {"q": "Which nerve carries sensation from the supraglottis?", "a": "Internal branch of the superior laryngeal nerve [1]."},
+      {"q": "Which vascular anomaly goes with a nonrecurrent laryngeal nerve?", "a": "An aberrant right subclavian artery arising after the left subclavian artery [2]."}
+    ]
+  },
+  {
+    "slug": "embryology-of-the-larynx",
+    "name": "Embryology of the larynx",
+    "discipline": "Embryology",
+    "board_yield": "medium",
+    "sources": ["sp_larynx", "sp_vocalcords", "sp_lar_muscles"],
+    "further_reading": [301],
+    "why_it_matters": "Failures of separation and recanalization explain congenital webs, atresia and laryngotracheal clefts [1].",
+    "core_concept": "The larynx starts in the first 4 weeks as the laryngotracheal groove in the floor of the primitive pharynx. The esophagotracheal septum separates airway from gut around week 5. The lining comes from endoderm; cartilages and muscles come from pharyngeal arch mesenchyme. The epithelium temporarily fills the lumen and recanalizes around week 10 [1][2].",
+    "mechanisms": [
+      "Laryngotracheal groove appears in the primitive pharyngeal floor within the first 4 weeks [1].",
+      "Esophagotracheal septum forms around week 5, separating the respiratory tract from the esophagus [1].",
+      "Lining is endodermal; cartilages and muscles come from the third, fourth and sixth arches [1][2].",
+      "Most laryngeal structures come from the fourth arch, including the thyroid cartilage, cuneiform cartilages, part of the epiglottis, the superior laryngeal nerve, cricopharyngeus and cricothyroid [3].",
+      "Epithelium obliterates the lumen, then recanalizes during week 10 [1]."
+    ],
+    "clinical": [
+      "Incomplete recanalization leaves a glottic web, or atresia when complete [1].",
+      "Incomplete septation leaves a laryngotracheal cleft [1]."
+    ],
+    "deep_dive": [
+      {"title": "Arch, nerve and muscle", "body": "Fourth arch derivatives are supplied by the superior laryngeal nerve, and sixth arch derivatives by the recurrent laryngeal nerve, which explains why the cricothyroid is the one intrinsic muscle with superior laryngeal nerve supply [2][3]."}
+    ],
+    "high_yield": [
+      "Laryngotracheal groove: first 4 weeks [1].",
+      "Recanalization: week 10 [1].",
+      "Fourth arch: thyroid cartilage, cricothyroid, superior laryngeal nerve [3]."
+    ],
+    "questions": [
+      {"q": "Failure of what process causes a congenital glottic web?", "a": "Recanalization of the laryngeal lumen around week 10 [1]."},
+      {"q": "Which arch gives the thyroid cartilage and cricothyroid muscle?", "a": "The fourth pharyngeal arch [3]."}
+    ]
+  },
+  {
+    "slug": "vocal-fold-layered-structure",
+    "name": "Layered structure of the vocal fold",
+    "discipline": "Anatomy",
+    "board_yield": "high",
+    "sources": ["sp_vocalcords", "sp_reinke", "sp_strobe"],
+    "further_reading": [52, 280],
+    "why_it_matters": "Most benign lesions and phonosurgery happen in the superficial lamina propria, so the layers explain both disease and surgical technique [1][2].",
+    "core_concept": "From deep to superficial the vocal fold has five layers: thyroarytenoid muscle, deep lamina propria, intermediate lamina propria, superficial lamina propria and squamous epithelium. The intermediate and deep layers form the vocal ligament. The loose, gelatinous superficial layer (Reinke space) lets the cover vibrate over the body [1][2].",
+    "mechanisms": [
+      "Five layers, deep to superficial: thyroarytenoid muscle, deep, intermediate and superficial lamina propria, squamous epithelium [1].",
+      "Deep and intermediate lamina propria together form the vocal ligament [1].",
+      "Superficial lamina propria gives a gelatinous surface on which the folds vibrate [1].",
+      "Reinke space lies superficial to the vocal ligament, bounded by the superior and inferior arcuate lines [2].",
+      "The cover and body move as two functional parts during the mucosal wave [3]."
+    ],
+    "clinical": [
+      "Reinke edema is swelling of the superficial lamina propria [2].",
+      "Microflap surgery enters the superficial lamina propria and preserves the vocal ligament [2]."
+    ],
+    "deep_dive": [
+      {"title": "Body-cover model", "body": "The cover (epithelium and superficial lamina propria) vibrates over the stiffer body (vocal ligament and muscle). Scar or lesions that stiffen the cover reduce or stop the mucosal wave seen on stroboscopy [1][3]."}
+    ],
+    "high_yield": [
+      "Vocal ligament = intermediate + deep lamina propria [1].",
+      "Reinke space = superficial lamina propria [2]."
+    ],
+    "questions": [
+      {"q": "Which two layers make the vocal ligament?", "a": "Intermediate and deep lamina propria [1]."},
+      {"q": "Which layer swells in Reinke edema?", "a": "The superficial lamina propria (Reinke space) [2]."}
+    ]
+  },
+  {
+    "slug": "phonation-and-mucosal-wave",
+    "name": "Phonation, the mucosal wave and stroboscopy",
+    "discipline": "Physiology",
+    "board_yield": "high",
+    "sources": ["sp_strobe", "sp_vocalcords"],
+    "further_reading": [52, 53, 280],
+    "why_it_matters": "Stroboscopy is the main tool for diagnosing vibratory problems, and reading it requires knowing how the mucosal wave forms [1].",
+    "core_concept": "Air pressure below closed vocal folds pushes them apart from inferior to superior. Fast airflow through the open glottis creates negative pressure (Bernoulli effect), and with tissue elasticity the folds close again, also from inferior to superior. The traveling ripple across the cover is the mucosal wave. Stroboscopy flashes light slightly below the voice's fundamental frequency, so successive images catch successive phases and appear as slow motion [1].",
+    "mechanisms": [
+      "Subglottic pressure opens the folds; fast airflow then creates negative pressure (Bernoulli effect) [1].",
+      "Closure follows from inferior to superior [1].",
+      "The wave travels upward and laterally across the folds, with the cover and body acting as two functional parts [1].",
+      "A microphone estimates the fundamental frequency, and the strobe fires slightly below it [1]."
+    ],
+    "clinical": [
+      "Diplophonia (two pitches at once) disrupts the frequency estimate and causes irregular, unreliable stroboscopy images [1].",
+      "Lesions or scar that stiffen the cover reduce the mucosal wave at that site [1]."
+    ],
+    "deep_dive": [
+      {"title": "Talbot's law is not the explanation", "body": "The slow-motion effect has historically been attributed to Talbot's law, which concerns perceived brightness; that attribution is mistaken. The effect comes from sampling successive phases of many cycles [1]."}
+    ],
+    "high_yield": [
+      "Strobe rate: slightly below the fundamental frequency [1].",
+      "Glottic closure: inferior to superior [1]."
+    ],
+    "questions": [
+      {"q": "Why does stroboscopy fail in a patient with diplophonia?", "a": "Two simultaneous pitches disrupt the fundamental frequency estimate, so the flashes are irregular [1]."},
+      {"q": "What creates the negative pressure that helps close the glottis?", "a": "Fast airflow through the open glottis (Bernoulli effect) [1]."}
+    ]
+  },
+  {
+    "slug": "airway-protection-during-swallowing",
+    "name": "Airway protection during swallowing",
+    "discipline": "Physiology",
+    "board_yield": "medium",
+    "sources": ["sp_swallow", "sp_lar_nerves", "sp_glottic_insuff"],
+    "further_reading": [52, 215],
+    "why_it_matters": "Aspiration after nerve injury or surgery follows from losing one of the larynx's protective layers [1][3].",
+    "core_concept": "During the pharyngeal stage of swallowing, the hyoid and larynx rise, the epiglottis tilts over the inlet, and the vocal folds adduct so the glottis forms a barrier to the trachea. Sensation from the laryngeal mucosa above the folds (internal superior laryngeal nerve) triggers protective responses [1][2].",
+    "mechanisms": [
+      "Suprahyoid muscles (digastric, stylohyoid, geniohyoid, mylohyoid) elevate the hyoid and larynx [1].",
+      "Infrahyoid muscles, supplied by the ansa cervicalis, stabilize and position the hyoid and larynx [1].",
+      "Epiglottic closure and vocal fold adduction keep the bolus out of the trachea [1].",
+      "Internal branch of the superior laryngeal nerve gives sensation above the folds [2]."
+    ],
+    "clinical": [
+      "Glottic insufficiency (for example vocal fold paralysis) causes coughing and choking from aspiration [3].",
+      "Loss of supraglottic sensation lets material enter the larynx without triggering a cough (silent aspiration) [2]."
+    ],
+    "deep_dive": [
+      {"title": "Innervation of the pharyngeal stage", "body": "Pharyngeal sensation is mainly glossopharyngeal; the vagus, including the recurrent laryngeal branch, gives motor supply critical for pharyngeal and laryngeal action [1]."}
+    ],
+    "high_yield": [
+      "Glottic closure is the last barrier before the trachea [1].",
+      "Supraglottic sensation: internal superior laryngeal nerve [2]."
+    ],
+    "questions": [
+      {"q": "Which muscle group raises the hyoid and larynx in swallowing?", "a": "The suprahyoid muscles [1]."}
+    ]
+  },
+  {
+    "slug": "hpv-biology-in-respiratory-papillomatosis",
+    "name": "HPV biology in respiratory papillomatosis",
+    "discipline": "Microbiology",
+    "board_yield": "high",
+    "sources": ["sp_papilloma", "fda_papzimeos"],
+    "further_reading": [209, 314],
+    "why_it_matters": "HPV type predicts the course of papillomatosis and is the target of the newest treatments [1][2].",
+    "core_concept": "Respiratory papillomas are driven mainly by low-risk HPV 6 and 11, the same types that cause genital warts. Juvenile disease follows vertical transmission at birth. Papillomas prefer squamociliary junctions, and surgery that creates new junctions can seed new disease. Malignant transformation is uncommon and depends mostly on HPV type [1].",
+    "mechanisms": [
+      "HPV 6 and 11 are the types most related to the disease; HPV 16 and 18 can also be found [1].",
+      "Juvenile-onset: vertical transmission during birth; longer labor in a first birth means longer exposure [1].",
+      "Adult-onset transmission is thought to be through oral sex [1].",
+      "Iatrogenic squamociliary junctions can become new foci of papilloma [1]."
+    ],
+    "clinical": [
+      "Malignant transformation occurs in up to 1% to 4% and is more common in adults [1].",
+      "Papzimeos (zopapogene imadenovec), approved Aug 14, 2025, is an adenoviral vector immunotherapy that targets HPV 6 and 11 [2]."
+    ],
+    "deep_dive": [
+      {"title": "Viral load in laser plume", "body": "HPV 6 and 11 DNA has been recovered from the surgical field, but the amount of active virus in laser smoke is thought to be too small for transmission; precautions are still advised [1]."}
+    ],
+    "high_yield": [
+      "RRP types: HPV 6 and 11 [1].",
+      "Juvenile risk factors: first-born, primigravid mother, maternal genital warts [1]."
+    ],
+    "questions": [
+      {"q": "Why avoid injuring normal mucosa when removing papillomas?", "a": "It can create a new squamociliary junction where papilloma grows [1]."},
+      {"q": "What does Papzimeos target?", "a": "Cells infected with HPV 6 and 11 [2]."}
+    ]
+  },
+  {
+    "slug": "laryngeal-subsites-and-lymphatic-spread",
+    "name": "Laryngeal subsites, spaces and lymphatic spread",
+    "discipline": "Oncology",
+    "board_yield": "high",
+    "sources": ["sp_lxca", "sp_glottic_ca"],
+    "further_reading": [103, 102],
+    "why_it_matters": "Lymphatic density by subsite decides whether the neck needs treatment in laryngeal cancer [1].",
+    "core_concept": "The supraglottis has rich lymphatics, so supraglottic cancers spread to nodes early and often bilaterally. The glottis has sparse lymphatics, so early glottic cancer rarely reaches nodes unless it extends beyond the glottis. The subglottis also has sparse drainage, mainly to levels IV and VI. The pre-epiglottic and paraglottic spaces are fat-filled routes for deep spread [1][2].",
+    "mechanisms": [
+      "Supraglottic cancers: 55% have clinical nodal disease at presentation and 16% contralateral [1].",
+      "Glottic tumors: sparse lymphatic supply, low nodal risk unless they extend beyond the glottis [1][2].",
+      "Subglottic tumors: sparse drainage, mainly to levels IV and VI [1].",
+      "Supraglottic tumors can invade the pre-epiglottic fat, then the vallecula and tongue base [1]."
+    ],
+    "clinical": [
+      "Firm fullness above the thyroid notch suggests pre-epiglottic space invasion; thyroid cartilage tenderness suggests direct extension [1].",
+      "Early glottic cancer treatment addresses only the primary tumor, because the neck is low risk [1].",
+      "CT shows the subglottis, pre-epiglottic space, paraglottic space and inner thyroid cartilage, which laryngoscopy cannot [1]."
+    ],
+    "deep_dive": [
+      {"title": "Why the glottis is different", "body": "Sparse submucosal lymphatics at the free edge are the reason early glottic carcinoma rarely metastasizes and can be treated with single-modality laser surgery or radiation [2]."}
+    ],
+    "high_yield": [
+      "Supraglottic cancer: 55% nodal at presentation [1].",
+      "Subglottic drainage: levels IV and VI [1]."
+    ],
+    "questions": [
+      {"q": "Why can early glottic cancer be treated without addressing the neck?", "a": "The glottis has sparse lymphatics, so nodal spread is uncommon unless the tumor extends beyond it [1][2]."},
+      {"q": "Which nodal levels drain the subglottis?", "a": "Mainly levels IV and VI [1]."}
+    ]
+  },
+  {
+    "slug": "pediatric-airway-dimensions",
+    "name": "Pediatric airway and subglottic dimensions",
+    "discipline": "Anatomy",
+    "board_yield": "high",
+    "sources": ["sp_sgs", "sp_stridor", "sp_cricoid"],
+    "further_reading": [179, 208, 211],
+    "why_it_matters": "Small changes in subglottic size cause large changes in airflow in infants, which drives tube sizing, stenosis grading and airway emergencies [1].",
+    "core_concept": "In children the subglottis, inside the complete cricoid ring, is the narrowest part of the airway. The full-term neonatal subglottic lumen averages 4.5 to 5.5 mm and about 3.5 mm in premature infants; adults reach about 11.6 mm in women and 15 mm in men. Stenosis in neonates is defined as under 4 mm (term) or 3 mm (premature) [1].",
+    "mechanisms": [
+      "Subglottis: from about 1 cm below the ventricle to the lower border of the cricoid [1].",
+      "Narrowest part of the pediatric airway: the subglottis [1].",
+      "Term neonate lumen 4.5 to 5.5 mm; premature about 3.5 mm [1].",
+      "Adult size: about 11.6 mm in women, 15 mm in men [1]."
+    ],
+    "clinical": [
+      "Neonatal subglottic stenosis: lumen under 4 mm in term or 3 mm in premature infants [1].",
+      "Congenital lesions such as laryngomalacia, tracheomalacia and subglottic stenosis usually present within the first month [2].",
+      "Cuff pressure above the mucosal capillary perfusion pressure (about 30 mmHg) can cause ischemia within 15 minutes [1]."
+    ],
+    "deep_dive": [
+      {"title": "Sizing the airway", "body": "Stenosis is graded by finding the smallest endotracheal tube that passes and comparing it with the size expected for age (Cotton-Myer) [1]."}
+    ],
+    "high_yield": [
+      "Narrowest pediatric airway: subglottis (cricoid) [1][3].",
+      "Neonatal stenosis: under 4 mm term, under 3 mm premature [1]."
+    ],
+    "questions": [
+      {"q": "What subglottic diameter defines stenosis in a full-term neonate?", "a": "Less than 4 mm [1]."},
+      {"q": "What tracheal mucosal perfusion pressure should cuff pressure stay below?", "a": "About 30 mmHg [1]."}
+    ]
+  }
+]
