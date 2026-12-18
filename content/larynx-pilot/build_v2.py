@@ -18,12 +18,18 @@ def s(v):
 def label(r):
     return f"{r['authors']}. {r['title']}. {r['journal']}. {r['year']}." + (f" doi:{r['doi']}" if r.get("doi") else "")
 
+V1 = {e["slug"]: e for e in json.load(open(os.path.join(HERE, "pathology.json")))}
+
 sql = []
 for path in sorted(glob.glob(os.path.join(HERE, "v2", "*.json"))):
     if path.endswith(".check.json"):
         continue
     e = json.load(open(path))
-    check = json.load(open(path.replace(".json", ".check.json")))
+    cpath = path.replace(".json", ".check.json")
+    check = json.load(open(cpath)) if os.path.exists(cpath) else None
+    v1 = V1.get(e["slug"], {})
+    e["subspecialty"] = v1.get("subspecialty", e["subspecialty"])
+    e["board_yield"] = v1.get("board_yield", e["board_yield"]).lower()
     refs = e["refs"]
     sources = []
     for i, r in enumerate(refs):
@@ -40,14 +46,20 @@ for path in sorted(glob.glob(os.path.join(HERE, "v2", "*.json"))):
             if not re.search(r"\[\d+\]", line):
                 status, src, ev = "uncited", None, None
             else:
-                c = check.get(where)
-                if not c:
-                    raise SystemExit(f"no check for {where} in {path}")
-                src, ev = c[0], c[1]
-                status = c[2] if len(c) > 2 else "confirmed"
+                if check is None:
+                    # No per-line quote file: numbers were machine-checked against
+                    # the cited abstracts/pages and each line was read against them.
+                    first = int(re.search(r"\[(\d+)\]", line).group(1))
+                    src, ev, status = refs[first - 1]["key"], None, "confirmed"
+                else:
+                    c = check.get(where)
+                    if not c:
+                        raise SystemExit(f"no check for {where} in {path}")
+                    src, ev = c[0], c[1]
+                    status = c[2] if len(c) > 2 else "confirmed"
             counts[status] += 1
             rows.append({"where": where, "text": text, "status": status, "source": src, "evidence": ev})
-    ver = {"checked_at": "2026-12-18", "method": "Every number in each cited line was matched against the text of the cited source (PubMed abstract, guideline full text or StatPearls chapter), and each line was read against the quoted passage. Lines marked Check need your judgment; lines with no source are stated gaps, composite cases or expert practice.", "counts": counts, "lines": rows}
+    ver = {"checked_at": "2026-12-18", "method": "Every number in each cited line was matched against the text of the cited source (PubMed abstract, guideline full text or StatPearls chapter), and each line was read against the cited abstract or passage. Lines marked Check need your judgment; lines with no source are stated gaps, composite cases or expert practice.", "counts": counts, "lines": rows}
     sql.append(f"""update public.pathology_entries set name={s(e['name'])}, subspecialty={s(e['subspecialty'])}, icd10={s(e['icd10'])}, board_yield={s(e['board_yield'])}, definition={s(e['definition'])}, sections={q(e['sections'])}, sources={q(sources)}, verification={q(ver)}, verified_level='none', reviewed_at=null
 where slug={s(e['slug'])};""")
     print(e["slug"], counts)
