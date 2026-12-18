@@ -4,16 +4,19 @@ import { RecentGuides } from "@/components/GuideClient";
 import { UrgencyDotClient as UrgencyDot } from "@/components/UrgencyDotClient";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { fmtDate } from "@/lib/format";
+import { ItemRow } from "@/components/calendar";
+import type { CalendarItem } from "@/lib/calendar";
 
 export const metadata = { title: "Home" };
 
 export default async function Home() {
   const { supabase, user, profile } = await getSessionProfile();
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
-  const [{ data: emergent }, { data: reading }, { data: posts }] = await Promise.all([
+  const [{ data: emergent }, { data: reading }, { data: posts }, { data: todayItems }] = await Promise.all([
     supabase.from("consult_guides").select("id, slug, title, urgency").eq("urgency", "Emergent").eq("published", true).order("title"),
     supabase.from("chapter_progress").select("chapter_id, status, scheduled_for").eq("user_id", user!.id).in("status", ["Reading", "Scheduled"]).order("scheduled_for"),
     supabase.from("posts").select("slug, title, category, publish_at").eq("status", "published").order("publish_at", { ascending: false }).limit(1),
+    supabase.from("calendar_items").select("*").eq("user_id", user!.id).eq("day", today).order("kind").order("id"),
   ]);
   const due = (reading || []).filter((r: any) => r.status === "Reading" || (r.scheduled_for && r.scheduled_for <= today)).slice(0, 3);
   const chapterIds = due.map((r: any) => r.chapter_id);
@@ -29,6 +32,21 @@ export default async function Home() {
         <h1 className="page-title">{first ? `Hi, ${first}` : "Home"}</h1>
         <SearchBox />
       </header>
+
+      <section className="home-block" aria-label="Today on my calendar">
+        <h2 className="group-title">Today on my calendar</h2>
+        {todayItems && todayItems.length > 0 ? (
+          <div className="card" style={{ padding: "6px 16px" }}>
+            <ul className="cal-items">
+              {(todayItems as CalendarItem[]).map((i) => <ItemRow key={i.id} item={i} returnTo="/" />)}
+            </ul>
+          </div>
+        ) : (
+          <p className="small muted" style={{ margin: 0 }}>
+            Nothing planned today. <Link href={`/calendar?day=${today}&add=1#day`}>Add a case or to-do</Link>.
+          </p>
+        )}
+      </section>
 
       {!!emergent?.length && (
         <section className="home-block" aria-label="Emergent consult guides">
