@@ -1,0 +1,107 @@
+# format: item_type|item_slug|kind|front-or-cloze|back (basic only)|extra
+P|vocal-fold-nodules|cloze|First-line treatment for vocal fold nodules, including in children, is {{c1::voice (speech) therapy}}.||Surgery is reserved for lesions that do not respond.
+P|vocal-fold-nodules|cloze|AAO-HNS guideline: perform laryngoscopy when dysphonia fails to resolve or improve within {{c1::4 weeks}}, or sooner if a serious cause is suspected.||
+P|vocal-fold-nodules|basic|Dysphonia: should CT or MRI be ordered before the larynx is visualized?|No. The AAO-HNS guideline recommends against imaging before laryngoscopy for a primary voice complaint.|
+P|vocal-fold-nodules|basic|A unilateral or clearly asymmetric "nodule" should make you think of what?|Polyp, cyst or neoplasm. True nodules are bilateral and roughly symmetric.|
+P|vocal-fold-nodules|cloze|In children, vocal fold nodules show a {{c1::male}} predominance in most series.||
+P|vocal-fold-nodules|basic|What should a clinician do before prescribing voice therapy for dysphonia?|Perform (or refer for) laryngoscopy and share the findings with the speech-language pathologist.|
+P|vocal-fold-polyp|cloze|Vocal fold polyps are {{c1::phonotraumatic}} in origin: strain ruptures vessels in the lamina propria.||
+P|vocal-fold-polyp|basic|Name the three histologic types of vocal fold polyp.|Gelatinous (translucent), fibrous (organized) and angiomatous (hemorrhagic).|
+P|vocal-fold-polyp|cloze|Angiomatous polyps predominate in {{c1::men}}; gelatinous polyps predominate in {{c2::women}}.||
+P|vocal-fold-polyp|cloze|The most discussed etiologic cofactor for vocal fold polyps is {{c1::smoking}}.||Reflux and heavy voice use also contribute.
+P|vocal-fold-polyp|basic|Can voice therapy alone treat a vocal fold polyp?|Sometimes. Therapy alone may be effective, and it is used alongside surgery for lesions that persist.|
+P|reinke-edema|cloze|Reinke edema is swelling of the {{c1::superficial lamina propria}}.||Also called polypoid corditis.
+P|reinke-edema|cloze|The most significant risk factor for Reinke edema is {{c1::smoking}}.||
+P|reinke-edema|cloze|Up to {{c1::80%}} of patients with Reinke edema are female.||Peak in the fifth and sixth decades.
+P|reinke-edema|basic|What is the typical voice complaint in Reinke edema?|Slowly progressive deepening of the voice with hoarseness.|
+P|reinke-edema|basic|Where is the surgical incision made for Reinke edema?|Along the arcuate line on the superior surface of the vocal fold, then the gelatinous material is removed.|
+P|reinke-edema|basic|Name three conditions associated with Reinke edema besides smoking.|Laryngopharyngeal reflux, vocal abuse and hypothyroidism.|
+P|recurrent-respiratory-papillomatosis|cloze|Recurrent respiratory papillomatosis is caused mainly by HPV types {{c1::6 and 11}}.||
+P|recurrent-respiratory-papillomatosis|basic|Juvenile-onset RRP: three classic risk factors?|First-born child, primigravid (first-time) mother, recently acquired maternal genital warts.|Linked to vertical transmission at birth.
+P|recurrent-respiratory-papillomatosis|cloze|Malignant transformation of laryngeal papilloma occurs in up to {{c1::1% to 4%}} of cases and is more common in adults.||
+P|recurrent-respiratory-papillomatosis|basic|Why avoid tracheostomy in RRP when possible?|It creates a transition zone that predisposes to distal spread of papilloma.|
+P|recurrent-respiratory-papillomatosis|cloze|Gold-standard surgery for RRP: suspension microlaryngoscopy with {{c1::CO2 laser}} removal.||Microdebriders and cold instruments are also used.
+P|recurrent-respiratory-papillomatosis|basic|When is adjuvant therapy considered in RRP?|More than 4 surgeries in 1 year, rapid regrowth, or distal spread.|Options: cidofovir, bevacizumab, interferon and others.
+P|recurrent-respiratory-papillomatosis|cloze|In Aug 2025 the FDA approved {{c1::zopapogene imadenovec (Papzimeos)}} for adults with RRP needing 3 or more surgeries a year.||Adenoviral vector immunotherapy against HPV 6 and 11.
+P|recurrent-respiratory-papillomatosis|cloze|In the Papzimeos trial, {{c1::51%}} of patients needed no surgery in the 12 months after treatment.||18 of 35; single-arm, open-label.
+P|recurrent-respiratory-papillomatosis|cloze|RRP is the {{c1::second}} most common benign laryngeal neoplasm in children.||
+P|unilateral-vocal-fold-paralysis|cloze|The recurrent laryngeal nerve supplies all intrinsic laryngeal muscles except the {{c1::cricothyroid}}.||
+P|unilateral-vocal-fold-paralysis|basic|Why is the left recurrent laryngeal nerve more often injured?|It loops under the aortic arch (behind the ligamentum arteriosum), giving a longer course through the chest.|
+P|unilateral-vocal-fold-paralysis|basic|Unexplained unilateral vocal fold paralysis: what region should imaging cover?|Skull base through the thoracic inlet and aortic arch (add brain imaging if neurologic signs).|
+P|unilateral-vocal-fold-paralysis|basic|Which tests separate neurogenic paralysis from cricoarytenoid fixation?|Laryngeal electromyography and palpation of the arytenoid under anesthesia.|
+P|unilateral-vocal-fold-paralysis|basic|Why use temporary injection augmentation early in vocal fold paralysis?|It helps while recovery is still possible and previews the benefit of medialization.|
+P|unilateral-vocal-fold-paralysis|cloze|The classic voice in unilateral vocal fold paralysis is {{c1::breathy and weak}}, with reduced vocal endurance.||
+P|laryngopharyngeal-reflux|cloze|About {{c1::10%}} of otolaryngology clinic patients have symptoms of laryngopharyngeal reflux.||
+P|laryngopharyngeal-reflux|basic|Should you prescribe a PPI for isolated hoarseness thought to be reflux, without laryngoscopy?|No. The AAO-HNS guideline recommends against antireflux medicine for isolated dysphonia without visualizing the larynx.|
+P|laryngopharyngeal-reflux|cloze|The {{c1::Reflux Symptom Index (RSI)}} is a validated patient-reported measure used to grade and monitor LPR.||
+P|laryngopharyngeal-reflux|basic|How can LPR injure the larynx even when reflux is not acidic?|Pepsin can be taken up by laryngeal cells and cause injury in nonacidic reflux.|
+P|laryngopharyngeal-reflux|basic|Name two laryngoscopic findings associated with LPR.|Pseudosulcus vocalis and infraglottic edema; also posterior commissure and postcricoid thickening.|Findings are nonspecific.
+P|laryngopharyngeal-reflux|basic|Which LPR patients may be candidates for Nissen fundoplication?|Those needing ongoing or increasing acid suppression.|
+P|laryngomalacia|cloze|Laryngomalacia is the leading cause of {{c1::extrathoracic airway obstruction (stridor)}} in infants.||
+P|laryngomalacia|cloze|Laryngomalacia symptoms abate in most infants by {{c1::12 to 18 months}} without surgery.||
+P|laryngomalacia|basic|Classic laryngoscopic findings in laryngomalacia?|Omega-shaped epiglottis tethered by short aryepiglottic folds, and redundant arytenoid mucosa prolapsing over the glottis.|
+P|laryngomalacia|cloze|Initial surgical treatment of choice for severe laryngomalacia: {{c1::supraglottoplasty}}.||Top reasons: worsening airway symptoms and failure to thrive.
+P|laryngomalacia|cloze|About {{c1::5%}} of infants with laryngomalacia have a concurrent structural lower airway lesion.||Flexible laryngoscopy alone will not reliably find it.
+P|laryngomalacia|basic|Why is airway fluoroscopy not recommended for infant stridor?|Low sensitivity and added radiation.|
+P|laryngomalacia|basic|Why is a modified barium swallow preferred in feeding infants with laryngomalacia?|Aspiration may be silent and missed clinically.|
+P|subglottic-stenosis|cloze|Cotton-Myer grade 1 is {{c1::0% to 50%}} obstruction.||
+P|subglottic-stenosis|cloze|Cotton-Myer grade 2 is {{c1::51% to 70%}} obstruction.||
+P|subglottic-stenosis|cloze|Cotton-Myer grade 3 is {{c1::71% to 99%}} obstruction.||Grade 4 = complete obstruction.
+P|subglottic-stenosis|cloze|The most common cause of acquired subglottic stenosis is {{c1::prolonged endotracheal intubation}}.||
+P|subglottic-stenosis|cloze|Idiopathic subglottic stenosis typically affects {{c1::white women around menopause}}.||
+P|subglottic-stenosis|basic|Treatment approach by Cotton-Myer grade?|Grades 1 to 2: observation or endoscopic treatment. Grades 3 to 4: often open surgery (laryngotracheal reconstruction or cricotracheal resection).|
+P|subglottic-stenosis|basic|Adult with subglottic stenosis and no intubation history: which systemic disease must you look for?|Granulomatosis with polyangiitis (and other autoimmune disease).|
+P|glottic-squamous-cell-carcinoma|basic|Why does early glottic cancer rarely spread to neck nodes?|The glottis has a sparse submucosal lymphatic supply.|
+P|glottic-squamous-cell-carcinoma|cloze|Glottic T1a involves {{c1::one}} vocal fold; T1b involves {{c2::both}}.||AJCC 8th edition.
+P|glottic-squamous-cell-carcinoma|cloze|A fixed vocal fold in glottic cancer is stage {{c1::T3}}.||
+P|glottic-squamous-cell-carcinoma|cloze|Glottic cancer through the outer cortex of the thyroid cartilage is stage {{c1::T4a}}.||
+P|glottic-squamous-cell-carcinoma|basic|Main single-modality options for T1 to T2 glottic cancer?|Transoral laser microsurgery or radiotherapy. A Cochrane review found equivalent survival and local control.|
+P|glottic-squamous-cell-carcinoma|basic|When might radiotherapy be preferred over laser surgery for early glottic cancer?|T1b to T2 tumors involving the anterior commissure, or when endoscopic exposure is poor.|
+P|glottic-squamous-cell-carcinoma|cloze|The earliest symptom of glottic cancer is {{c1::persistent hoarseness}}.||
+P|acute-epiglottitis-supraglottitis|cloze|The classic triad of epiglottitis is the 3 Ds: {{c1::drooling, dysphagia and distress}}.||
+P|acute-epiglottitis-supraglottitis|cloze|Since the Hib vaccine, epiglottitis is about {{c1::3 times}} more common in adults than children.||
+P|acute-epiglottitis-supraglottitis|basic|Suspected epiglottitis in a child: what should you avoid?|Tongue blade, lying flat, IV placement, imaging and any agitation until the airway is secured.|
+P|acute-epiglottitis-supraglottitis|cloze|The lateral neck x-ray sign of epiglottitis is the {{c1::thumb sign}}.||It misses about 20% of cases; never delay airway care for it.
+P|acute-epiglottitis-supraglottitis|basic|Adult supraglottitis: epiglottic thickness on lateral x-ray that strongly supports the diagnosis?|More than 7 mm (normal about 3 to 5 mm).|
+P|acute-epiglottitis-supraglottitis|basic|Empiric antibiotics for epiglottitis after the airway is secured?|A second- or third-generation cephalosporin: cefuroxime, ceftriaxone or cefotaxime.|
+P|acute-epiglottitis-supraglottitis|basic|Why is "supraglottitis" the better term in adults?|Inflammation usually extends beyond the epiglottis to the arytenoids, aryepiglottic folds, valleculae and tongue base.|
+B|laryngeal-cartilages-and-joints|cloze|The only complete cartilaginous ring of the airway is the {{c1::cricoid}}.||
+B|laryngeal-cartilages-and-joints|cloze|The cricoid cartilage lies at the level of {{c1::C6}}.||
+B|laryngeal-cartilages-and-joints|basic|Which arytenoid process receives the vocal ligament?|The vocal process.|The muscular process receives the cricoarytenoid muscles.
+B|laryngeal-cartilages-and-joints|basic|Why is cricothyrotomy contraindicated in young children?|The cricoid is the narrowest part of the young child's airway.|
+B|laryngeal-cartilages-and-joints|basic|A small calcified structure in the lateral thyrohyoid ligament on CT, mistaken for a foreign body, is the ___.|Triticeous cartilage.|
+B|intrinsic-laryngeal-muscles|cloze|The only abductor of the vocal folds is the {{c1::posterior cricoarytenoid}}.||
+B|intrinsic-laryngeal-muscles|basic|Name the three vocal fold adductors.|Thyroarytenoid (vocalis), lateral cricoarytenoid, interarytenoid.|
+B|intrinsic-laryngeal-muscles|cloze|The cricothyroid muscle is supplied by the {{c1::external branch of the superior laryngeal nerve}}.||
+B|intrinsic-laryngeal-muscles|cloze|The lateral cricoarytenoid {{c1::internally}} rotates the arytenoid; the posterior cricoarytenoid {{c2::externally}} rotates it.||
+B|intrinsic-laryngeal-muscles|basic|Which muscle works with the lateral cricoarytenoid to keep the glottis closed?|Interarytenoid (transverse arytenoid).|
+B|laryngeal-nerves|cloze|The internal branch of the superior laryngeal nerve pierces the {{c1::thyrohyoid membrane}}.||Sensation above the vocal folds.
+B|laryngeal-nerves|basic|Which nerve gives sensation below the vocal folds?|The recurrent laryngeal nerve.|
+B|laryngeal-nerves|cloze|The right recurrent laryngeal nerve loops around the {{c1::right subclavian artery}}; the left loops around the {{c2::aortic arch}}.||
+B|laryngeal-nerves|basic|Which vascular anomaly goes with a nonrecurrent laryngeal nerve?|Aberrant right subclavian artery arising after the left subclavian from the aortic arch.|
+B|laryngeal-nerves|basic|The external branch of the superior laryngeal nerve travels with which vessels?|The superior thyroid vessels.|
+B|embryology-of-the-larynx|cloze|The larynx begins as the {{c1::laryngotracheal groove}} in the floor of the primitive pharynx in the first 4 weeks.||
+B|embryology-of-the-larynx|cloze|The laryngeal lumen recanalizes during week {{c1::10}}.||Failure leaves a web or atresia.
+B|embryology-of-the-larynx|cloze|The laryngeal lining derives from {{c1::endoderm}}; cartilages and muscles from pharyngeal arch mesenchyme.||
+B|embryology-of-the-larynx|basic|Which pharyngeal arch forms the thyroid cartilage and cricothyroid muscle?|The fourth arch.|
+B|embryology-of-the-larynx|cloze|The {{c1::esophagotracheal septum}} separates the airway from the esophagus around week 5.||
+B|vocal-fold-layered-structure|basic|List the five vocal fold layers from deep to superficial.|Thyroarytenoid muscle, deep lamina propria, intermediate lamina propria, superficial lamina propria, squamous epithelium.|
+B|vocal-fold-layered-structure|cloze|The vocal ligament is formed by the {{c1::intermediate and deep}} lamina propria.||
+B|vocal-fold-layered-structure|cloze|Reinke space is the {{c1::superficial lamina propria}}.||
+B|vocal-fold-layered-structure|basic|What bounds Reinke space above and below?|The superior and inferior arcuate lines.|
+B|phonation-and-mucosal-wave|cloze|Stroboscopy flashes at a rate slightly {{c1::below}} the fundamental frequency.||Successive images catch successive phases.
+B|phonation-and-mucosal-wave|cloze|Fast airflow through the open glottis creates negative pressure, the {{c1::Bernoulli}} effect.||
+B|phonation-and-mucosal-wave|cloze|Glottic closure during vibration proceeds from {{c1::inferior to superior}}.||
+B|phonation-and-mucosal-wave|basic|Why does stroboscopy give poor images with diplophonia?|Two pitches at once disrupt the fundamental frequency estimate, so the flashes are irregular.|
+B|phonation-and-mucosal-wave|basic|Is the stroboscopic slow-motion effect explained by Talbot's law?|No. That attribution is mistaken; Talbot's law concerns perceived brightness.|
+B|airway-protection-during-swallowing|basic|Which muscle group elevates the hyoid and larynx in swallowing?|The suprahyoid muscles (digastric, stylohyoid, geniohyoid, mylohyoid).|
+B|airway-protection-during-swallowing|cloze|Infrahyoid muscles that position the larynx in swallowing are supplied by the {{c1::ansa cervicalis}}.||
+B|airway-protection-during-swallowing|cloze|Pharyngeal sensation is mainly from the {{c1::glossopharyngeal}} nerve.||
+B|hpv-biology-in-respiratory-papillomatosis|basic|Why can careless papilloma removal seed new disease?|It can create a new squamociliary junction, where papillomas grow.|
+B|hpv-biology-in-respiratory-papillomatosis|cloze|Adult-onset RRP is thought to be transmitted through {{c1::oral sex}}.||
+B|laryngeal-subsites-and-lymphatic-spread|cloze|About {{c1::55%}} of supraglottic cancers have clinical nodal disease at presentation.||16% contralateral.
+B|laryngeal-subsites-and-lymphatic-spread|cloze|The subglottis drains mainly to nodal levels {{c1::IV and VI}}.||
+B|laryngeal-subsites-and-lymphatic-spread|basic|Firm fullness just above the thyroid notch in laryngeal cancer suggests what?|Invasion of the pre-epiglottic space.|
+B|pediatric-airway-dimensions|cloze|Subglottic stenosis in a full-term neonate is a lumen under {{c1::4 mm}}; in a premature infant under {{c2::3 mm}}.||
+B|pediatric-airway-dimensions|cloze|The normal full-term neonatal subglottic lumen averages {{c1::4.5 to 5.5 mm}}.||
+B|pediatric-airway-dimensions|cloze|Endotracheal cuff pressure should stay below the tracheal mucosal perfusion pressure of about {{c1::30 mmHg}}.||Ischemia can start within 15 minutes.
