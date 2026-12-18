@@ -112,10 +112,10 @@ export default async function CurriculumPage({ searchParams }: { searchParams: P
                       <td className="muted">{c.number}</td>
                       <td><Link className="row-link" href={q({ ch: c.id }) + "#chapter"} aria-current={active ? "true" : undefined}>{c.title}</Link></td>
                       <td className="hide-sm hide-md"><span className={"tag " + SUBSPECIALTY_CLASS[c.subspecialty]}>{c.subspecialty}</span></td>
-                      <td><span className={"tag " + STATUS_CLASS[status(c)]}>{status(c)}</span></td>
+                      <td style={{ whiteSpace: "nowrap" }}>{status(c) === "Not started" ? <span className="muted">—</span> : <span className={"tag " + STATUS_CLASS[status(c)]}>{status(c)}</span>}</td>
                       <td className="muted hide-sm" style={{ whiteSpace: "nowrap" }}>{p?.scheduled_for ? fmtDate(p.scheduled_for, { month: "short", day: "numeric" }) : "—"}</td>
-                      <td className="muted hide-sm">{(p?.checklist_done || []).filter((i: number) => i < checklist.length).length}/{checklist.length}</td>
-                      <td className="hide-sm" style={{ fontSize: 12, color: p?.file_path ? "var(--ok)" : "var(--muted)" }}>{p?.file_path ? "PDF attached" : "Add file"}</td>
+                      <td className="muted hide-sm" style={{ whiteSpace: "nowrap" }}>{checklist.length ? `${(p?.checklist_done || []).filter((i: number) => i < checklist.length).length}/${checklist.length}` : "—"}</td>
+                      <td className="hide-sm" style={{ fontSize: 12, whiteSpace: "nowrap", color: p?.file_path ? "var(--ok)" : "var(--muted)" }}>{p?.file_path ? "PDF" : "—"}</td>
                     </tr>
                   );
                 })}

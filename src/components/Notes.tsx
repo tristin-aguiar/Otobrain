@@ -36,6 +36,7 @@ export default async function Notes({
         <LockIcon /> {label} · only you can see this
       </span>
       <textarea name="body" rows={4} defaultValue={data?.body ?? ""} placeholder={placeholder} className="input" style={{ resize: "vertical", lineHeight: 1.5 }} />
+      <span style={{ fontSize: 12 }}>No patient names, MRNs, dates or photos.</span>
       <div className="row" style={{ justifyContent: "space-between" }}>
         <span style={{ fontSize: 12 }}>{data?.updated_at ? "Saved " + new Date(data.updated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) : ""}</span>
         <button className="btn btn-sm" type="submit">Save notes</button>

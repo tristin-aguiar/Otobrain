@@ -6,16 +6,17 @@ import Checklist from "@/components/Checklist";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { GUIDE_SPEC_LABELS, SUBSPECIALTY_CLASS, TAG_CLASS } from "@/lib/library";
 import { fmtDate } from "@/lib/format";
+import { GuideClientHelpers } from "@/components/GuideClient";
 
 // Consult guide page, built for a phone in the ED: one column, red flags and
 // the algorithm open, everything else collapsed, and a Quick view.
 
 const box: React.CSSProperties = { background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 12 };
 
-function Section({ title, open, children, empty }: { title: string; open?: boolean; children: React.ReactNode; empty: boolean }) {
+function Section({ id, title, open, children, empty }: { id: string; title: string; open?: boolean; children: React.ReactNode; empty: boolean }) {
   if (empty) return null;
   return (
-    <details open={open} style={box} className="guide-section">
+    <details id={id} open={open} style={box} className="guide-section">
       <summary style={{ listStyle: "none", cursor: "pointer", minHeight: 56, padding: "0 20px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, fontSize: 17, fontWeight: 600 }}>
         {title}
         <span aria-hidden="true" className="chev" style={{ fontSize: 20, color: "var(--muted)", transition: "transform .15s" }}>›</span>
@@ -39,6 +40,7 @@ export async function ConsultGuideEntry({ slug, quick }: { slug: string; quick: 
 
   return (
     <div style={{ width: "100%", maxWidth: 760, margin: "0 auto", display: "flex", flexDirection: "column", gap: 12 }}>
+      <GuideClientHelpers slug={g.slug} title={g.title} urgency={g.urgency} />
       <style>{`.guide-section[open] > summary .chev{transform:rotate(90deg)} .guide-section > summary::-webkit-details-marker{display:none}`}</style>
       <div className="between" style={{ alignItems: "center" }}>
         <Link href="/consult-guides" className="small" style={{ minHeight: 44, display: "inline-flex", alignItems: "center" }}>← All consult guides</Link>
@@ -61,37 +63,55 @@ export async function ConsultGuideEntry({ slug, quick }: { slug: string; quick: 
         <Link role="tab" aria-selected={quick} href={`${base}?d=quick`} className="btn" style={quick ? { minHeight: 48 } : { minHeight: 48, background: "transparent", border: 0, color: "var(--muted2)" }}>Quick view</Link>
       </div>
 
-      <span className="btn" aria-disabled="true" title="The consult log arrives in version 2" style={{ minHeight: 52, opacity: 0.6, cursor: "not-allowed" }}>
-        Log this consult <span className="small muted" style={{ fontWeight: 500 }}>· version 2</span>
-      </span>
+      <nav className="jumpbar" aria-label="Sections of this guide">
+        {[
+          ["red-flags", "Red flags", g.red_flags],
+          ["call-attending", "Call attending", g.call_attending],
+          ...(!quick ? [["history", "History", g.focused_history], ["exam", "Exam", g.focused_exam], ["workup", "Workup", g.workup], ["differential", "Differential", g.differential]] : []),
+          ["initial", "Management", g.initial_management],
+          ["escalation", "Escalation", g.escalation_management],
+          ["disposition", "Disposition", g.disposition],
+          ...(!quick ? [["pearls", "Pearls", g.pearls_pitfalls], ["references", "References", g.deeper_reading]] : []),
+        ].filter(([, , v]) => has(v)).map(([id, label]) => (
+          <a key={id as string} href={`#${id}`}>{label as string}</a>
+        ))}
+      </nav>
+
 
       {has(g.consult_question) && (
-        <section style={{ ...box, padding: "14px 20px" }} aria-label="Consult question">
+        <section id="question" style={{ ...box, padding: "14px 20px" }} aria-label="Consult question">
           <h2 className="muted" style={{ fontSize: 13, fontWeight: 600 }}>1. Consult question</h2>
           <div style={{ marginTop: 6 }}><RichText lines={g.consult_question} size={17} /></div>
         </section>
       )}
 
       {has(g.red_flags) && (
-        <section className="danger" aria-label="Triage and red flags" style={{ padding: "16px 20px" }}>
+        <section id="red-flags" className="danger" aria-label="Triage and red flags" style={{ padding: "16px 20px" }}>
           <h2 style={{ fontSize: 17 }}>2. Triage and red flags</h2>
           <div style={{ color: "var(--danger-ink)" }}><RichText lines={g.red_flags} /></div>
         </section>
       )}
 
+      {has(g.call_attending) && (
+        <section id="call-attending" className="call-box" aria-label="When to call the attending">
+          <h2>10. When to call the attending</h2>
+          <RichText lines={g.call_attending} />
+        </section>
+      )}
+
       {!quick && (
         <>
-          <Section title="3. Focused history" empty={!has(g.focused_history)}><Body lines={g.focused_history} /></Section>
-          <Section title="4. Focused exam" empty={!has(g.focused_exam)}><Body lines={g.focused_exam} /></Section>
-          <Section title="5. Workup" empty={!has(g.workup)}><Body lines={g.workup} /></Section>
-          <Section title="6. Differential diagnosis" empty={!has(g.differential)}><Body lines={g.differential} /></Section>
+          <Section id="history" title="3. Focused history" empty={!has(g.focused_history)}><Body lines={g.focused_history} /></Section>
+          <Section id="exam" title="4. Focused exam" empty={!has(g.focused_exam)}><Body lines={g.focused_exam} /></Section>
+          <Section id="workup" title="5. Workup" empty={!has(g.workup)}><Body lines={g.workup} /></Section>
+          <Section id="differential" title="6. Differential diagnosis" empty={!has(g.differential)}><Body lines={g.differential} /></Section>
         </>
       )}
 
-      <Section title="7. Initial management" open empty={!has(g.initial_management)}>
+      <Section id="initial" title="7. Initial management" open empty={!has(g.initial_management)}>
         <Body lines={g.initial_management} />
       </Section>
-      <Section title="8. Definitive / escalation management" open={quick} empty={!has(g.escalation_management) && !has(g.linked_procedures)}>
+      <Section id="escalation" title="8. Definitive / escalation management" open={quick} empty={!has(g.escalation_management) && !has(g.linked_procedures)}>
         <Body lines={g.escalation_management} />
         {has(g.linked_procedures) && (
           <div className="row" style={{ padding: "0 20px 16px" }}>
@@ -100,13 +120,12 @@ export async function ConsultGuideEntry({ slug, quick }: { slug: string; quick: 
           </div>
         )}
       </Section>
-      <Section title="9. Disposition and follow-up" open={quick} empty={!has(g.disposition)}><Body lines={g.disposition} /></Section>
-      <Section title="10. When to call the attending" open={quick} empty={!has(g.call_attending)}><Body lines={g.call_attending} /></Section>
+      <Section id="disposition" title="9. Disposition and follow-up" open={quick} empty={!has(g.disposition)}><Body lines={g.disposition} /></Section>
 
       {!quick && (
         <>
-          <Section title="11. Pearls and pitfalls" empty={!has(g.pearls_pitfalls)}><Body lines={g.pearls_pitfalls} /></Section>
-          <Section title="12. Key references" empty={!has(g.deeper_reading)}><Body lines={g.deeper_reading} /></Section>
+          <Section id="pearls" title="11. Pearls and pitfalls" empty={!has(g.pearls_pitfalls)}><Body lines={g.pearls_pitfalls} /></Section>
+          <Section id="references" title="12. Key references" empty={!has(g.deeper_reading)}><Body lines={g.deeper_reading} /></Section>
           <Notes itemType="consult_guide" itemId={g.id} path={base} label="My notes" placeholder="How my attendings handle this, what I learned the hard way…" />
         </>
       )}
