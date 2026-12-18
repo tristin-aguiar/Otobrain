@@ -3,6 +3,8 @@ import { getSessionProfile } from "@/lib/supabase/server";
 import { ItemForm, ItemRow } from "@/components/calendar";
 import { WEEKDAYS, addDays, addMonths, fmt, isISODate, monthGrid, startOfWeek, todayISO } from "@/lib/dates";
 import type { CalendarItem } from "@/lib/calendar";
+import { EventForm, EventRow } from "@/components/program-events";
+import type { ProgramEvent } from "@/lib/program-events";
 
 export const metadata = { title: "My calendar" };
 
@@ -19,18 +21,21 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
   const from = weeks[0][0];
   const to = weeks[weeks.length - 1][6];
 
-  const { supabase, user } = await getSessionProfile();
-  const { data } = await supabase
-    .from("calendar_items")
-    .select("*")
-    .eq("user_id", user!.id)
-    .gte("day", from)
-    .lte("day", to)
-    .order("day")
-    .order("kind")
-    .order("id");
+  const { supabase, user, isAdmin, profile } = await getSessionProfile();
+  const [{ data }, { data: evData }] = await Promise.all([
+    supabase.from("calendar_items").select("*").eq("user_id", user!.id).gte("day", from).lte("day", to).order("day").order("kind").order("id"),
+    // Shared program events: the database returns only those meant for this user's program.
+    supabase.from("program_events").select("*").gte("day", from).lte("day", to).order("day").order("start_time", { nullsFirst: true }),
+  ]);
   const items = (data || []) as CalendarItem[];
+  const events = (evData || []) as ProgramEvent[];
   const on = (d: string) => items.filter((i) => i.day === d);
+  const evOn = (d: string) => events.filter((e) => e.day === d);
+  type Chip = { key: string; title: string; cls: string };
+  const chipsOn = (d: string): Chip[] => [
+    ...evOn(d).map((e) => ({ key: "e" + e.id, title: e.title, cls: "cal-kind-program" })),
+    ...on(d).map((i) => ({ key: "i" + i.id, title: i.title, cls: "cal-kind-" + i.kind + (i.done ? " done-text" : "") })),
+  ];
 
   const q = (o: Partial<SP>) => {
     const p = new URLSearchParams();
@@ -54,7 +59,10 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
           <span className="tag tag-private" style={{ alignSelf: "flex-start" }}>Private · only you can see this</span>
           <h1 className="page-title">My calendar</h1>
         </div>
-        <Link className="btn btn-primary" href={q({ day: day ?? today, add: "1" }) + "#day"}>+ Add</Link>
+        <div className="row" style={{ gap: 8 }}>
+          {isAdmin && <Link className="btn" href={q({ day: day ?? today, add: "event" }) + "#day"}>+ Program event</Link>}
+          <Link className="btn btn-primary" href={q({ day: day ?? today, add: "1" }) + "#day"}>+ Add</Link>
+        </div>
       </header>
 
       <div className="between" style={{ alignItems: "center" }}>
@@ -77,38 +85,49 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
             {weeks.map((wk) => (
               <div key={wk[0]} className="cal-week">
                 {wk.map((d) => {
-                  const list = on(d);
+                  const list = chipsOn(d);
                   const cls = ["cal-cell", d.slice(0, 7) !== date.slice(0, 7) && "out", d === today && "today", d === day && "sel"].filter(Boolean).join(" ");
                   return (
                     <Link key={d} href={q({ day: d }) + "#day"} className={cls} aria-label={`${fmt(d, { weekday: "long", month: "long", day: "numeric" })}, ${list.length} ${list.length === 1 ? "entry" : "entries"}`}>
                       <span className="cal-num">{Number(d.slice(8))}</span>
                       <span className="cal-chips">
-                        {list.slice(0, 3).map((i) => (
-                          <span key={i.id} className={"cal-chip cal-kind-" + i.kind + (i.done ? " done-text" : "")}>{i.title}</span>
+                        {list.slice(0, 3).map((c) => (
+                          <span key={c.key} className={"cal-chip " + c.cls}>{c.title}</span>
                         ))}
                         {list.length > 3 && <span className="cal-more">+{list.length - 3} more</span>}
                       </span>
                       <span className="cal-dots" aria-hidden="true">
-                        {list.slice(0, 4).map((i) => <span key={i.id} className={"cal-dot cal-kind-" + i.kind} />)}
+                        {list.slice(0, 4).map((c) => <span key={c.key} className={"cal-dot " + c.cls} />)}
                       </span>
                     </Link>
                   );
                 })}
               </div>
             ))}
+            <div className="cal-legend" aria-hidden="true">
+              <span><i className="cal-dot cal-kind-program" /> Program</span>
+              <span><i className="cal-dot cal-kind-case" /> Case</span>
+              <span><i className="cal-dot cal-kind-todo" /> To-do</span>
+              <span><i className="cal-dot cal-kind-note" /> Note</span>
+              <span><i className="cal-dot cal-kind-date" /> Date</span>
+            </div>
           </section>
         ) : (
           <section className="cal-weeklist" aria-label={title}>
             {weeks[0].map((d) => {
               const list = on(d);
+              const evs = evOn(d);
               return (
                 <div key={d} className={"cal-weekday" + (d === today ? " today" : "") + (d === day ? " sel" : "")}>
                   <div className="between" style={{ alignItems: "baseline" }}>
                     <Link href={q({ day: d }) + "#day"} className="cal-weekday-name">{fmt(d, { weekday: "long", month: "short", day: "numeric" })}{d === today && <span className="tag tag-shared" style={{ marginLeft: 8 }}>Today</span>}</Link>
                     <Link href={q({ day: d, add: "1" }) + "#day"} className="small">+ Add</Link>
                   </div>
-                  {list.length ? (
-                    <ul className="cal-items">{list.map((i) => <ItemRow key={i.id} item={i} returnTo={q({ day: day ?? undefined })} />)}</ul>
+                  {list.length || evs.length ? (
+                    <ul className="cal-items">
+                      {evs.map((e) => <EventRow key={"e" + e.id} event={e} />)}
+                      {list.map((i) => <ItemRow key={i.id} item={i} returnTo={q({ day: day ?? undefined })} />)}
+                    </ul>
                   ) : (
                     <span className="small muted">Nothing planned</span>
                   )}
@@ -124,15 +143,33 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
               <h2 style={{ fontSize: 17 }}>{fmt(day, { weekday: "long", month: "long", day: "numeric" })}</h2>
               <Link href={q({ day: undefined })} className="small" aria-label="Close day">Close</Link>
             </div>
-            {on(day).length > 0 ? (
-              <ul className="cal-items">{on(day).map((i) => <ItemRow key={i.id} item={i} returnTo={here} />)}</ul>
-            ) : (
-              !sp.add && <p className="small muted" style={{ margin: 0 }}>Nothing planned yet.</p>
+            {evOn(day).length > 0 && (
+              <div className="stack" style={{ gap: 4 }}>
+                <span className="small muted">From your program</span>
+                <ul className="cal-items">{evOn(day).map((e) => <EventRow key={e.id} event={e} />)}</ul>
+              </div>
             )}
-            {sp.add ? (
+            {on(day).length > 0 ? (
+              <div className="stack" style={{ gap: 4 }}>
+                {evOn(day).length > 0 && <span className="small muted">Yours (private)</span>}
+                <ul className="cal-items">{on(day).map((i) => <ItemRow key={i.id} item={i} returnTo={here} />)}</ul>
+              </div>
+            ) : (
+              !sp.add && !evOn(day).length && <p className="small muted" style={{ margin: 0 }}>Nothing planned yet.</p>
+            )}
+            {sp.add === "event" && isAdmin ? (
+              <div className="stack" style={{ gap: 8 }}>
+                <h3 style={{ fontSize: 15, fontWeight: 600 }}>New program event</h3>
+                <p className="small muted" style={{ margin: 0 }}>Shared with residents. You can attach slides, handouts and articles next.</p>
+                <EventForm day={day} program={profile?.program ?? null} />
+              </div>
+            ) : sp.add ? (
               <ItemForm day={day} returnTo={here} />
             ) : (
-              <Link className="btn btn-sm" href={q({ day, add: "1" }) + "#day"} style={{ alignSelf: "flex-start" }}>+ Add to this day</Link>
+              <div className="row" style={{ gap: 8 }}>
+                <Link className="btn btn-sm" href={q({ day, add: "1" }) + "#day"}>+ Add to this day</Link>
+                {isAdmin && <Link className="btn btn-sm" href={q({ day, add: "event" }) + "#day"}>+ Program event</Link>}
+              </div>
             )}
           </aside>
         )}

@@ -6,17 +6,20 @@ import { getSessionProfile } from "@/lib/supabase/server";
 import { fmtDate } from "@/lib/format";
 import { ItemRow } from "@/components/calendar";
 import type { CalendarItem } from "@/lib/calendar";
+import { EventRow } from "@/components/program-events";
+import type { ProgramEvent } from "@/lib/program-events";
 
 export const metadata = { title: "Home" };
 
 export default async function Home() {
   const { supabase, user, profile } = await getSessionProfile();
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
-  const [{ data: emergent }, { data: reading }, { data: posts }, { data: todayItems }] = await Promise.all([
+  const [{ data: emergent }, { data: reading }, { data: posts }, { data: todayItems }, { data: todayEvents }] = await Promise.all([
     supabase.from("consult_guides").select("id, slug, title, urgency").eq("urgency", "Emergent").eq("published", true).order("title"),
     supabase.from("chapter_progress").select("chapter_id, status, scheduled_for").eq("user_id", user!.id).in("status", ["Reading", "Scheduled"]).order("scheduled_for"),
     supabase.from("posts").select("slug, title, category, publish_at").eq("status", "published").order("publish_at", { ascending: false }).limit(1),
     supabase.from("calendar_items").select("*").eq("user_id", user!.id).eq("day", today).order("kind").order("id"),
+    supabase.from("program_events").select("*").eq("day", today).order("start_time", { nullsFirst: true }),
   ]);
   const due = (reading || []).filter((r: any) => r.status === "Reading" || (r.scheduled_for && r.scheduled_for <= today)).slice(0, 3);
   const chapterIds = due.map((r: any) => r.chapter_id);
@@ -35,10 +38,11 @@ export default async function Home() {
 
       <section className="home-block" aria-label="Today on my calendar">
         <h2 className="group-title">Today on my calendar</h2>
-        {todayItems && todayItems.length > 0 ? (
+        {(todayItems?.length || todayEvents?.length) ? (
           <div className="card" style={{ padding: "6px 16px" }}>
             <ul className="cal-items">
-              {(todayItems as CalendarItem[]).map((i) => <ItemRow key={i.id} item={i} returnTo="/" />)}
+              {((todayEvents || []) as ProgramEvent[]).map((e) => <EventRow key={"e" + e.id} event={e} />)}
+              {((todayItems || []) as CalendarItem[]).map((i) => <ItemRow key={i.id} item={i} returnTo="/" />)}
             </ul>
           </div>
         ) : (

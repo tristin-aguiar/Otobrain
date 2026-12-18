@@ -6,6 +6,7 @@ import { UrgencyDotClient as UrgencyDot } from "@/components/UrgencyDotClient";
 import { addResource, deleteItem, removeResource } from "@/lib/calendar-actions";
 import { fmt } from "@/lib/dates";
 import type { CalendarItem } from "@/lib/calendar";
+import { EVENT_LABEL, type ProgramEvent } from "@/lib/program-events";
 
 export const metadata = { title: "Calendar entry" };
 
@@ -14,8 +15,31 @@ type Hit = { kind: string; slug: string; title: string; detail: string | null; r
 // Words that describe the case rather than the procedure; they make poor search terms.
 const SKIP = new Set(["revision", "primary", "left", "right", "bilateral", "with", "and", "the", "for", "case", "possible", "redo", "partial", "total"]);
 
+const keywords = (title: string) =>
+  Array.from(new Set(title.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !SKIP.has(w)))).slice(0, 4);
+
+// Program didactics, grand rounds and journal clubs whose title, details or
+// materials mention the case. Row-level security limits these to the user's program.
+async function programMatches(supabase: any, title: string): Promise<ProgramEvent[]> {
+  const words = keywords(title);
+  if (!words.length) return [];
+  const ev = words.map((w) => `title.ilike.%${w}%,details.ilike.%${w}%`).join(",");
+  const mat = words.map((w) => `title.ilike.%${w}%,citation.ilike.%${w}%`).join(",");
+  const [{ data: a }, { data: m }] = await Promise.all([
+    supabase.from("program_events").select("*").or(ev).order("day", { ascending: false }).limit(20),
+    supabase.from("program_event_materials").select("event_id").or(mat).limit(40),
+  ]);
+  const found = new Map<number, ProgramEvent>(((a || []) as ProgramEvent[]).map((e) => [e.id, e]));
+  const extra = ((m || []) as { event_id: number }[]).map((x) => x.event_id).filter((id) => !found.has(id));
+  if (extra.length) {
+    const { data: b } = await supabase.from("program_events").select("*").in("id", Array.from(new Set(extra)));
+    for (const e of (b || []) as ProgramEvent[]) found.set(e.id, e);
+  }
+  return Array.from(found.values()).sort((x, y) => (x.day < y.day ? 1 : -1)).slice(0, 8);
+}
+
 async function readUp(supabase: any, title: string): Promise<Hit[]> {
-  const words = Array.from(new Set(title.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !SKIP.has(w)))).slice(0, 4);
+  const words = keywords(title);
   const terms = [title.trim(), ...words];
   const seen = new Map<string, Hit & { score: number }>();
   for (const [i, t] of terms.entries()) {
@@ -49,7 +73,7 @@ export default async function CalendarItemPage({ params, searchParams }: { param
   if (!data) notFound();
   const item = data as CalendarItem;
   const editing = sp.edit === "1";
-  const hits = item.kind === "case" ? await readUp(supabase, item.title) : [];
+  const [hits, program] = item.kind === "case" ? await Promise.all([readUp(supabase, item.title), programMatches(supabase, item.title)]) : [[], []];
 
   return (
     <div className="home" style={{ maxWidth: 760 }}>
@@ -92,6 +116,26 @@ export default async function CalendarItemPage({ params, searchParams }: { param
             <p className="small muted" style={{ margin: 0 }}>Matched to &ldquo;{item.title}&rdquo; from the library, textbook chapters and past didactics. Add your own videos and links below.</p>
           </div>
 
+          {program.length > 0 && (
+            <div className="home-block">
+              <h3 className="group-title">Program didactics, grand rounds and journal club</h3>
+              <ul className="list-rows">
+                {program.map((e) => (
+                  <li key={e.id}>
+                    <Link href={`/calendar/event/${e.id}#materials`} className="list-row">
+                      <span className="cal-kind cal-kind-program">{EVENT_LABEL[e.kind]}</span>
+                      <span className="list-row-title">{e.title}</span>
+                      <span className="list-row-meta">
+                        <span className="hide-sm">{fmt(e.day, { month: "short", day: "numeric", year: "numeric" })}</span>
+                        <span aria-hidden="true" className="chev-right">›</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {GROUPS.map((g) => {
             const list = hits.filter((h) => g.kinds.includes(h.kind)).slice(0, 6);
             if (!list.length) return null;
@@ -115,7 +159,7 @@ export default async function CalendarItemPage({ params, searchParams }: { param
               </div>
             );
           })}
-          {hits.length === 0 && (
+          {hits.length === 0 && program.length === 0 && (
             <div className="empty">
               Nothing in the library matches &ldquo;{item.title}&rdquo; yet. Try <Link href={`/search?q=${encodeURIComponent(item.title)}`}>a broader search</Link>, or add your own links below.
             </div>
