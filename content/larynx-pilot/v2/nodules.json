@@ -1,0 +1,348 @@
+{
+ "slug": "vocal-fold-nodules",
+ "name": "Vocal fold nodules",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.2",
+ "board_yield": "high",
+ "definition": "Bilateral, roughly symmetric benign swellings of the midmembranous vocal folds caused by repetitive phonotrauma; the most common cause of dysphonia in children and common in heavy adult voice users.",
+ "refs": [
+  {
+   "key": "cohen2012",
+   "pmid": "22271658",
+   "doi": "10.1002/lary.22426",
+   "authors": "Cohen SM, Kim J, Roy N, Asche C, Courey M",
+   "title": "Prevalence and causes of dysphonia in a large treatment-seeking population",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "US claims database, ~55 million people",
+   "level": "3"
+  },
+  {
+   "key": "roy2004",
+   "pmid": "15157130",
+   "doi": "10.1044/1092-4388(2004/023)",
+   "authors": "Roy N, Merrill RM, Thibeault S, Parsa RA, Gray SD, Smith EM",
+   "title": "Prevalence of voice disorders in teachers and the general population",
+   "journal": "J Speech Lang Hear Res",
+   "year": 2004,
+   "design": "Random-sample telephone survey, 2,531 adults",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "kilic2004",
+   "pmid": "15013605",
+   "doi": "10.1016/j.ijporl.2003.11.005",
+   "authors": "Kiliç MA, Okur E, Yildirim I, Güzelsoy S",
+   "title": "The prevalence of vocal fold nodules in school age children",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2004,
+   "design": "Cross-sectional laryngoscopy screen, 617 children",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "rosen2012",
+   "pmid": "22522621",
+   "doi": "10.1002/lary.22421",
+   "authors": "Rosen CA, Gartner-Schmidt J, Hathaway B, et al",
+   "title": "A nomenclature paradigm for benign midmembranous vocal fold lesions",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Consensus conference with video-perceptual validation",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "gray1995",
+   "pmid": "7832537",
+   "doi": "10.1177/000348949510400103",
+   "authors": "Gray SD, Hammond E, Hanson DF",
+   "title": "Benign pathologic responses of the larynx",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 1995,
+   "design": "Immunohistochemistry, 33 specimens",
+   "level": "5"
+  },
+  {
+   "key": "courey1996",
+   "pmid": "8678428",
+   "doi": "10.1177/000348949610500706",
+   "authors": "Courey MS, Shohet JA, Scott MA, Ossoff RH",
+   "title": "Immunohistochemical characterization of benign laryngeal lesions",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 1996,
+   "design": "Immunohistochemistry, 41 lesions",
+   "level": "5"
+  },
+  {
+   "key": "sp_vocalcords",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535342/",
+   "authors": "Saran M, Georgakopoulos B, Bordoni B",
+   "title": "Anatomy, Head and Neck, Larynx Vocal Cords",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "naunheim2017",
+   "pmid": "29099730",
+   "doi": "10.1097/MOO.0000000000000408",
+   "authors": "Naunheim MR, Carroll TL",
+   "title": "Benign vocal fold lesions: update on nomenclature, cause, diagnosis, and treatment",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2017,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "hartnick2018",
+   "pmid": "29270612",
+   "doi": "10.1001/jamaoto.2017.2618",
+   "authors": "Hartnick C, Ballif C, De Guzman V, et al",
+   "title": "Indirect vs direct voice therapy for children with vocal nodules: a randomized clinical trial",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "Multicenter RCT, 114 children",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "mansuri2018",
+   "pmid": "29032130",
+   "doi": "10.1016/j.jvoice.2017.08.023",
+   "authors": "Mansuri B, Tohidast SA, Soltaninejad N, et al",
+   "title": "Nonmedical treatments of vocal fold nodules: a systematic review",
+   "journal": "J Voice",
+   "year": 2018,
+   "design": "Systematic review, 21 studies",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "adriaansen2022",
+   "pmid": "35758272",
+   "doi": "10.1111/1460-6984.12754",
+   "authors": "Adriaansen A, Meerschman I, Van Lierde K, D'haeseleer E",
+   "title": "Effects of voice therapy in children with vocal fold nodules: a systematic review",
+   "journal": "Int J Lang Commun Disord",
+   "year": 2022,
+   "design": "Systematic review, 24 studies",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "wu2023",
+   "pmid": "36758441",
+   "doi": "10.1016/j.ijporl.2023.111461",
+   "authors": "Wu SS, Ongkasuwan J, Anne S, Hopkins B",
+   "title": "Voice outcomes following surgical treatment for pediatric vocal fold nodules: a systematic review and meta-analysis",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2023,
+   "design": "Meta-analysis of 8 observational studies, 311 children",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "calabrese2026",
+   "pmid": "43026353",
+   "doi": "10.1007/s00405-026-10823-7",
+   "authors": "Calabrese C, Reale M, Dallari V, et al",
+   "title": "Diagnosis and management of benign vocal fold lesions in children: a systematic review",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2026,
+   "design": "Systematic review, 10 studies, 559 children",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "tuzuner2017",
+   "pmid": "27993498",
+   "doi": "10.1016/j.jvoice.2016.10.007",
+   "authors": "Tuzuner A, Demirci S, Oguz H, Ozcan KM",
+   "title": "Pediatric vocal fold nodule etiology: what are its usual causes in children?",
+   "journal": "J Voice",
+   "year": 2017,
+   "design": "Case-control, 29 cases",
+   "level": "4"
+  },
+  {
+   "key": "miri2025",
+   "pmid": "41162263",
+   "doi": "10.1016/j.jvoice.2025.09.035",
+   "authors": "Miri M, Hamdan AL, Huet K, et al",
+   "title": "Surgical and voice outcomes of office-based laser therapy for benign lesions of the vocal folds: a systematic review of the literature",
+   "journal": "J Voice",
+   "year": 2025,
+   "design": "Systematic review, 41 studies, 1,936 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "vlase2026",
+   "pmid": "42796385",
+   "doi": "10.3390/medicina62091779",
+   "authors": "Vlase A, Palade OD, Munteanu D, et al",
+   "title": "Recurrence of benign vocal fold lesions: risk factors and an exploratory comparison of cold-instrument and CO2 laser surgery",
+   "journal": "Medicina (Kaunas)",
+   "year": 2026,
+   "design": "Retrospective cohort, 214 adults",
+   "level": "4"
+  },
+  {
+   "key": "sp_dysphonia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK565881/",
+   "authors": "Neighbors C, Hashmi MF, Song SA",
+   "title": "Dysphonia",
+   "journal": "StatPearls",
+   "year": 2024,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "alegria2020",
+   "pmid": "32444967",
+   "doi": "10.1007/s00405-020-06059-8",
+   "authors": "Alegria R, Vaz Freitas S, Manso MC",
+   "title": "Effectiveness of voice therapy in patients with vocal fold nodules: a systematic search and narrative review",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2020,
+   "design": "Systematic search and narrative review, 9 adult studies",
+   "level": "4"
+  },
+  {
+   "key": "adriaansen2025",
+   "pmid": "39761117",
+   "doi": "10.1044/2024_JSLHR-24-00243",
+   "authors": "Adriaansen A, Meerschman I, Van Lierde K, et al",
+   "title": "Short-term effects of semi-occluded vocal tract therapy on the phonation of children with vocal fold nodules: a randomized controlled trial",
+   "journal": "J Speech Lang Hear Res",
+   "year": 2025,
+   "design": "RCT, 30 children",
+   "level": "2"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Dysphonia overall:** point prevalence 0.98% in a US claims database of about 55 million people, higher in women (1.2% vs 0.7%); benign vocal fold lesions were among the most frequent diagnoses [1].",
+    "**Occupational voice users:** teachers reported a current voice problem more often than non-teachers (11.0% vs 6.2%) and a lifetime voice disorder twice as often (57.7% vs 28.8%). Women had a higher lifetime prevalence than men (46.3% vs 36.9%) [2]. These figures are for voice disorders in general, not nodules alone.",
+    "**Children:** laryngoscopy of 617 school children aged 7 to 16 found nodules in 21.6% of boys and 11.7% of girls [3]. Nodules make up 86.7% of benign vocal fold lesions in children [14], and surgical series show a male-to-female ratio of 3.6:1 [13].",
+    "**Adults:** most often young women and children [7].",
+    "**Risk factors:** voice misuse or overuse [18]. In children, having younger siblings and loud voice use at home were associated with nodules, and boys more often reported sports activities [15].",
+    "**Gap:** no population study gives the incidence of laryngoscopy-confirmed nodules in adults."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Mechanism:** repeated shearing forces during forceful phonation disrupt and thicken the basement membrane zone of the vocal fold [6].",
+    "**Molecular signature:** nodules show heavy fibronectin deposition in the superficial lamina propria with thick collagen IV bands at the basement membrane zone; Reinke edema and some polyps show little of either [5]. Collagen IV and fibronectin are abnormally patterned next to the lesion [6].",
+    "**Stages:** early lesions are vascular, red and edematous; with continued trauma they become fibrotic, thickened and white [7].",
+    "**Organ level:** the lesions disturb closure and the mucosal wave, which is why stroboscopy characterizes them better than plain laryngoscopy [18].",
+    "**Under study:** inflammatory mediators, apoptosis and laryngopharyngeal reflux as contributors [9]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** hoarseness, breathiness and vocal fatigue that limit work and social voice use [19]; typically a heavy voice user such as a teacher or a loud child [2][3].",
+    "**Time course:** gradual and fluctuating, worse after heavy voice use (textbook teaching).",
+    "**Red flags (guideline):** recent neck or chest surgery or intubation, neck mass, stridor, tobacco use; these call for expedited laryngoscopy [8]. Smoking is the main risk factor for laryngeal cancer [18].",
+    "**Exam:** bilateral, roughly symmetric midmembranous swellings [4]; stroboscopy shows how they affect the mucosal wave [18]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Vocal fold cyst (subepithelial or ligament):** separated from nodules by stroboscopy, response to voice therapy and, sometimes, intraoperative findings [4].",
+    "**Pseudocyst:** a distinct entity in the nomenclature paradigm [4].",
+    "**Polyp:** exophytic, may be unilateral or bilateral, often at the anterior free edge [7].",
+    "**Reactive lesion:** forms opposite another lesion [4].",
+    "**Fibrous mass:** subepithelial or ligament fibrosis [4].",
+    "**Leukoplakia or carcinoma:** suspect in smokers; squamous cell carcinoma is 85% to 95% of vocal fold cancers [18]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy** when hoarseness persists beyond 4 weeks (guideline: Recommendation) and always before voice therapy, with results sent to the speech-language pathologist (guideline: Recommendation) [8].",
+    "**Videostroboscopy** is the best tool for mucosal pliability, and benign lesions are easier to characterize with it [18]; direct fiberoptic visualization with stroboscopy is the current gold standard [9].",
+    "**Do not** order CT or MRI before the larynx is seen, antireflux drugs without visualization, or antibiotics (guideline: Recommendation against; Strong recommendation against for antibiotics) [8].",
+    "**Accuracy:** no published sensitivity or specificity separates nodules from cysts on stroboscopy. A validated nomenclature system using stroboscopy, response to therapy and surgical findings classified 96% of 45 patients as predicted [4].",
+    "**Baseline measures:** document voice outcomes such as a voice handicap index before and after treatment (guideline: Recommendation) [8].",
+    "**Labs and imaging:** none indicated (gap: no evidence of yield)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Hoarseness beyond 4 weeks, or any red flag: perform laryngoscopy [8]. Evidence: guideline Recommendation.",
+    "**Step 2.** Bilateral symmetric midmembranous lesions: confirm with stroboscopy and look for a cyst or asymmetry [18][4]. Evidence: level 4 to 5.",
+    "**Step 3.** Start voice therapy in adults and children [8][14]. Evidence: guideline Strong recommendation; RCT in children (level 2) [10].",
+    "**Step 4.** Reassess after the therapy course (8 to 12 weeks in the pediatric RCT) [10]. If there is no response, reconsider the diagnosis, since response to therapy is part of how nodules are defined [4].",
+    "**Step 5.** Persistent, disabling lesions: phonomicrosurgery or office-based procedures, with therapy before and after [8][9][16]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Voice therapy first:** the guideline strongly recommends it for dysphonia it can help [8]. A systematic review of 21 studies found non-medical treatment improved voice quality, shrank nodules and sometimes resolved them, but study quality was low [11].",
+    "**Children:** in an RCT of 114 children aged 6 to 10, direct and indirect therapy both improved voice-related quality of life (mean gain 19.2 vs 14.7 points), with a meaningful gain in 61% vs 53% and no significant difference between them. Nodules shrank in 31% and resolved in 11% [10]. A review of 24 pediatric studies found significant gains in 8 and none in 5 [12].",
+    "**Adults:** in 9 adult studies nearly all voice measures improved after therapy, and short programs under 3 weeks may work as well as longer ones [19].",
+    "**Medications:** none has proven benefit; the guideline advises against antireflux drugs without visualization, against routine steroids before laryngoscopy, and strongly against antibiotics [8]. Intralesional steroid injection is an accepted office option for benign lesions [9]. Doses are not standardized (gap).",
+    "**Surgery in children:** a meta-analysis of 311 children found 90% improved after surgery, with recurrence in 19% and no complications [13]. Surgery was used in only 12% of children across 10 studies [14].",
+    "**Surgery in adults:** recurrence after documented resolution was 17.0% in 214 adults with benign lesions [17]. The guideline recommends surgery for symptomatic benign lesions that fail conservative care (Recommendation) [8].",
+    "**Office laser (KTP, pulsed dye, blue):** across 41 studies of benign lesions, complications were 2.4% and complete resolution ranged from 70% to 100% [16]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Speech-language pathologist:** first-line treatment for nearly all patients; send the laryngoscopy findings [8].",
+    "**Parents and teachers (children):** home voice habits and siblings matter, so involve the family [15].",
+    "**Laryngologist with stroboscopy:** for atypical, asymmetric or therapy-resistant lesions [18][4]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic NODE** (Otobrain mnemonic, not from the literature): Note both sides (bilateral, symmetric), Overuse history, Do voice therapy first, Escalate only if therapy fails, and suspect a cyst.",
+    "A nodule that does not respond to therapy may not be a nodule: response to therapy is part of the definition [4].",
+    "Before puberty, boys are affected more than girls [3][13].",
+    "Pitfall: antibiotics, antireflux drugs or steroids for hoarseness before anyone has looked at the larynx [8].",
+    "Pitfall: operating without therapy. Even in children, nodules recur after surgery in about 1 in 5 [13]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Semi-occluded vocal tract therapy:** a 2025 RCT of 30 children found straw phonation and resonant voice therapy improved dysphonia measures, but changes over time did not differ from a control group [20].",
+    "**Office lasers** (KTP, pulsed dye, blue) are expanding in-office treatment of benign lesions [16].",
+    "**Diagnosis:** narrow-band imaging and videokymography may add to stroboscopy [9].",
+    "**Controversy:** the evidence for voice therapy is broad but weak; many studies are small and uncontrolled [11][12]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 29-year-old elementary teacher has 4 months of hoarseness that is worst by Friday. Stroboscopy shows bilateral symmetric midmembranous swellings. After 10 weeks of voice therapy, the voice handicap score improves and the lesions shrink. (Composite case.)",
+    "**Atypical:** a 9-year-old boy diagnosed with nodules does not improve after 12 weeks of therapy. Repeat stroboscopy shows one lesion is larger with a stiff segment; at microlaryngoscopy it is a cyst with a reactive lesion opposite. Lesson: failure of therapy should prompt a new look at the diagnosis [4]. (Composite case.)"
+   ]
+  }
+ ]
+}
