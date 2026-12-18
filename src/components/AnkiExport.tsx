@@ -4,7 +4,7 @@ import { useState } from "react";
 import { exportCards } from "@/lib/study-actions";
 
 // Builds the .apkg in the browser, so nothing is sent to another service.
-export default function AnkiExport({ decks, drafts }: { decks: { key: string; label: string }[]; drafts: boolean }) {
+export default function AnkiExport({ decks, drafts, compact }: { decks: { key: string; label: string }[]; drafts: boolean; compact?: boolean }) {
   const [deck, setDeck] = useState(decks[0]?.key || "all");
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
@@ -32,6 +32,15 @@ export default function AnkiExport({ decks, drafts }: { decks: { key: string; la
       setBusy(false);
     }
   };
+
+  if (compact) {
+    return (
+      <div className="row" style={{ gap: 10 }}>
+        <button className="btn btn-sm btn-primary" onClick={run} disabled={busy}>Download Anki deck (.apkg)</button>
+        {status && <span className="small muted" role="status">{status}</span>}
+      </div>
+    );
+  }
 
   return (
     <div className="card stack" style={{ gap: 12, maxWidth: 640 }}>

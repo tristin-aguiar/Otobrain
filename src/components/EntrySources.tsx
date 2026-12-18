@@ -11,14 +11,15 @@ export type VLine = { where: string; text: string; status: "supported" | "confir
 export type Verification = { checked_at?: string; method?: string; counts?: Record<string, number>; lines?: VLine[] };
 
 // Numbered sources used to verify the entry, then textbook chapters for further reading.
-export async function SourcesCard({ sources, further }: { sources: Source[]; further: number[] }) {
+export async function SourcesCard({ sources, further, bare }: { sources: Source[]; further: number[]; bare?: boolean }) {
   const { supabase } = await getSessionProfile();
   const { data: chapters } = further.length
     ? await supabase.from("chapters").select("id, number, title, textbooks(short_name)").in("id", further)
     : { data: [] };
+  const Wrap = ({ children }: { children: React.ReactNode }) =>
+    bare ? <>{children}</> : <section className="card" id="sources"><h2>References and citations</h2>{children}</section>;
   return (
-    <section className="card" id="sources">
-      <h2>References and citations</h2>
+    <Wrap>
       {sources.some((s) => s.level) && (
         <p className="small muted" style={{ margin: 0 }}>
           Evidence level uses the Oxford CEBM scale: 1 systematic review of randomized trials, 2 randomized trial, 3 cohort study or review of them, 4 case series, 5 expert or narrative review. ★ marks the key articles.
@@ -51,7 +52,7 @@ export async function SourcesCard({ sources, further }: { sources: Source[]; fur
           </ul>
         </>
       )}
-    </section>
+    </Wrap>
   );
 }
 

@@ -5,6 +5,7 @@ import Notes from "@/components/Notes";
 import Checklist from "@/components/Checklist";
 import Cited from "@/components/Cited";
 import CardList from "@/components/CardList";
+import { EntryCardsDropdown, ReferencesDropdown } from "@/components/EntryDropdowns";
 import { SourcesCard, SourceCheck, type Source, type Verification } from "@/components/EntrySources";
 import type { Flashcard } from "@/lib/flashcards";
 import { markEntryReviewed, publishEntryCards } from "@/lib/study-actions";
@@ -313,6 +314,10 @@ function renderField(f: Field, v: any) {
   }
 }
 
+// Entries that show flashcards and references as dropdowns at the bottom.
+// Trial on one entry first (Tristin's review); add slugs once approved.
+const DROPDOWN_SLUGS = new Set(["unilateral-vocal-fold-paralysis"]);
+
 export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { sectionKey: string; slug: string; filter?: string; depth?: string; tab?: string }) {
   const sec = getSection(sectionKey);
   if (sec.key === "consult-guides") return <ConsultGuideEntry slug={slug} quick={depth === "quick"} />;
@@ -440,7 +445,14 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
               {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
                 <div className="empty">This {sec.noun} has no content yet.</div>
               )}
-              {itemType && (sources.length > 0 || (entry.further_reading || []).length > 0) && (
+              {itemType && DROPDOWN_SLUGS.has(slug) ? (
+                <>
+                  <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
+                  <ReferencesDropdown count={sources.length}>
+                    <SourcesCard sources={sources} further={entry.further_reading || []} bare />
+                  </ReferencesDropdown>
+                </>
+              ) : itemType && (sources.length > 0 || (entry.further_reading || []).length > 0) && (
                 <SourcesCard sources={sources} further={entry.further_reading || []} />
               )}
               <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
