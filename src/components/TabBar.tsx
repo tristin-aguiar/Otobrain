@@ -17,7 +17,7 @@ const TABS = [
   { href: "/", label: "Home", icon: "home", match: ["/"] },
   { href: "/consult-guides", label: "Guides", icon: "guides", match: ["/consult-guides"] },
   { href: "/calendar", label: "Calendar", icon: "calendar", match: ["/calendar"] },
-  { href: "/library", label: "Library", icon: "library", match: ["/library", "/curriculum", "/pathology", "/radiology", "/basic-science", "/this-week"] },
+  { href: "/library", label: "Library", icon: "library", match: ["/library", "/curriculum", "/pathology", "/radiology", "/basic-science", "/this-week", "/study"] },
   { href: "/account", label: "Me", icon: "me", match: ["/account", "/admin"] },
 ];
 

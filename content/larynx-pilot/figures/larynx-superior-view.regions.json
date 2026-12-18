@@ -1,0 +1,56 @@
+{
+  "id": "larynx-superior-view",
+  "title": "Larynx, superior (laryngoscopic) view",
+  "credit": "Original schematic drawn for Otobrain. Anterior (epiglottis) at top.",
+  "regions": [
+    {
+      "id": "epiglottis",
+      "label": "Epiglottis",
+      "shape": "rect",
+      "x": 104,
+      "y": 74,
+      "w": 192,
+      "h": 44
+    },
+    {
+      "id": "true-vocal-fold",
+      "label": "True vocal fold",
+      "shape": "poly",
+      "points": "178,146 199,151 180,296 166,298 168,220"
+    },
+    {
+      "id": "false-vocal-fold",
+      "label": "False vocal fold (ventricular fold)",
+      "shape": "poly",
+      "points": "224,146 260,140 255,215 232,300 216,296 233,220"
+    },
+    {
+      "id": "aryepiglottic-fold",
+      "label": "Aryepiglottic fold",
+      "shape": "poly",
+      "points": "112,128 138,132 133,200 148,265 166,302 150,318 118,250 106,190"
+    },
+    {
+      "id": "piriform-sinus",
+      "label": "Piriform sinus",
+      "shape": "poly",
+      "points": "288,160 330,150 342,230 300,335 286,290"
+    },
+    {
+      "id": "arytenoid",
+      "label": "Arytenoid (corniculate and cuneiform prominences)",
+      "shape": "ellipse",
+      "cx": 234,
+      "cy": 318,
+      "rx": 24,
+      "ry": 19
+    }
+  ],
+  "targets": [
+    "epiglottis",
+    "true-vocal-fold",
+    "false-vocal-fold",
+    "aryepiglottic-fold",
+    "piriform-sinus"
+  ]
+}

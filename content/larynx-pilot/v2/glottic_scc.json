@@ -1,0 +1,358 @@
+{
+ "slug": "glottic-squamous-cell-carcinoma",
+ "name": "Glottic squamous cell carcinoma",
+ "subspecialty": "Laryngology",
+ "icd10": "C32.0",
+ "board_yield": "High",
+ "definition": "Squamous cell carcinoma arising on the true vocal folds, the commonest laryngeal cancer; it causes early hoarseness and rarely spreads to nodes while confined to the glottis.",
+ "refs": [
+  {
+   "key": "sp_lxca",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526076/",
+   "authors": "Winters R, Sutton AE",
+   "title": "Laryngeal Cancer",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "sp_glottic",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558979/",
+   "authors": "Williamson AJ, Bondje S",
+   "title": "Glottic Cancer (archived)",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "asco2018",
+   "pmid": "29172863",
+   "doi": "10.1200/JCO.2017.75.7385",
+   "authors": "Forastiere AA, Ismaila N, Lewin JS, et al",
+   "title": "Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: ASCO Clinical Practice Guideline Update",
+   "journal": "J Clin Oncol",
+   "year": 2018,
+   "design": "ASCO clinical practice guideline (systematic review 2005-2017)",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "zhou2025",
+   "pmid": "39972455",
+   "doi": "10.1186/s12885-025-13700-4",
+   "authors": "Zhou T, Wang X, Zhu Q, et al",
+   "title": "Global trends and risk factors of laryngeal cancer: a systematic analysis for the Global Burden of Disease Study (1990-2021)",
+   "journal": "BMC Cancer",
+   "year": 2025,
+   "design": "Global Burden of Disease analysis",
+   "level": "3"
+  },
+  {
+   "key": "tcga2015",
+   "pmid": "25631445",
+   "doi": "10.1038/nature14129",
+   "authors": "Cancer Genome Atlas Network",
+   "title": "Comprehensive genomic characterization of head and neck squamous cell carcinomas",
+   "journal": "Nature",
+   "year": 2015,
+   "design": "Genomic cohort, 279 tumors",
+   "level": "3"
+  },
+  {
+   "key": "sun2024",
+   "pmid": "38558499",
+   "doi": "10.1111/coa.14151",
+   "authors": "Sun K, Wang C, Gong S, et al",
+   "title": "Recurrence and malignant transformation of laryngeal leukoplakia treated with CO2 laser: a systematic review and meta-analysis",
+   "journal": "Clin Otolaryngol",
+   "year": 2024,
+   "design": "Systematic review and meta-analysis, 14 studies, 1,462 patients",
+   "level": "3"
+  },
+  {
+   "key": "sun2017",
+   "pmid": "28168890",
+   "doi": "10.1177/0194599816685701",
+   "authors": "Sun C, Han X, Li X, et al",
+   "title": "Diagnostic Performance of Narrow Band Imaging for Laryngeal Cancer: A Systematic Review and Meta-analysis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2017,
+   "design": "Diagnostic meta-analysis, 6 studies, 716 lesions",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "cho2020",
+   "pmid": "32152744",
+   "doi": "10.1007/s00330-020-06718-8",
+   "authors": "Cho SJ, Lee JH, Suh CH, et al",
+   "title": "Comparison of diagnostic performance between CT and MRI for detection of cartilage invasion for primary tumor staging in patients with laryngo-hypopharyngeal cancer: a systematic review and meta-analysis",
+   "journal": "Eur Radiol",
+   "year": 2020,
+   "design": "Diagnostic meta-analysis, 14 studies, 776 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "vaculik2019",
+   "pmid": "31481120",
+   "doi": "10.1186/s40463-019-0367-2",
+   "authors": "Vaculik MF, MacKay CA, Taylor SM, et al",
+   "title": "Systematic review and meta-analysis of T1 glottic cancer outcomes comparing CO2 transoral laser microsurgery and radiotherapy",
+   "journal": "J Otolaryngol Head Neck Surg",
+   "year": 2019,
+   "design": "Meta-analysis of 16 mostly retrospective cohorts",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "qasem2025",
+   "pmid": "39403814",
+   "doi": "10.1002/ohn.1011",
+   "authors": "Qasem M, Qasem N, Kinshuck A, et al",
+   "title": "Long-Term Laryngeal Function and Quality of Life Following Treatment of Early Glottic Cancer: A Meta-Analysis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "Meta-analysis of comparative studies",
+   "level": "3"
+  },
+  {
+   "key": "yamazaki2006",
+   "pmid": "16169681",
+   "doi": "10.1016/j.ijrobp.2005.06.014",
+   "authors": "Yamazaki H, Nishiyama K, Tanaka E, et al",
+   "title": "Radiotherapy for early glottic carcinoma (T1N0M0): results of prospective randomized study of radiation fraction size and overall treatment time",
+   "journal": "Int J Radiat Oncol Biol Phys",
+   "year": 2006,
+   "design": "RCT, 180 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "sapienza2019",
+   "pmid": "31109700",
+   "doi": "10.1016/j.oraloncology.2019.04.007",
+   "authors": "Sapienza LG, Ning MS, Taguchi S, et al",
+   "title": "Altered-fractionation radiotherapy improves local control in early-stage glottic carcinoma: a systematic review and meta-analysis of 1762 patients",
+   "journal": "Oral Oncol",
+   "year": 2019,
+   "design": "Meta-analysis of 4 RCTs and 7 retrospective studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "tulli2020",
+   "pmid": "31721216",
+   "doi": "10.1002/lary.28395",
+   "authors": "Tulli M, Re M, Bondi S, et al",
+   "title": "The prognostic value of anterior commissure involvement in T1 glottic cancer: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2020,
+   "design": "Meta-analysis of observational studies",
+   "level": "3"
+  },
+  {
+   "key": "vasudevan2025",
+   "pmid": "39797764",
+   "doi": "10.1002/lary.32005",
+   "authors": "Vasudevan SS, Bryan E, Ericksen E, et al",
+   "title": "Transoral Laser Microsurgery Versus Radiotherapy for T1-T2 Glottic Cancer with Anterior Commissure Involvement: A Systematic Review and Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2025,
+   "design": "Proportional meta-analysis, 40 studies, 2,666 patients",
+   "level": "3"
+  },
+  {
+   "key": "va1991",
+   "pmid": "2034244",
+   "doi": "10.1056/NEJM199106133242402",
+   "authors": "Department of Veterans Affairs Laryngeal Cancer Study Group, Wolf GT, Fisher SG, et al",
+   "title": "Induction chemotherapy plus radiation compared with surgery plus radiation in patients with advanced laryngeal cancer",
+   "journal": "N Engl J Med",
+   "year": 1991,
+   "design": "RCT, 332 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "forastiere2003",
+   "pmid": "14645636",
+   "doi": "10.1056/NEJMoa031317",
+   "authors": "Forastiere AA, Goepfert H, Maor M, et al",
+   "title": "Concurrent chemotherapy and radiotherapy for organ preservation in advanced laryngeal cancer",
+   "journal": "N Engl J Med",
+   "year": 2003,
+   "design": "RCT (RTOG 91-11), 547 patients",
+   "level": "2"
+  },
+  {
+   "key": "forastiere2013",
+   "pmid": "23182993",
+   "doi": "10.1200/JCO.2012.43.6097",
+   "authors": "Forastiere AA, Zhang Q, Weber RS, et al",
+   "title": "Long-term results of RTOG 91-11: a comparison of three nonsurgical treatment strategies to preserve the larynx in patients with locally advanced larynx cancer",
+   "journal": "J Clin Oncol",
+   "year": 2013,
+   "design": "RCT long-term follow-up, 520 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "janoray2016",
+   "pmid": "26681800",
+   "doi": "10.1093/jnci/djv368",
+   "authors": "Janoray G, Pointreau Y, Garaud P, et al",
+   "title": "Long-term Results of a Multicenter Randomized Phase III Trial of Induction Chemotherapy With Cisplatin, 5-fluorouracil, +/- Docetaxel for Larynx Preservation",
+   "journal": "J Natl Cancer Inst",
+   "year": 2016,
+   "design": "RCT (GORTEC 2000-01), 213 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "mehanna2016",
+   "pmid": "27007578",
+   "doi": "10.1056/NEJMoa1514493",
+   "authors": "Mehanna H, Wong WL, McConkey CC, et al",
+   "title": "PET-CT Surveillance versus Neck Dissection in Advanced Head and Neck Cancer",
+   "journal": "N Engl J Med",
+   "year": 2016,
+   "design": "Noninferiority RCT (PET-NECK), 564 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "uppaluri2025",
+   "pmid": "40532178",
+   "doi": "10.1056/NEJMoa2415434",
+   "authors": "Uppaluri R, Haddad RI, Tao Y, et al",
+   "title": "Neoadjuvant and Adjuvant Pembrolizumab in Locally Advanced Head and Neck Cancer",
+   "journal": "N Engl J Med",
+   "year": 2025,
+   "design": "Phase 3 RCT (KEYNOTE-689), 714 patients",
+   "level": "2",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Burden:** about 13,150 new US laryngeal cancers and 3,710 deaths in 2017; mean age 65, more men than women, and incidence falling about 2% a year as smoking declines [1].",
+    "**Global:** age-standardized incidence 2.293 per 100,000 in 2021, falling since 1990 (annual change -1.089); tobacco accounts for 66.46% of laryngeal cancer deaths [5].",
+    "**Subsite:** the glottis is the commonest site, up to 65% of laryngeal cancers [1].",
+    "**Risk factors:** smoking (over 70% of cases), heavy alcohol, secondhand smoke, male sex, Fanconi anemia and other syndromes, and occupational exposures such as asbestos, nickel, sulfuric acid mist and wood dust [1]. Reflux has not been consistently shown to cause it [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** smoking-related head and neck SCC shows near-universal loss-of-function TP53 mutation and CDKN2A inactivation, with 3q26/28 and 11q13/22 amplification; NSD1, AJUBA, FAT1 and NFE2L2 alterations cluster mainly in laryngeal tumors [6].",
+    "**Precursors:** leukoplakia and dysplasia precede many cancers. After CO2 laser excision of leukoplakia, recurrence was 15% and malignant transformation 3%; dysplasia grade did not predict either [7]. Evidence gap: risk by grade remains unclear.",
+    "**Local growth:** tumors usually start on the free margin of the anterior third of the fold and can stay within Reinke space for a long time; the anterior commissure ligament resists spread [2].",
+    "**Organ level:** invasion of the vocal ligament and thyroarytenoid muscle fixes the fold, then the paraglottic space allows spread up and down; thyroid cartilage invasion usually marks T4a [2].",
+    "**Nodes:** the true glottis has sparse lymphatics, so nodes are uncommon until the tumor crosses the anterior commissure or another subsite (levels II, III, IV and VI) [2]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** persistent hoarseness is the commonest first symptom, because small lesions alter vibration [1]. Odynophagia and referred otalgia suggest spread beyond the glottis [1].",
+    "**Red flags (expedited laryngoscopy):** tobacco use, neck mass, stridor or respiratory distress, recent neck or chest surgery or intubation, professional voice user [4].",
+    "**Late:** weight loss, dysphagia, aspiration and airway compromise [1].",
+    "**Exam:** document fold mobility (normal, impaired, fixed), extension above or below the glottis and the anterior commissure; thyroid cartilage tenderness suggests direct extension [1]. Palpate the neck, including level VI."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Leukoplakia or dysplasia:** may look identical; only biopsy separates them [1].",
+    "**Benign lesions (polyp, cyst, nodules, Reinke edema, papilloma, granuloma):** usually smooth with preserved vibration; papilloma has a punctate vascular pattern [1].",
+    "**Inflammatory and infectious (reflux laryngitis, candida, TB, sarcoidosis, GPA, amyloid):** reflux is a frequent red herring in smokers [1].",
+    "**Other cancers:** verrucous and sarcomatoid SCC variants, lymphoma, chondrosarcoma, minor salivary carcinoma [1][2]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy:** required for persistent hoarseness before imaging or reflux treatment (guideline recommendation against imaging first) [4]. Stroboscopy shows loss of mucosal wave.",
+    "**Narrow band imaging:** pooled sensitivity 0.94 and specificity 0.89 for laryngeal cancer, vs 0.81 and 0.92 for white light [8].",
+    "**Biopsy:** direct laryngoscopy under anesthesia maps extent (ventricle, subglottis, anterior commissure) and gives tissue [1].",
+    "**CT neck with contrast:** standard for paraglottic and pre-epiglottic spaces, cartilage and nodes [1]. For cartilage invasion, CT sensitivity 66% and specificity 90%; MRI 88% and 81% [9].",
+    "**Advanced disease:** CT chest or PET/CT for distant disease (lung most common); a solitary lung lesion needs biopsy, as it may be a second primary [1].",
+    "**Baseline:** voice and swallowing assessment for every patient [3]; blood counts, renal, liver and thyroid function before treatment [1].",
+    "**Staging (AJCC 8th):** T1a one fold, T1b both, normal mobility; T2 supra- or subglottic extension and/or impaired mobility; T3 fixation, paraglottic space or inner thyroid cortex; T4a through outer cortex or beyond the larynx [2]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Hoarseness over 4 weeks, or any red flag: laryngoscopy [4]. Evidence: guideline Recommendation.",
+    "**Step 2.** Suspicious lesion: direct laryngoscopy with biopsy and CT neck; add chest imaging or PET/CT if advanced [1]. Evidence: level 5.",
+    "**Step 3.** T1 to T2 N0: one modality aiming to preserve the larynx, either endoscopic resection or radiotherapy, with similar outcomes [3]. Evidence: guideline.",
+    "**Step 4.** T3 with a functioning larynx: organ preservation with chemoradiation, radiation alone or partial laryngectomy does not compromise survival [3]. Evidence: guideline, level 2 trials.",
+    "**Step 5.** Extensive T3, large T4a or poor laryngeal function: total laryngectomy may give better survival and quality of life [3]. Evidence: guideline.",
+    "**Step 6.** Nodes after chemoradiation: complete clinical and imaging response needs no planned neck dissection [3]; PET-CT at 12 weeks was noninferior to planned dissection (2-year survival 84.9% vs 81.5%) [20]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Early, surgery:** transoral laser microsurgery. For T1, a meta-analysis of 16 mostly retrospective studies favored laser for survival (OR 1.52) and larynx preservation (OR 6.31), with equal local control [10]. Evidence: level 3, no RCT.",
+    "**Early, radiotherapy dose:** in an RCT of T1 glottic cancer, 2.25 Gy fractions (56.25 Gy in 25 or 63 Gy in 28) gave 5-year local control of 92% vs 77% with 2 Gy fractions, without more toxicity [12]. Altered fractionation cut local failure by 38% in pooled RCTs (HR 0.62) [13]. Evidence: level 2.",
+    "**Voice:** long-term patient-reported voice and quality of life are similar after laser or radiotherapy; laser had better jitter and shimmer [11].",
+    "**Anterior commissure:** lowers 5-year local control in T1 by 12% [14]; laser and radiotherapy were similar in 2013-2024 series (local control 76.8% vs 78.4%) [15].",
+    "**Advanced, larynx preservation:** induction chemotherapy then radiation matched laryngectomy survival (2-year 68%) and saved 64% of larynges [16]. Concurrent cisplatin with radiotherapy gave the highest 2-year larynx preservation (88% vs 75% induction vs 70% radiation alone) [17], confirmed at 10 years, though non-cancer deaths were higher (30.8%) [18]. Concurrent cisplatin is given in high doses about every 3 weeks, or weekly in selected patients [1]; confirm dose with medical oncology.",
+    "**Induction regimen:** if induction is chosen, TPF beat PF for 10-year larynx preservation (70.3% vs 46.5%) [19]. Evidence: level 2.",
+    "**T4a:** total laryngectomy with adjuvant therapy; chemoradiation is reserved for patients unfit for surgery [1][3].",
+    "**Postoperative:** radiation for pT3-4, pN2-3, close margins, perineural or lymphovascular invasion; add concurrent chemotherapy for positive margins or extranodal extension [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Tumor board:** head and neck surgery, radiation oncology, medical oncology, radiology and pathology for every new case [1].",
+    "**Speech-language pathology:** baseline voice and swallowing assessment before any treatment, and rehabilitation after [3].",
+    "**Others:** dental review before radiotherapy, nutrition, smoking cessation, and thoracic input for a lung nodule [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SCOPE** (Otobrain mnemonic, not from the literature): Scope any smoker with persistent hoarseness, Cord mobility sets the T stage, Occult nodes are rare in T1, Preserve the larynx when function allows, Examine the chest for a second primary.",
+    "Fold fixation means at least T3 [2].",
+    "Pitfall: treating hoarseness in a smoker as reflux without looking [4][1].",
+    "Pitfall: chemoradiation for T4a cartilage destruction is associated with inferior survival [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Perioperative immunotherapy:** KEYNOTE-689 added neoadjuvant and adjuvant pembrolizumab (200 mg every 3 weeks) to surgery and adjuvant therapy for resectable locally advanced head and neck SCC; 36-month event-free survival rose to 59.8% from 45.9% (HR 0.66) in the CPS of 10 or more group [21]. Laryngeal-specific data are limited.",
+    "**Hypofractionation and carotid-sparing radiotherapy** for early disease [13][2].",
+    "**Evidence gap:** no adequately powered RCT compares laser and radiotherapy for early glottic cancer [10][11]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 66-year-old man with 40 pack-years has 2 months of hoarseness. Scope shows an exophytic lesion on the anterior right fold with normal mobility; biopsy shows SCC, CT is N0 (T1aN0). He chooses transoral laser excision and keeps a near-normal voice [10]. (Composite case.)",
+    "**Atypical:** a 58-year-old woman treated for reflux for 6 months has a fixed left fold with paraglottic spread and inner thyroid cortex involvement (T3N1). She chooses concurrent cisplatin and radiotherapy; PET-CT at 12 weeks shows complete response, so no neck dissection [17][20]. (Composite case.)"
+   ]
+  }
+ ]
+}

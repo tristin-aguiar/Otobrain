@@ -1,0 +1,132 @@
+{
+  "cpg_hoarseness": {
+    "label": "Stachler RJ, Francis DO, Schwartz SR, et al. Clinical Practice Guideline: Hoarseness (Dysphonia) (Update). Otolaryngol Head Neck Surg. 2018;158(1_suppl):S1-S42.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29494321/",
+    "kind": "guideline"
+  },
+  "sp_dysphonia": {
+    "label": "Neighbors C, Hashmi MF, Song SA. Dysphonia. StatPearls. Updated Feb 12, 2024.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK565881/",
+    "kind": "review"
+  },
+  "sp_functional": {
+    "label": "Naqvi Y, Gupta V. Functional Voice Disorders. StatPearls. Updated Apr 28, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK563182/",
+    "kind": "review"
+  },
+  "sp_vocalcords": {
+    "label": "Saran M, Georgakopoulos B, Bordoni B. Anatomy, Head and Neck, Larynx Vocal Cords. StatPearls. Updated Aug 7, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535342/",
+    "kind": "review"
+  },
+  "sp_reinke": {
+    "label": "Jones NN, Song SA. Reinke Edema. StatPearls. Updated Jul 15, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK594275/",
+    "kind": "review"
+  },
+  "sp_papilloma": {
+    "label": "Rivera GA, Morell F. Laryngeal Papillomas. StatPearls. Updated Aug 8, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK562327/",
+    "kind": "review"
+  },
+  "fda_papzimeos": {
+    "label": "US Food and Drug Administration. FDA approves first immunotherapy for recurrent respiratory papillomatosis (press release). Aug 14, 2025.",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis",
+    "kind": "regulatory"
+  },
+  "sp_rln_injury": {
+    "label": "Culp JM, Patel G. Recurrent Laryngeal Nerve Injury. StatPearls. Updated May 22, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560832/",
+    "kind": "review"
+  },
+  "sp_glottic_insuff": {
+    "label": "Tarzi D, Sutton AE, Al Yaghchi C. Glottic Insufficiency. StatPearls. Updated Nov 25, 2026.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538207/",
+    "kind": "review"
+  },
+  "sp_lpr": {
+    "label": "Brown J, Matz O, Sutton AE, Shermetaro C. Laryngopharyngeal Reflux. StatPearls. Updated Nov 29, 2025.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519548/",
+    "kind": "review"
+  },
+  "sp_lm": {
+    "label": "Klinginsmith M, Winters R, Goldman J. Laryngomalacia. StatPearls. Updated Jan 10, 2024.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK544266/",
+    "kind": "review"
+  },
+  "sp_stridor": {
+    "label": "Sicari V, Zabbo CP. Stridor in Children. StatPearls. Updated Nov 12, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK525995/",
+    "kind": "review"
+  },
+  "sp_sgs": {
+    "label": "Jagpal N, Sommerfeldt J, Shabbir N. Subglottic Stenosis. StatPearls. Updated Oct 30, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK563265/",
+    "kind": "review"
+  },
+  "sp_lxca": {
+    "label": "Winters R, Sutton AE. Laryngeal Cancer. StatPearls. Updated Dec 7, 2026.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK526076/",
+    "kind": "review"
+  },
+  "sp_glottic_ca": {
+    "label": "Williamson AJ, Bondje S. Glottic Cancer. StatPearls. Updated Jul 17, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK558979/",
+    "kind": "review"
+  },
+  "sp_epiglottitis": {
+    "label": "Sutton AE, Waseem M. Epiglottitis. StatPearls. Updated Oct 5, 2024.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430960/",
+    "kind": "review"
+  },
+  "sp_larynx": {
+    "label": "Suárez-Quintanilla J, Fernández Cabrera A, Sharma S. Anatomy, Head and Neck: Larynx. StatPearls. Updated Sep 4, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538202/",
+    "kind": "review"
+  },
+  "sp_lar_nerves": {
+    "label": "Fakoya AO, Winters R, Gupta V. Anatomy, Head and Neck: Laryngeal Nerves. StatPearls. Updated Apr 20, 2024.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557742/",
+    "kind": "review"
+  },
+  "sp_rln_anat": {
+    "label": "Allen E, Minutello K, Jozsa F, Murcek BW. Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve. StatPearls. Updated Apr 6, 2025.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+    "kind": "review"
+  },
+  "sp_lar_muscles": {
+    "label": "Hoerter JE, Fakoya AO, Chandran SK. Anatomy, Head and Neck: Laryngeal Muscles. StatPearls. Updated Jul 17, 2024.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+    "kind": "review"
+  },
+  "sp_strobe": {
+    "label": "Chao S, Song SA. Videostroboscopy. StatPearls. Updated Nov 4, 2022.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK567774/",
+    "kind": "review"
+  },
+  "sp_cricoid": {
+    "label": "Mathews S, Jain S. Anatomy, Head and Neck, Cricoid Cartilage. StatPearls. Updated Aug 7, 2023.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539821/",
+    "kind": "review"
+  },
+  "sp_swallow": {
+    "label": "Anatomy, Head and Neck, Swallowing. StatPearls.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK554405/",
+    "kind": "review"
+  },
+  "sp_airway": {
+    "label": "Anatomy, Airway. StatPearls.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK459258/",
+    "kind": "review"
+  },
+  "rev_polyps": {
+    "label": "de Vasconcelos D, Gomes AOC, de Araújo CMT. Vocal Fold Polyps: Literature Review. Int Arch Otorhinolaryngol. 2019;23(1):116-124. doi:10.1055/s-0038-1675391.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6331298/",
+    "kind": "review"
+  },
+  "sr_peds_nodules": {
+    "label": "Al-Kadi M, et al. Impact of Voice Therapy on Pediatric Patients With Dysphonia and Vocal Nodules: A Systematic Review. Cureus. 2022;14(4):e24433. doi:10.7759/cureus.24433.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9128307/",
+    "kind": "systematic review"
+  }
+}

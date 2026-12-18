@@ -1,0 +1,253 @@
+{
+ "slug": "acute-epiglottitis-supraglottitis",
+ "name": "Acute epiglottitis / supraglottitis",
+ "subspecialty": "Laryngology",
+ "icd10": "J05.10",
+ "board_yield": "High",
+ "definition": "Acute infection and swelling of the epiglottis and surrounding supraglottis that can obstruct the airway within hours; now seen mostly in adults since Hib vaccination.",
+ "refs": [
+  {
+   "key": "sp_epi",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430960/",
+   "authors": "Sutton AE, Waseem M",
+   "title": "Epiglottitis",
+   "journal": "StatPearls",
+   "year": 2024,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "sideris2020",
+   "pmid": "31173373",
+   "doi": "10.1002/lary.28076",
+   "authors": "Sideris A, Holmes TR, Cumming B, et al",
+   "title": "A systematic review and meta-analysis of predictors of airway intervention in adult epiglottitis",
+   "journal": "Laryngoscope",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 30 studies, 10,148 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "shah2010",
+   "pmid": "20513048",
+   "doi": "10.1002/lary.20921",
+   "authors": "Shah RK, Stocks C",
+   "title": "Epiglottitis in the United States: national trends, variances, prognosis, and management",
+   "journal": "Laryngoscope",
+   "year": 2010,
+   "design": "National Inpatient Sample analysis",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "mayosmith1995",
+   "pmid": "7497775",
+   "doi": "10.1378/chest.108.6.1640",
+   "authors": "Mayo-Smith MF, Spinale JW, Donskey CJ, et al",
+   "title": "Acute epiglottitis. An 18-year experience in Rhode Island",
+   "journal": "Chest",
+   "year": 1995,
+   "design": "Population case series, 407 cases",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "gorelick1994",
+   "pmid": "8143009",
+   "doi": "10.1001/archpedi.1994.02170010049010",
+   "authors": "Gorelick MH, Baker MD",
+   "title": "Epiglottitis in children, 1979 through 1992. Effects of Haemophilus influenzae type b immunization",
+   "journal": "Arch Pediatr Adolesc Med",
+   "year": 1994,
+   "design": "Case series, 142 children",
+   "level": "4"
+  },
+  {
+   "key": "guldfred2008",
+   "pmid": "17892608",
+   "doi": "10.1017/S0022215107000473",
+   "authors": "Guldfred LA, Lyhne D, Becker BC",
+   "title": "Acute epiglottitis: epidemiology, clinical presentation, management and outcome",
+   "journal": "J Laryngol Otol",
+   "year": 2008,
+   "design": "Retrospective cohort, 35 patients",
+   "level": "4"
+  },
+  {
+   "key": "bizaki2011",
+   "pmid": "21898436",
+   "doi": "10.1002/lary.22147",
+   "authors": "Bizaki AJ, Numminen J, Vasama JP, et al",
+   "title": "Acute supraglottitis in adults in Finland: review and analysis of 308 cases",
+   "journal": "Laryngoscope",
+   "year": 2011,
+   "design": "Retrospective cohort, 308 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "guardiani2010",
+   "pmid": "20925091",
+   "doi": "10.1002/lary.21083",
+   "authors": "Guardiani E, Bliss M, Harley E",
+   "title": "Supraglottitis in the era following widespread immunization against Haemophilus influenzae type B: evolving principles in diagnosis and management",
+   "journal": "Laryngoscope",
+   "year": 2010,
+   "design": "Retrospective cohort, 61 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "kim2018",
+   "pmid": "30212960",
+   "doi": "10.1097/MD.0000000000012256",
+   "authors": "Kim KH, Kim YH, Lee JH, et al",
+   "title": "Accuracy of objective parameters in acute epiglottitis diagnosis: a case-control study",
+   "journal": "Medicine (Baltimore)",
+   "year": 2018,
+   "design": "Diagnostic case-control, 260 cases, 1,166 controls",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "lee2017",
+   "pmid": "28460811",
+   "doi": "10.1016/j.ajem.2017.04.039",
+   "authors": "Lee SH, Yun SJ, Kim DH, et al",
+   "title": "Do we need a change in ED diagnostic strategy for adult acute epiglottitis?",
+   "journal": "Am J Emerg Med",
+   "year": 2017,
+   "design": "Diagnostic case-control, 91 cases",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "kimura2023",
+   "pmid": "35305022",
+   "doi": "10.1002/lary.30110",
+   "authors": "Kimura Y, Jo T, Inoue N, et al",
+   "title": "Association Between Systemic Corticosteroid Use and Mortality in Patients with Epiglottitis",
+   "journal": "Laryngoscope",
+   "year": 2023,
+   "design": "Propensity-weighted national cohort, 3,757 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "bridwell2022",
+   "pmid": "35489220",
+   "doi": "10.1016/j.ajem.2022.04.018",
+   "authors": "Bridwell RE, Koyfman A, Long B",
+   "title": "High risk and low prevalence diseases: Adult epiglottitis",
+   "journal": "Am J Emerg Med",
+   "year": 2022,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**United States:** about 1 case per 100,000 a year [1]; about 4,063 admissions a year (1998-2006), mean age 44.94, 60:40 male to female, mortality 0.89% [3].",
+    "**Shift to adults:** in Rhode Island, child cases fell from 38 to 1 per 3 years while adult cases rose from 17 to 69 [4]. In Finland adult incidence rose from 1.88 to 4.73 per 100,000 between decades [7].",
+    "**Children after Hib vaccine:** incidence fell from 10.9 to 1.8 per 10,000 admissions, median age rose from 35.5 to 80.5 months, and group A streptococcus appeared [5].",
+    "**Denmark after Hib:** child incidence 0.02 per 100,000 a year vs 4.9 before vaccination; adult incidence steady at 1.9 [6].",
+    "**Adult risk factors:** diabetes, BMI over 25, male sex, alcohol, asplenia, immunosuppression, epiglottic cyst [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Infection:** bacteria cross the mucosa, causing cellulitis and possibly bacteremia; viruses do not cause it but may allow bacterial superinfection [1].",
+    "**Organisms:** Hib caused most childhood cases before vaccination; now H influenzae (including non-type b), streptococci and S aureus predominate, with Candida and Aspergillus in the immunocompromised [1][12]. Streptococcus was the commonest throat culture in 308 Finnish adults [7].",
+    "**Tissue level:** the loose submucosa of the lingual epiglottis swells fast; the tightly bound fold epithelium usually stops spread to the glottis [1].",
+    "**Organ level:** a child's soft epiglottis can be sucked over the airway (ball-valve); adult cartilage resists this, so adults more often have diffuse supraglottitis [1]. Edema, pooled secretions and mucus plugging cause obstruction [1].",
+    "**Noninfectious:** thermal or caustic injury, crack cocaine, blind finger sweeps, angioedema [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Children:** sudden fever and the 3 Ds (drooling, dysphagia, distress), tripod posture, anxiety, stridor [1].",
+    "**Adults:** subacute severe odynophagia and dysphagia [12]; odynophagia was present in 100%, dysphagia 85% and voice change 75% [8]. Muffled voice, tenderness over the hyoid, pain out of proportion to a normal oropharynx [1].",
+    "**Red flags (airway intervention likely):** stridor (relative risk 7.15), epiglottic abscess (2.45), diabetes (2.15) [2]; respiratory distress, drooling and short symptom duration [4][8].",
+    "**Timing:** all fatal obstructions in Rhode Island happened within 12 hours of presentation [4]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Croup:** younger child, barking cough, gradual viral prodrome, no drooling [1].",
+    "**Peritonsillar or retropharyngeal abscess:** trismus or uvular deviation; neck stiffness and posterior wall bulge [1].",
+    "**Bacterial tracheitis, foreign body, angioedema, thermal or caustic injury, diphtheria** [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Child in distress:** clinical diagnosis; no tongue blade, IV, lying flat or imaging until the airway is secure [1].",
+    "**Stable adult:** flexible laryngoscopy by otolaryngology, with anesthesia available, is the key test [1][12].",
+    "**Lateral neck x-ray (thumb sign):** epiglottis base width over 5.02 mm gave sensitivity 96.2% and specificity 98.2% in a case-control study [9]; in another, width over 6.3 mm had sensitivity 75.8% and the false-negative rate was 31.9%, higher after oral antibiotics [10]. A normal film does not exclude it.",
+    "**CT neck:** for suspected abscess or unclear diagnosis, only in a stable patient [1].",
+    "**Labs:** blood cultures (positive in about 25% of H influenzae cases) and epiglottic culture once the airway is safe [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Suspect it: keep the patient upright and calm, call otolaryngology and anesthesia, have a tracheostomy tray ready [1]. Evidence: level 5.",
+    "**Step 2.** Stridor or respiratory distress: secure the airway in the OR (awake fiberoptic or inhalational induction, surgeon scrubbed for a surgical airway) [1][2]. Evidence: level 3 to 5.",
+    "**Step 3.** Stable adult without stridor: scope, then ICU or monitored bed with IV antibiotics and steroids; expect airway intervention in about 10.9% [2]. Evidence: level 3.",
+    "**Step 4.** Abscess on scope or CT: higher risk; consider drainage [2][1]. Evidence: level 3 to 5.",
+    "**Step 5.** Intubated: extubate after an air leak around the deflated cuff [1]. Evidence: level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Antibiotics:** IV third-generation cephalosporin such as ceftriaxone, or cefotaxime or cefuroxime in children, after the airway is safe; total course about 7 days [1]. Ceftriaxone and ampicillin-sulbactam were the commonest choices in one series [8]. Evidence gap: no trial defines drug, dose or duration; dose per local guidance.",
+    "**Corticosteroids:** controversial [12]. In 3,757 Japanese patients needing an airway, methylprednisolone 40 mg a day or more within 2 days was linked to lower 30-day mortality (0.9% vs 3.1%) [11]; steroids were linked to shorter ICU stay in a smaller series [8]. Evidence: level 3, no RCT.",
+    "**Avoid:** unnecessary sedation, agitation and forced oxygen [1].",
+    "**Contacts of Hib cases:** rifampin 20 mg/kg (max 600 mg) daily for 4 days [1].",
+    "**Discharge:** most improve in 48 to 72 hours; discharge only when afebrile [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology and anesthesia:** joint airway plan from the first minute [1].",
+    "**Critical care:** all unintubated patients in ICU or equivalent [1].",
+    "**Infectious disease:** atypical organisms, immunosuppression, recurrence (prompts immunologic workup) [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SAD airway** (Otobrain mnemonic, not from the literature): Stridor, Abscess and Diabetes predict the need for an airway.",
+    "Severe sore throat with a normal-looking oropharynx: scope the larynx [12].",
+    "Never send an unstable patient to radiology [1].",
+    "Pitfall: a normal lateral neck film, especially after oral antibiotics [10].",
+    "Adults die more often than children; adult mortality may reach 7% to 10% in older reports [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Steroids:** the large propensity-weighted cohort supports early steroids, but no RCT exists [11].",
+    "**Imaging:** objective x-ray measurements and point-of-care ultrasound ('alphabet P' sign) are being studied [9][1].",
+    "**Airway technique:** practice has moved to flexible endoscopic and video laryngoscopic intubation [12]. Evidence gap: no consensus on adult airway management [1]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 52-year-old man with diabetes has 1 day of severe odynophagia and a muffled voice; the oropharynx looks normal. Scope shows a swollen epiglottis without stridor. He is admitted to the ICU on IV ceftriaxone and steroids and recovers without an airway [2][8]. (Composite case.)",
+    "**Atypical:** an unvaccinated 3-year-old has sudden fever, drooling and tripod posture. She is taken straight to the OR with otolaryngology and anesthesia, intubated, and Hib grows on culture; household contacts get rifampin [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

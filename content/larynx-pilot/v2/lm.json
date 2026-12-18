@@ -1,0 +1,223 @@
+{
+ "slug": "laryngomalacia",
+ "name": "Laryngomalacia",
+ "subspecialty": "Laryngology",
+ "icd10": "Q31.5",
+ "board_yield": "high",
+ "definition": "Inward collapse of the floppy supraglottis on inspiration in infants, the most common cause of congenital stridor, usually self-limited but needing supraglottoplasty when severe.",
+ "refs": [
+  {
+   "key": "sp_lm",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544266/",
+   "authors": "Klinginsmith M, Winters R, Goldman J",
+   "title": "Laryngomalacia",
+   "journal": "StatPearls",
+   "year": 2024,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "carter2016",
+   "pmid": "27107728",
+   "doi": "10.1016/j.ijporl.2016.04.007",
+   "authors": "Carter J, Rahbar R, Brigger M, et al",
+   "title": "International Pediatric ORL Group (IPOG) laryngomalacia consensus recommendations",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2016,
+   "design": "International expert consensus",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "mills2024",
+   "pmid": "38364547",
+   "doi": "10.1016/j.ijporl.2024.111896",
+   "authors": "Mills JF, Monaghan NP, Nguyen SA, et al",
+   "title": "Characteristics and outcomes of interventions for pediatric laryngomalacia: a systematic review with meta-analysis",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2024,
+   "design": "Meta-analysis, 100 studies, 18,317 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "isaac2016",
+   "pmid": "26968058",
+   "doi": "10.1016/j.ijporl.2016.01.028",
+   "authors": "Isaac A, Zhang H, Soon SR, et al",
+   "title": "A systematic review of the evidence on spontaneous resolution of laryngomalacia and its symptoms",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2016,
+   "design": "Systematic review, 3 studies, 411 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "camacho2016",
+   "pmid": "26691675",
+   "doi": "10.1002/lary.25827",
+   "authors": "Camacho M, Dunn B, Torre C, et al",
+   "title": "Supraglottoplasty for laryngomalacia with obstructive sleep apnea: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2016,
+   "design": "Meta-analysis, 13 studies, 138 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "avillion2019",
+   "pmid": "31184252",
+   "doi": "10.1177/0194599819847644",
+   "authors": "Avillion MP, Neighbors CLP, Biello A, et al",
+   "title": "Unilateral vs bilateral supraglottoplasty: a meta-analysis of rates of return to surgery and supraglottic stenosis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2019,
+   "design": "Meta-analysis, 20 studies, 1,186 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "shaffer2026",
+   "pmid": "40762274",
+   "doi": "10.1002/lary.32471",
+   "authors": "Shaffer AD, Balogun Z, Tobey ABJ, et al",
+   "title": "Acid suppression in mild-moderate laryngomalacia without GERD: a randomized controlled trial",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "RCT, 65 infants",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "duncan2021",
+   "pmid": "34186104",
+   "doi": "10.1016/j.jpeds.2021.06.051",
+   "authors": "Duncan DR, Larson K, Davidson K, et al",
+   "title": "Acid suppression does not improve laryngomalacia outcomes but treatment for oropharyngeal dysphagia might be protective",
+   "journal": "J Pediatr",
+   "year": 2021,
+   "design": "Retrospective cohort, 236 infants",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "rossoni2024",
+   "pmid": "38322449",
+   "doi": "10.1055/s-0042-1755309",
+   "authors": "Rossoni EP, Miranda VSG, Barbosa LR",
+   "title": "The prevalence of dysphagia in children with laryngomalacia pre and postsupraglottoplasty: a systematic review with meta-analysis",
+   "journal": "Int Arch Otorhinolaryngol",
+   "year": 2024,
+   "design": "Meta-analysis, 6 studies, 330 children",
+   "level": "4",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency:** the most common cause of congenital stridor [4]; estimated incidence 1 in 2,000 to 1 in 3,000, probably underestimated because mild cases are never scoped [1].",
+    "**Demographics:** mean age at treatment 10.6 months and male-to-female ratio 1.4:1 across 18,317 patients [3]; newer data suggest equal sex distribution, with higher risk in Black and Hispanic infants [1].",
+    "**Risk factors:** low birth weight, prematurity and NICU admission [1]; neuromuscular disease and hypotonia make it more symptomatic [1].",
+    "**Comorbidity:** GERD was present in 48.8% at diagnosis [3]; about 5% have a concurrent structural lower-airway lesion [1].",
+    "**Severity:** 10% to 20% of infants have severe symptoms [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Mechanism:** inherent weakness of the supraglottic tissues lets them collapse inward on inspiration, causing dynamic obstruction and inspiratory stridor [1].",
+    "**Anatomy:** shortened aryepiglottic folds tether an omega-shaped epiglottis, and redundant arytenoid mucosa prolapses over the glottis [1].",
+    "**Neuromuscular contribution:** global hypotonia lowers airway muscle tone and inspiratory strength [1].",
+    "**Reflux:** not causative, but reflux is thought to cause supraglottic edema that worsens obstruction [1].",
+    "**Natural course:** structures stiffen as the infant grows, so most cases improve with age [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** inspiratory stridor (87.9% of treated patients) [3] that worsens with feeding and when supine [1]. Ask about NICU stay, intubation, apnea, feeding, weight gain, reflux and recurrent pneumonia [1].",
+    "**Severe features:** recurrent cyanosis, respiratory distress, apnea and failure to thrive [1].",
+    "**Exam:** choanal patency, piriform aperture, cleft palate, micrognathia and glossoptosis; retractions; a beard-distribution hemangioma suggests an airway hemangioma [1]. Watch the infant feed, upright and supine [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Vocal fold paralysis:** weak cry and stridor; check fold motion on the same scope [1].",
+    "**Subglottic hemangioma:** may come with a beard-distribution skin hemangioma [1].",
+    "**Subglottic stenosis, tracheomalacia or bronchomalacia, vascular ring** [1].",
+    "**Laryngeal papillomatosis** and **foreign body aspiration** in older infants [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Awake flexible laryngoscopy** is the gold standard because it shows dynamic supraglottic collapse [1].",
+    "**Direct laryngoscopy and bronchoscopy** for severe symptoms, since flexible laryngoscopy misses lower-airway lesions (about 5% of patients) [1].",
+    "**Swallowing study** when there are feeding difficulties; oropharyngeal dysphagia is common and falls after surgery [9].",
+    "**Polysomnography** for suspected sleep apnea [5].",
+    "**Accuracy:** no sensitivity or specificity data compare flexible laryngoscopy with direct laryngoscopy (gap)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Inspiratory stridor in an infant: awake flexible laryngoscopy [1][2]. Evidence: expert consensus.",
+    "**Step 2.** Mild or moderate with good weight gain: observe, track growth, and use positional or thickened feeds if feeding is hard [1]. Evidence: level 4 to 5.",
+    "**Step 3.** No routine acid suppression in mild to moderate disease without GERD [7][8]. Evidence: RCT (level 2).",
+    "**Step 4.** Severe features (apnea, cyanosis, failure to thrive): direct laryngoscopy and bronchoscopy, then supraglottoplasty [1]. Evidence: level 3 to 5.",
+    "**Step 5.** After surgery, follow growth and breathing; neurologic or cardiac comorbidity predicts revision [1]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Observation:** most infants need no surgery [1]. Stridor resolved in 89% across 3 studies, between 4 and 42 months, which is wider than the classic 12 to 18 months [4].",
+    "**Feeding:** thickened feeds were linked to fewer respiratory hospital nights and later surgery [8].",
+    "**Acid suppression:** in an RCT of infants with mild to moderate disease and no GERD, famotidine plus feeding changes did no better than feeding changes alone [7]. In a cohort of 236 infants, acid suppression was linked to more supraglottoplasty (hazard ratio 3.36) and more hospitalizations [8].",
+    "**Supraglottoplasty:** dividing the aryepiglottic folds, trimming redundant arytenoid mucosa or epiglottopexy, by laser, cold steel, microdebrider or coblator; spare the interarytenoid mucosa to avoid glottic stenosis [1]. Complete resolution was 73.6% across studies [3].",
+    "**Unilateral vs bilateral:** bilateral surgery has 4.1% revision vs 18.0% return to surgery after unilateral, but supraglottic stenosis 1.2% vs 0% [6].",
+    "**Sleep apnea:** after supraglottoplasty in congenital laryngomalacia, AHI fell from 20.4 to 4.0 events per hour; cure (AHI under 1) was 26.5% [5].",
+    "**Perioperative steroids** reduce airway inflammation [1]. Revision is likelier under 2 months of age and with neurologic or cardiac comorbidity [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Feeding team or speech-language pathology:** for dysphagia and positional or thickened feeds [1][9].",
+    "**Pediatric gastroenterology:** when true GERD is suspected [3].",
+    "**Neurology and cardiology:** comorbidities raise the risk of failed surgery [1].",
+    "**Sleep medicine:** polysomnography when apnea is suspected [5]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic OMEGA** (Otobrain mnemonic, not from the literature): Omega epiglottis, Mostly self-resolving, Eating makes it worse, Grow? (weight gain decides), Aryepiglottic folds are short.",
+    "Stridor worse when feeding or supine is the clue [1].",
+    "The child's growth chart, not the loudness of the stridor, drives surgery [1].",
+    "Pitfall: starting acid suppression by reflex [7][8].",
+    "Pitfall: injuring the interarytenoid mucosa during supraglottoplasty [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Acid suppression is being questioned:** a 2026 RCT found no added benefit in mild to moderate disease [7].",
+    "**Natural history** is less certain than taught; the evidence for resolution by 18 months is low quality [4].",
+    "**Sleep outcomes:** supraglottoplasty improves apnea but often does not cure it [5].",
+    "**Swallowing** improves after surgery, with a 59% fall in dysphagia prevalence [9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 6-week-old term infant has inspiratory stridor that is louder when feeding and lying flat, and is gaining weight well. Flexible laryngoscopy shows an omega-shaped epiglottis with short aryepiglottic folds. The family is reassured and growth is checked monthly. (Composite case.)",
+    "**Atypical:** a 3-month-old with hypotonia has apneas and is falling off the growth curve. Bronchoscopy also shows mild tracheomalacia. After bilateral supraglottoplasty breathing improves, but neurologic comorbidity puts the infant at high risk of revision [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

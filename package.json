@@ -11,15 +11,19 @@
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.119.2",
+    "fflate": "^0.8.4",
     "next": "15.5.29",
     "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react-dom": "19.1.0",
+    "sql.js": "^1.17.0",
+    "ts-fsrs": "^5.4.2"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/sql.js": "^1.16.1",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
     "typescript": "^5"

@@ -1,0 +1,257 @@
+{
+ "slug": "recurrent-respiratory-papillomatosis",
+ "name": "Recurrent respiratory papillomatosis",
+ "subspecialty": "Laryngology",
+ "icd10": "D14.1",
+ "board_yield": "high",
+ "definition": "Benign but recurrent HPV 6/11-driven papillomas of the airway, most often the larynx, that cause hoarseness and airway obstruction and need repeated surgery.",
+ "refs": [
+  {
+   "key": "sp_papilloma",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK562327/",
+   "authors": "Rivera GA, Morell F",
+   "title": "Laryngeal Papillomas",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "jacobsen2025",
+   "pmid": "39611396",
+   "doi": "10.1080/00016489.2024.2431548",
+   "authors": "Jacobsen IM, Carlander AF, Aakilde M, et al",
+   "title": "Trends in the incidence and prevalence of juvenile-onset recurrent respiratory papillomatosis following implementation of national HPV vaccination initiatives: a systematic review",
+   "journal": "Acta Otolaryngol",
+   "year": 2025,
+   "design": "Systematic review, 4 studies, 622 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "benedict2021",
+   "pmid": "33869767",
+   "doi": "10.1002/lio2.545",
+   "authors": "Benedict JJ, Derkay CS",
+   "title": "Recurrent respiratory papillomatosis: a 2020 perspective",
+   "journal": "Laryngoscope Investig Otolaryngol",
+   "year": 2021,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "sechi2024",
+   "pmid": "38525763",
+   "doi": "10.3390/idr16020016",
+   "authors": "Sechi I, Muresu N, Di Lorenzo B, et al",
+   "title": "Pulmonary involvement in recurrent respiratory papillomatosis: a systematic review",
+   "journal": "Infect Dis Rep",
+   "year": 2024,
+   "design": "Systematic review, 11 studies",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline"
+  },
+  {
+   "key": "baali2026",
+   "pmid": "42103572",
+   "doi": "10.1016/j.jvoice.2026.03.028",
+   "authors": "Baali MH, Neazy AA, Altalhi WA, et al",
+   "title": "The efficacy and safety of systemic treatment for managing recurrent respiratory papillomatosis: a systematic review and meta-analysis",
+   "journal": "J Voice",
+   "year": 2026,
+   "design": "Meta-analysis, 35 studies, 925 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "ryan2021",
+   "pmid": "32959914",
+   "doi": "10.1002/lary.29084",
+   "authors": "Ryan MA, Leu GR, Upchurch PA, et al",
+   "title": "Systemic bevacizumab (Avastin) for juvenile-onset recurrent respiratory papillomatosis: a systematic review",
+   "journal": "Laryngoscope",
+   "year": 2021,
+   "design": "Systematic review, 12 studies, 20 cases",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "gierlotka2026",
+   "pmid": "42637636",
+   "doi": "10.1016/j.jvoice.2026.08.008",
+   "authors": "Gierlotka A, Bielecki I",
+   "title": "Efficacy and safety of systemic bevacizumab in children with recurrent respiratory papillomatosis: a systematic review",
+   "journal": "J Voice",
+   "year": 2026,
+   "design": "Systematic review, 22 studies, 74 children",
+   "level": "4"
+  },
+  {
+   "key": "norberg2025",
+   "pmid": "39855244",
+   "doi": "10.1016/S2213-2600(24)00368-0",
+   "authors": "Norberg SM, Valdez J, Napier S, et al",
+   "title": "PRGN-2012 gene therapy in adults with recurrent respiratory papillomatosis: a pivotal phase 1/2 clinical trial",
+   "journal": "Lancet Respir Med",
+   "year": 2025,
+   "design": "Single-arm phase 1/2 trial, 38 adults",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "fda_papzimeos",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis",
+   "authors": "US Food and Drug Administration",
+   "title": "FDA approves first immunotherapy for recurrent respiratory papillomatosis (press release)",
+   "journal": "FDA",
+   "year": 2025,
+   "design": "Regulatory announcement",
+   "level": "Regulatory",
+   "key_article": true
+  },
+  {
+   "key": "pamonag2025",
+   "pmid": "37620175",
+   "doi": "10.1016/j.jvoice.2023.07.017",
+   "authors": "Pamonag MZ, Seery AM, Omari AIA, et al",
+   "title": "Intralesional cidofovir: a systematic review of administration protocols and long-term recurrence rates in adult and juvenile recurrent respiratory papillomatosis",
+   "journal": "J Voice",
+   "year": 2025,
+   "design": "Systematic review, 30 studies, 340 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "ponduri2023",
+   "pmid": "36651338",
+   "doi": "10.1002/lary.30560",
+   "authors": "Ponduri A, Azmy MC, Axler E, et al",
+   "title": "The efficacy of human papillomavirus vaccination as an adjuvant therapy in recurrent respiratory papillomatosis",
+   "journal": "Laryngoscope",
+   "year": 2023,
+   "design": "Meta-analysis, 13 studies, 243 patients",
+   "level": "3",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Incidence:** estimated 4.3 per 100,000 children and 1.8 per 100,000 adults [1]. It is the second most common benign laryngeal neoplasm and the second most frequent cause of hoarseness in children [1].",
+    "**Vaccine effect:** after national HPV vaccination, juvenile-onset incidence fell in the US from 2.0 to 0.5 per 100,000 under 18 (2004–05 to 2012–13) and in Australia from 0.16 to 0.02 per 100,000 under 15 (2012 to 2016) [2].",
+    "**Juvenile vs adult onset:** juvenile disease is more aggressive, with more airway obstruction, multisite spread and faster recurrence [1]. In post-vaccine cohorts, median onset was 3 to 4 years [2].",
+    "**Risk factors (juvenile):** first-born child, a primigravid mother and recently acquired maternal genital warts; transmission is thought to be vertical during birth [1]. Adult onset is thought to relate to oral sex [1].",
+    "**Pulmonary spread:** pooled prevalence of lung involvement is 8%, and among those, lung tumor 4% [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Virus:** HPV 6 and 11 (low-risk types) in 91% of patients [4]; high-risk HPV 16 and 18 can also be present [1].",
+    "**Cellular:** infection of basal-layer stem cells of the squamous mucosa, with active or latent gene expression and activation of the epidermal growth factor receptor pathway [1].",
+    "**Immune:** T cells fail to recognize and respond to HPV antigens, allowing persistence [1].",
+    "**Tissue tropism:** lesions favor squamociliary junctions such as the true vocal folds; surgical injury can create new junctions that seed disease [1].",
+    "**Organ level:** exophytic papillomas cause hoarseness and progressive airway obstruction; latent virus in normal-looking mucosa explains recurrence [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** progressive hoarseness or weak cry, then stridor; ask about perinatal history, prior intubation and feeding problems [1].",
+    "**Red flags:** tachypnea, stridor, accessory muscle use or changes with position mean airway compromise [1]. The guideline calls for expedited laryngoscopy with stridor or respiratory distress [5].",
+    "**Exam:** pink-white, grape-like exophytic projections with a visible central vascular core ('a clear grape with a visible seed'); narrow-band imaging shows blue vascular dots [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Children with hoarseness:** vocal fold nodules are the most common cause; papilloma is second [1].",
+    "**Children with stridor:** laryngomalacia, subglottic stenosis or hemangioma, and vocal fold paralysis (see those entries).",
+    "**Adults:** squamous cell carcinoma or dysplasia; malignant transformation of papilloma occurs in 1% to 4% [1].",
+    "**Granuloma and polyp:** smooth rather than papillary surface (textbook teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Flexible laryngoscopy** gives a precise preoperative diagnosis [1].",
+    "**Biopsy with HPV typing** is the definitive diagnosis [1].",
+    "**Imaging:** not routinely needed; CT chest when pulmonary spread is suspected [1].",
+    "**Staging:** a standardized severity score (for example Derkay) tracks disease between operations (textbook teaching).",
+    "**Accuracy:** no sensitivity or specificity data for the clinical diagnosis (gap)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Child with progressive hoarseness or stridor: flexible laryngoscopy; secure the airway with intubation first and avoid tracheotomy where possible [1]. Evidence: level 5.",
+    "**Step 2.** Debulk while preserving normal mucosa; accept some residual disease [1]. Evidence: level 5.",
+    "**Step 3.** Start adjuvant therapy if there are more than 4 procedures a year, rapid regrowth, airway compromise or distal spread [1]. Evidence: level 5.",
+    "**Step 4.** Severe or pulmonary disease: systemic bevacizumab [6][8]. Evidence: level 3.",
+    "**Step 5.** Adults needing frequent surgery: consider PRGN-2012 (zopapogene imadenovec, FDA-approved 2025) [9][10]. Evidence: level 3."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Surgery:** suspension microlaryngoscopy with CO2 laser is the gold standard; KTP, pulsed-dye or argon lasers, microdebrider and cold instruments are alternatives, and office laser surgery reduces general anesthetics [1].",
+    "**Avoid tracheotomy** unless essential, because it creates a new transition zone and promotes spread [1].",
+    "**Systemic bevacizumab:** pooled complete remission 60% in juvenile and 44% in adult disease; side effects were hypertension (40%), proteinuria (26%) and epistaxis (22%) [6]. Reported juvenile dosing was 5 to 10 mg/kg every 2 to 5 weeks, and all 4 patients who stopped relapsed [7].",
+    "**PRGN-2012:** in 35 adults at the recommended dose (4 injections over 12 weeks after debulking), 51% needed no intervention for 12 months; side effects were mild injection-site reactions, fatigue, chills and fever [9].",
+    "**Intralesional cidofovir:** 30 studies (340 patients) show improvement in some, but there is no standard protocol [11].",
+    "**HPV vaccine as adjuvant:** associated with 4.43 fewer surgeries per year and a 15.73-month longer interval between surgeries [12].",
+    "**Complications of repeated surgery:** scarring, glottic webs and airway fire [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Pediatric otolaryngology and anesthesia** for shared airway management [1].",
+    "**Oncology or pediatric hematology-oncology** for systemic bevacizumab [7].",
+    "**Pulmonology** if lung spread is suspected [4].",
+    "**Speech-language pathology** for voice after repeated surgery [1].",
+    "**Public health and primary care:** HPV vaccination prevents juvenile disease [2]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic GRAPE** (Otobrain mnemonic, not from the literature): Grape-like lesions, Recurrent (HPV 6/11), Avoid tracheotomy, Preserve normal mucosa, Escalate to adjuvants (bevacizumab, PRGN-2012).",
+    "A 'clear grape with a visible seed' is the classic look [1].",
+    "Leave some papilloma rather than damage normal tissue [1].",
+    "Pitfall: tracheotomy can spread disease down the airway [1].",
+    "Pitfall: stopping bevacizumab; relapse is the rule [7]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**First approved immunotherapy:** zopapogene imadenovec (Papzimeos) for adults, approved by the FDA in August 2025 [10].",
+    "**Pipeline:** INO-3107 and PD-1/PD-L1 therapies show early activity [6].",
+    "**Prevention:** the full effect of vaccination will appear when vaccinated cohorts reach childbearing age [2].",
+    "**Single-dose vaccination:** single-dose Gardasil in developing countries has shown sustained immunization for at least 7 years, and US data show a similar decline in incidence to Australia's [3].",
+    "**Controversy:** cidofovir dosing and duration remain unstandardized [11]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 3-year-old first-born child has months of hoarseness and new noisy breathing. Laryngoscopy shows grape-like lesions on both vocal folds. Microdebrider debulking is performed and the airway is stable; biopsy shows HPV 6. (Composite case.)",
+    "**Atypical:** a 45-year-old man has needed 5 laser procedures in a year for adult-onset disease. He receives PRGN-2012 after debulking and needs no surgery for the next 12 months [9]. (Composite case.)"
+   ]
+  }
+ ]
+}

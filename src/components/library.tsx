@@ -3,7 +3,12 @@ import { UrgencyDotClient as UrgencyDot } from "@/components/UrgencyDotClient";
 import { notFound } from "next/navigation";
 import Notes from "@/components/Notes";
 import Checklist from "@/components/Checklist";
-import Linkify from "@/components/Linkify";
+import Cited from "@/components/Cited";
+import CardList from "@/components/CardList";
+import { EntryCardsDropdown, ReferencesDropdown } from "@/components/EntryDropdowns";
+import { SourcesCard, SourceCheck, type Source, type Verification } from "@/components/EntrySources";
+import type { Flashcard } from "@/lib/flashcards";
+import { markEntryReviewed, publishEntryCards } from "@/lib/study-actions";
 import { ConsultGuideEntry } from "@/components/consult-guide";
 import ResourcesPanel, { resourceCount } from "@/components/Resources";
 import { getSessionProfile } from "@/lib/supabase/server";
@@ -186,12 +191,12 @@ function renderField(f: Field, v: any) {
   if (empty) return null;
   switch (f.show) {
     case "lead":
-      return <p key={f.name} className="lead">{v}</p>;
+      return <p key={f.name} className="lead"><Cited text={v} /></p>;
     case "danger":
       return (
         <section key={f.name} className="danger">
           <h2>{f.label}</h2>
-          <ul>{(v as string[]).map((l, i) => <li key={i}>{l}</li>)}</ul>
+          <ul>{(v as string[]).map((l, i) => <li key={i}><Cited text={l} /></li>)}</ul>
         </section>
       );
     case "cards":
@@ -200,7 +205,7 @@ function renderField(f: Field, v: any) {
           {(v as Sec[]).map((s, i) => (
             <section key={i} className="card">
               <h2>{s.title}</h2>
-              <ul>{s.lines.map((l, j) => <li key={j}><Linkify text={l} /></li>)}</ul>
+              <ul>{s.lines.map((l, j) => <li key={j}><Cited text={l} /></li>)}</ul>
             </section>
           ))}
         </div>
@@ -213,7 +218,7 @@ function renderField(f: Field, v: any) {
               <li key={i} className="card" style={{ display: "grid", gridTemplateColumns: "32px minmax(0,1fr)", gap: "4px 12px" }}>
                 <span aria-hidden="true" style={{ gridRow: "span 2", width: 28, height: 28, borderRadius: 14, background: "var(--accent-soft)", color: "var(--accent-ink)", fontSize: 13, fontWeight: 600, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span>
                 <h2>{s.title}</h2>
-                <ul>{s.lines.map((l, j) => <li key={j}><Linkify text={l} /></li>)}</ul>
+                <ul>{s.lines.map((l, j) => <li key={j}><Cited text={l} /></li>)}</ul>
               </li>
             ))}
           </ol>
@@ -222,21 +227,21 @@ function renderField(f: Field, v: any) {
       return (
         <section key={f.name} className="card">
           <h2>{f.label}</h2>
-          <ol style={{ paddingLeft: 20 }}>{(v as string[]).map((l, i) => <li key={i}>{l}</li>)}</ol>
+          <ol style={{ paddingLeft: 20 }}>{(v as string[]).map((l, i) => <li key={i}><Cited text={l} /></li>)}</ol>
         </section>
       );
     case "card-list":
       return (
         <section key={f.name} className="card">
           <h2>{f.label}</h2>
-          <ul>{(v as string[]).map((l, i) => <li key={i}>{l}</li>)}</ul>
+          <ul>{(v as string[]).map((l, i) => <li key={i}><Cited text={l} /></li>)}</ul>
         </section>
       );
     case "card-text":
       return (
         <section key={f.name} className="card">
           <h2>{f.label}</h2>
-          <p style={{ margin: 0, fontSize: 14, color: "var(--muted2)", lineHeight: 1.55, whiteSpace: "pre-line" }}>{v}</p>
+          <p style={{ margin: 0, fontSize: 14, color: "var(--muted2)", lineHeight: 1.55, whiteSpace: "pre-line" }}><Cited text={v} /></p>
         </section>
       );
     case "checklist":
@@ -253,7 +258,7 @@ function renderField(f: Field, v: any) {
           {(v as Block[]).map((b, i) => (
             <div key={i} className="stack" style={{ gap: 4, fontSize: 14, lineHeight: 1.55 }}>
               <span style={{ fontWeight: 600 }}>{b.title}</span>
-              <span style={{ color: "var(--muted2)", whiteSpace: "pre-line" }}>{b.body}</span>
+              <span style={{ color: "var(--muted2)", whiteSpace: "pre-line" }}><Cited text={b.body} /></span>
             </div>
           ))}
         </section>
@@ -264,8 +269,8 @@ function renderField(f: Field, v: any) {
           <h2>{f.label}</h2>
           {(v as QA[]).map((x, i) => (
             <details key={i} style={{ borderTop: "1px solid var(--line)", padding: "10px 0" }}>
-              <summary style={{ cursor: "pointer", fontSize: 14, fontWeight: 500 }}>{x.q}</summary>
-              <p style={{ margin: "8px 0 0", fontSize: 14, color: "var(--muted2)", padding: "10px 12px", borderRadius: 8, background: "var(--selected)" }}>{x.a}</p>
+              <summary style={{ cursor: "pointer", fontSize: 14, fontWeight: 500 }}><Cited text={x.q} /></summary>
+              <p style={{ margin: "8px 0 0", fontSize: 14, color: "var(--muted2)", padding: "10px 12px", borderRadius: 8, background: "var(--selected)" }}><Cited text={x.a} /></p>
             </details>
           ))}
         </section>
@@ -309,6 +314,10 @@ function renderField(f: Field, v: any) {
   }
 }
 
+// Entries that show flashcards and references as dropdowns at the bottom.
+// Trial on one entry first (Tristin's review); add slugs once approved.
+const DROPDOWN_SLUGS = new Set(["unilateral-vocal-fold-paralysis"]);
+
 export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { sectionKey: string; slug: string; filter?: string; depth?: string; tab?: string }) {
   const sec = getSection(sectionKey);
   if (sec.key === "consult-guides") return <ConsultGuideEntry slug={slug} quick={depth === "quick"} />;
@@ -325,6 +334,19 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
   const lead = sec.fields.find((f) => f.show === "lead");
   const showResources = !!sec.resources && tab === "resources";
   const resCount = sec.resources ? await resourceCount(sec.resources, entry.id) : 0;
+  const itemType = sec.key === "pathology" ? "pathology" : sec.key === "basic-science" ? "basic_science" : null;
+  const { data: cardRows } = itemType
+    ? await supabase.from("flashcards").select("*").eq("item_type", itemType).eq("item_id", entry.id).order("sort")
+    : { data: [] };
+  const cards = (cardRows || []) as Flashcard[];
+  const showCards = !!itemType && tab === "cards";
+  const verification = (entry.verification || {}) as Verification;
+  const showCheck = isAdmin && !!itemType && tab === "check" && !!verification.lines;
+  const sources = (entry.sources || []) as Source[];
+  const level: string = entry.verified_level || "none";
+  const tabsOn = !!sec.resources || !!itemType;
+  const view = showResources ? "resources" : showCards ? "cards" : showCheck ? "check" : "entry";
+  const draftCards = cards.filter((c) => !c.published).length;
   const tabHref = (t?: string) => {
     const p = new URLSearchParams();
     if (t) p.set("tab", t);
@@ -347,7 +369,13 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
               <span className="tag tag-shared">Shared {sec.noun}</span>
               {!entry.published && <span className="tag tag-draft">Draft · only you can see this</span>}
               {tags.map((f) => <Tag key={f.name} value={f.type === "subsite" ? subsiteName(entry[f.name]) || "" : entry[f.name]} />)}
-              {entry.reviewed_at && <span className="small muted">Last reviewed {fmtDate(entry.reviewed_at)}</span>}
+              {itemType && (level === "faculty"
+                ? <span className="tag tag-shared">Faculty verified</span>
+                : level === "author"
+                  ? <span className="tag tag-shared">Reviewed{entry.reviewed_at ? ` ${fmtDate(entry.reviewed_at)}` : ""}</span>
+                  : <span className="tag tag-draft">Not yet reviewed</span>)}
+              {entry.reviewed_at && !itemType && <span className="small muted">Last reviewed {fmtDate(entry.reviewed_at)}</span>}
+              {entry.review_due && <span className="small muted">Re-review by {fmtDate(entry.review_due)}</span>}
             </div>
             <div className="between" style={{ alignItems: "flex-end" }}>
               <h1 className="page-title">{entry[sec.titleField]}</h1>
@@ -357,6 +385,11 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                     <Link role="tab" aria-selected={!deep} href={qBase + (filter ? `?f=${encodeURIComponent(filter)}` : "")} className="btn btn-sm" style={!deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Overview</Link>
                     <Link role="tab" aria-selected={deep} href={qBase + `?d=deep${filter ? `&f=${encodeURIComponent(filter)}` : ""}`} className="btn btn-sm" style={deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Deep dive</Link>
                   </div>
+                )}
+                {isAdmin && itemType && level === "none" && (
+                  <form action={markEntryReviewed.bind(null, itemType, entry.id, qBase)}>
+                    <button className="btn btn-sm" type="submit" title="Records you as the reviewer today and sets a re-review date one year out">Mark reviewed by me</button>
+                  </form>
                 )}
                 {isAdmin && <Link className="btn btn-sm" href={`${qBase}/edit`}>Edit</Link>}
               </div>
@@ -368,21 +401,59 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
               </div>
             )}
           </header>
-          {sec.resources && (
+          {tabsOn && (
             <nav className="tabs" aria-label="Entry views">
-              <Link href={tabHref()} className={"tab" + (!showResources ? " on" : "")} aria-current={!showResources ? "page" : undefined}>Entry</Link>
-              <Link href={tabHref("resources")} className={"tab" + (showResources ? " on" : "")} aria-current={showResources ? "page" : undefined}>
-                Resources{resCount > 0 && <span className="tab-count">{resCount}</span>}
-              </Link>
+              <Link href={tabHref()} className={"tab" + (view === "entry" ? " on" : "")} aria-current={view === "entry" ? "page" : undefined}>Entry</Link>
+              {itemType && (
+                <Link href={tabHref("cards")} className={"tab" + (view === "cards" ? " on" : "")} aria-current={view === "cards" ? "page" : undefined}>
+                  Flashcards{cards.length > 0 && <span className="tab-count">{cards.length}</span>}
+                </Link>
+              )}
+              {sec.resources && (
+                <Link href={tabHref("resources")} className={"tab" + (view === "resources" ? " on" : "")} aria-current={view === "resources" ? "page" : undefined}>
+                  Resources{resCount > 0 && <span className="tab-count">{resCount}</span>}
+                </Link>
+              )}
+              {isAdmin && itemType && verification.lines && (
+                <Link href={tabHref("check")} className={"tab" + (view === "check" ? " on" : "")} aria-current={view === "check" ? "page" : undefined}>
+                  Source check{(verification.counts?.needs_review || 0) + (verification.counts?.uncited || 0) > 0 && <span className="tab-count">{(verification.counts?.needs_review || 0) + (verification.counts?.uncited || 0)}</span>}
+                </Link>
+              )}
             </nav>
           )}
-          {showResources ? (
+          {view === "check" ? (
+            <SourceCheck v={verification} sources={sources} />
+          ) : view === "cards" ? (
+            <section className="card">
+              <div className="between">
+                <h2>Flashcards</h2>
+                <div className="row">
+                  {cards.some((c) => c.published) && <Link className="btn btn-sm btn-primary" href={`/study/session?deck=${itemType}:${entry.id}&label=${encodeURIComponent(entry[sec.titleField])}`}>Study these</Link>}
+                  {isAdmin && draftCards > 0 && <Link className="btn btn-sm" href={`/study/session?deck=${itemType}:${entry.id}&label=${encodeURIComponent(entry[sec.titleField])}&drafts=1`}>Preview drafts</Link>}
+                  {isAdmin && draftCards > 0 && (
+                    <form action={publishEntryCards.bind(null, itemType!, entry.id, qBase)}><button className="btn btn-sm" type="submit">Publish all {draftCards}</button></form>
+                  )}
+                </div>
+              </div>
+              <CardList cards={cards} isAdmin={isAdmin} path={qBase} />
+            </section>
+          ) : showResources ? (
             <ResourcesPanel itemType={sec.resources!} itemId={entry.id} path={qBase} />
           ) : (
             <>
               {body.map((f) => renderField(f, entry[f.name]))}
               {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
                 <div className="empty">This {sec.noun} has no content yet.</div>
+              )}
+              {itemType && DROPDOWN_SLUGS.has(slug) ? (
+                <>
+                  <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
+                  <ReferencesDropdown count={sources.length}>
+                    <SourcesCard sources={sources} further={entry.further_reading || []} bare />
+                  </ReferencesDropdown>
+                </>
+              ) : itemType && (sources.length > 0 || (entry.further_reading || []).length > 0) && (
+                <SourcesCard sources={sources} further={entry.further_reading || []} />
               )}
               <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
             </>

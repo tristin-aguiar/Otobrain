@@ -1,0 +1,293 @@
+{
+ "slug": "reinke-edema",
+ "name": "Reinke edema",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.4",
+ "board_yield": "medium",
+ "definition": "Diffuse, usually bilateral polypoid swelling of the superficial lamina propria (Reinke space), strongly tied to smoking, that deepens the voice and can rarely narrow the airway.",
+ "refs": [
+  {
+   "key": "sp_reinke",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK594275/",
+   "authors": "Jones NN, Song SA",
+   "title": "Reinke Edema",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "dewan2022",
+   "pmid": "36000026",
+   "doi": "10.1002/lio2.840",
+   "authors": "Dewan K, Chhetri DK, Hoffman H",
+   "title": "Reinke's edema management and voice outcomes",
+   "journal": "Laryngoscope Investig Otolaryngol",
+   "year": 2022,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "gray1995",
+   "pmid": "7832537",
+   "doi": "10.1177/000348949510400103",
+   "authors": "Gray SD, Hammond E, Hanson DF",
+   "title": "Benign pathologic responses of the larynx",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 1995,
+   "design": "Immunohistochemistry, 33 specimens",
+   "level": "5"
+  },
+  {
+   "key": "lim2014",
+   "pmid": "24436463",
+   "doi": "10.1177/0194599813520123",
+   "authors": "Lim S, Sau P, Cooper L, et al",
+   "title": "The incidence of premalignant and malignant disease in Reinke's edema",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2014,
+   "design": "Retrospective pathology cohort, 189 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "tavaluc2018",
+   "pmid": "30187764",
+   "doi": "10.1177/0003489418796529",
+   "authors": "Tavaluc R, Herman H, Lin J, et al",
+   "title": "Does Reinke's edema grade determine premalignant potential?",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 2018,
+   "design": "Retrospective review, 95 lesions",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "pinarbasli2025",
+   "pmid": "39427273",
+   "doi": "10.1007/s00405-024-09040-x",
+   "authors": "Pınarbaşlı MÖ, Yılmaz TD, Gürbüz MK, et al",
+   "title": "Risk of malignancy in patients with Reinke's edema: evaluation of long-term follow-up results",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2025,
+   "design": "Retrospective cohort, 28 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "bentsianov2023",
+   "pmid": "37899855",
+   "doi": "10.1002/lio2.1129",
+   "authors": "Bentsianov B, Liang JJ, Bentsianov E",
+   "title": "Voice outcomes in high-grade Reinke's edema: comparing microflap excision and microdebrider surgery",
+   "journal": "Laryngoscope Investig Otolaryngol",
+   "year": 2023,
+   "design": "Retrospective cohort, 115 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "quinton2024",
+   "pmid": "38009572",
+   "doi": "10.1002/lary.31207",
+   "authors": "Quinton BA, Arianpour K, Yaffe NM, et al",
+   "title": "Reassessing the role of phonomicrosurgery and smoking status in the management of Reinke's edema",
+   "journal": "Laryngoscope",
+   "year": 2024,
+   "design": "Retrospective cohort, 78 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "martins2017",
+   "pmid": "27452718",
+   "doi": "10.1016/j.jvoice.2016.06.012",
+   "authors": "Martins RHG, Tavares ELM, Pessin ABB",
+   "title": "Are vocal alterations caused by smoking in Reinke's edema in women entirely reversible after microsurgery and smoking cessation?",
+   "journal": "J Voice",
+   "year": 2017,
+   "design": "Prospective case-control, 20 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "hamdan2025re",
+   "pmid": "36681567",
+   "doi": "10.1016/j.jvoice.2022.12.003",
+   "authors": "Hamdan AL, Abi Zeid Daou C, Ghanem A, et al",
+   "title": "Office-based laser therapy in Reinke's edema: a systematic review and meta-analysis",
+   "journal": "J Voice",
+   "year": 2025,
+   "design": "Meta-analysis, 6 studies, 58 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "khodeir2021",
+   "pmid": "31761692",
+   "doi": "10.1016/j.jvoice.2019.10.016",
+   "authors": "Khodeir MS, Hassan SM, El Shoubary AM, et al",
+   "title": "Surgical and nonsurgical lines of treatment of Reinke's edema: a systematic literature review",
+   "journal": "J Voice",
+   "year": 2021,
+   "design": "Systematic review",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "pitman2012",
+   "pmid": "22886907",
+   "doi": "10.1002/lary.23576",
+   "authors": "Pitman MJ, Lebowitz-Cooper A, Iacob C, Tan M",
+   "title": "Effect of the 532nm pulsed KTP laser in the treatment of Reinke's edema",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Case series, 7 patients",
+   "level": "4"
+  },
+  {
+   "key": "wang2013",
+   "pmid": "22965481",
+   "doi": "10.1002/lary.23551",
+   "authors": "Wang CT, Liao LJ, Cheng PW, et al",
+   "title": "Intralesional steroid injection for benign vocal fold disorders: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2013,
+   "design": "Meta-analysis, 6 studies, 321 patients",
+   "level": "4"
+  },
+  {
+   "key": "sp_vocalcords",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535342/",
+   "authors": "Saran M, Georgakopoulos B, Bordoni B",
+   "title": "Anatomy, Head and Neck, Larynx Vocal Cords",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency:** affects under 1% of the population [2]; most common in the fifth and sixth decades [1].",
+    "**Sex:** up to 80% of patients are women, nearly half of them aged 40 to 59 [1]. Women may present more often because the drop in pitch is more noticeable [2]. In a Glasgow pathology series, 171 of 189 patients were women [5].",
+    "**Risk factors:** smoking is the most important, followed by phonotrauma and laryngopharyngeal reflux [1]. Prolonged smoke exposure drives both onset and recurrence [1].",
+    "**Gap:** no population-based incidence study exists."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Space:** Reinke space is the superficial lamina propria, loose connective tissue that readily accumulates fluid [15].",
+    "**Cellular:** chronic smoke exposure changes the phenotype of vocal fold fibroblasts, which is thought to alter the extracellular matrix of the superficial lamina propria [1].",
+    "**Molecular:** smoke upregulates hyaluronic acid production by these fibroblasts; women have more vocal fold hyaluronic acid, and patients with Reinke edema have more still [1].",
+    "**Matrix pattern:** unlike nodules, Reinke edema shows little fibronectin deposition and rare basement membrane injury [4].",
+    "**Organ level:** the added mass lowers pitch and roughens the voice [2]; severe disease narrows the glottis and can obstruct the airway [1].",
+    "**Cofactors:** phonotrauma worsens the effect of smoking, and reflux is associated but its role is unclear [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** slowly progressive deepening of the voice with hoarseness; women may be mistaken for men on the phone [1][15].",
+    "**Ask about:** duration, smoking and alcohol, swallowing or breathing problems, ear pain, hemoptysis, weight loss and prior radiation [1].",
+    "**Red flags (guideline):** tobacco use, stridor or respiratory distress, neck mass, recent intubation or surgery: expedite laryngoscopy [3].",
+    "**Exam:** the head and neck exam is otherwise normal [1]. Laryngoscopy shows bilateral, diffuse, pale polypoid swelling of the vocal folds (textbook description; grading systems vary) [2]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Leukoplakia, dysplasia or carcinoma:** same smoking risk; rule out in every patient [1][5].",
+    "**Vocal fold polyp:** usually a discrete exophytic lesion rather than diffuse swelling [15].",
+    "**Acute or chronic laryngitis:** inflammation without the polypoid fluid mass [1].",
+    "**Papilloma and other tumors** [1].",
+    "**Hypothyroid voice change:** check thyroid function if symptoms suggest it (textbook teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy** is essential because nearly every patient has a long dysphonia history and tobacco exposure [1]; the guideline recommends it within 4 weeks of persistent dysphonia or sooner with red flags (Recommendation) [3].",
+    "**Stroboscopy and perceptual voice ratings,** with documented baseline outcomes [1].",
+    "**Grade the disease** (several grading systems exist) [2], but size does not predict premalignancy: among 95 excised lesions, dysplasia grade did not correlate with edema grade or tobacco exposure [6].",
+    "**Pathology:** in 189 biopsied patients, 90% had no dysplasia, 8% mild, 1% moderate, under 1% severe, and none had cancer [5]. In 95 excised lesions, 62.11% had no dysplasia and 2.11% severe [6].",
+    "**Labs and imaging:** none routinely; thyroid tests only when clinically suggested (gap: no evidence of yield)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Smoker with deepening voice: laryngoscopy and stroboscopy; look for any epithelial lesion [3][1]. Evidence: guideline Recommendation.",
+    "**Step 2.** All patients: smoking cessation and voice therapy; this is often enough for mild disease [1]. Evidence: level 5.",
+    "**Step 3.** Airway symptoms or suspicious epithelium: operate promptly and send tissue [1][6]. Evidence: level 4 to 5.",
+    "**Step 4.** Persistent dysphonia after cessation: excision after smoking cessation is the standard of care; microflap for bulky disease [2]. Evidence: level 5.",
+    "**Step 5.** Mild or office-suitable disease: office laser or intralesional injection [11][1]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Adjuncts for everyone:** speech therapy and smoking cessation help achieve and keep results [1].",
+    "**Cold steel microflap:** an incision on the superior lateral surface along the arcuate line exposes Reinke space; the gelatinous material is suctioned or removed and the flap is replaced [1]. This remains the approach for bulky lesions [2].",
+    "**Microflap vs microdebrider:** in 115 patients with grade II to III disease, both improved; the microdebrider group had slightly better voice handicap and quality-of-life scores at 6 months [8].",
+    "**Office lasers:** across 6 studies (58 patients), office laser therapy improved voice handicap, raised fundamental frequency and shrank the lesion [11]. KTP in 7 women raised median pitch from 162 to 186 Hz without statistical significance [13].",
+    "**Intralesional injection:** triamcinolone for mild bilateral disease, and hyaluronidase in a small series, have been reported [1]. Steroid injection for benign lesions recurs in 4% to 31% [14]. Doses are not standardized (gap).",
+    "**Expectations:** 6 months after surgery and cessation, women's voices improved but did not match nonsmoking controls [10].",
+    "**Recurrence:** 8 of 78 patients recurred after microflap, with no significant link to smoking status [9].",
+    "**Evidence quality:** a systematic review of surgical and nonsurgical options found low-quality evidence and no clear winner [12]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Speech-language pathology** before and after any procedure [1].",
+    "**Smoking cessation program** (primary care, pharmacy) [1].",
+    "**Anesthesia:** warn the team, since Reinke edema can complicate extubation and positive pressure ventilation [1].",
+    "**Endocrinology** if hypothyroidism is found (textbook teaching)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SMOKE** (Otobrain mnemonic, not from the literature): Smoker, Middle-aged woman, Oedematous (polypoid) bilateral folds, Konfirm no cancer, Excise after quitting.",
+    "Grade does not equal danger: a huge Reinke fold is not more likely to hide dysplasia [6].",
+    "Classic Reinke edema itself is rarely premalignant, but the smoker still needs a careful look at the epithelium [5][7].",
+    "Pitfall: promising a normal voice; even after surgery and quitting, pitch often stays low [10].",
+    "Pitfall: stripping the vocal ligament; the target is the superficial lamina propria only [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Office care:** office laser therapy is emerging as an alternative to operating room surgery [11].",
+    "**Long-term risk:** in 28 patients followed long term, none developed invasive cancer and one had minimal dysplasia on repeat biopsy [7].",
+    "**Does quitting matter for recurrence?** A 2024 cohort found no significant difference between current and former smokers [9].",
+    "**Biology:** the role of hyaluronic acid and fibroblast phenotype remains under study [1]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 55-year-old woman who smokes a pack a day reports her voice has deepened over 3 years. Laryngoscopy shows bilateral pale polypoid folds with no leukoplakia. She enrolls in smoking cessation and voice therapy, then has microflap excision. (Composite case.)",
+    "**Atypical:** a 68-year-old heavy smoker with massive Reinke edema has noisy breathing on exertion and needs urgent excision; the anesthesia team plans for a difficult airway [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

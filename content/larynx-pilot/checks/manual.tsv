@@ -1,0 +1,35 @@
+# id	source	evidence read by hand (2026-12-18)
+vocal-fold-nodules|Epidemiology#1	sr_peds_nodules	"...at least 35-78% of children harbor vocal nodules or suffer from dysphonia, with a higher incidence in males."
+vocal-fold-polyp|Epidemiology#0	rev_polyps	"...71.3% in men and 28.7% in women"; "several articles reported a predominance of vocal polyps in women."
+vocal-fold-polyp|Epidemiology#1	rev_polyps	"the most discussed were prevalence of men, smoking as an etiological cofactor"; reflux listed as a contributing irritant.
+glottic-squamous-cell-carcinoma|Complete workup#3	sp_glottic_ca	TNM8 table: T1a one cord, T1b both, T2 supraglottis/subglottis or impaired mobility, T3 fixation/paraglottic/inner cortex, T4a outer cortex or beyond larynx, T4b prevertebral, carotid, mediastinum.
+glottic-squamous-cell-carcinoma|Current research and recent advances#0	sp_lxca	Reference list cites the Department of Veterans Affairs Laryngeal Cancer Study Group trial and Forastiere et al (RTOG 91-11).
+reinke-edema|Presenting findings#0	sp_reinke	"patients with Reinke edema tend to notice a slowly progressive deepening in the tone of their voice with associated hoarseness."
+reinke-edema|Presenting findings#1	sp_reinke	"airway obstruction may occur if the disease is severe."
+reinke-edema|Treatment#1	sp_reinke	"Lifestyle modifications, including smoking cessation, are often the initial treatment step for milder cases."
+reinke-edema|Treatment#3	sp_reinke	"An epithelial incision is made ... along the arcuate line"; "introduction of the microdebrider into the Reinke space"; office-based or operating room.
+recurrent-respiratory-papillomatosis|Pathophysiology#1	sp_papilloma	"Risk factors are prima-gravid women, firstborn child, and recently acquired genital warts."
+recurrent-respiratory-papillomatosis|Epidemiology#2	sp_papilloma	"LP is the second most common benign neoplasm of the larynx among children and the second most frequent cause of childhood hoarseness."
+recurrent-respiratory-papillomatosis|Treatment#2	sp_papilloma	"Tracheostomy should be avoided unless completely necessary ... it creates a transition zone and predisposes further spread."
+recurrent-respiratory-papillomatosis|Treatment#3	sp_papilloma	"criteria for implementing adjuvant therapy consists of more than 4 surgical procedures in 1 year, rapid regrowth of papilloma, airway..." Options: cidofovir, bevacizumab, interferon.
+laryngopharyngeal-reflux|Epidemiology#0	sp_lpr	"Approximately 10% of patients visiting otolaryngology clinics experience symptoms of LPR, and LPR contributes to or causes hoarseness in up to 55%."
+laryngopharyngeal-reflux|Complete workup#1	sp_lpr	"The RSI is a validated, patient-reported outcome measure that accurately evaluates the severity of LPR."
+laryngopharyngeal-reflux|Treatment#2	sp_lpr	"Patients who need ongoing or increasing acid suppression may be good candidates for Nissen fundoplication."
+subglottic-stenosis|Complete workup#1	sp_sgs	"Grade 1: 0% and 50%. Grade 2: 51% and 70%. Grade 3: 71% and 99%. Grade 4: complete lumen obstruction."
+subglottic-stenosis|Treatment#0	sp_sgs	"grade 1 or 2 (≤70% lumen obstruction) can often be treated conservatively with observation and, in some cases, endoscopic..."
+subglottic-stenosis|Treatment#1	sp_sgs	"patients with grade 3 or 4 subglottic stenosis (>70% obstruction) ... often necessitate more aggressive surgical..."
+acute-epiglottitis-supraglottitis|Presenting findings#0	sp_epiglottitis	"The classic clinical triad is the 3 Ds: drooling, dysphagia, distress."
+acute-epiglottitis-supraglottitis|Presenting findings#2	sp_epiglottitis	"thumb sign"; "Approximately 20% of lateral neck radiographs will fail to accurately diagnose"; "should never be obtained without definitive airway control."
+acute-epiglottitis-supraglottitis|Complete workup#0	sp_epiglottitis	"Physical examination, any manipulation ..., lying flat, intravenous line placement, and imaging should be avoided"; "never to use a tongue blade."
+acute-epiglottitis-supraglottitis|Complete workup#2	sp_epiglottitis	"the criterion of 7-mm thickness (average standard epiglottic thickness is 3 to 5 mm) provides 100% sensitivity and specificity for acute adult epiglottitis."
+acute-epiglottitis-supraglottitis|Treatment#1	sp_epiglottitis	"After securing the airway, empiric antibiotics, such as cefuroxime, ceftriaxone, or cefotaxime."
+acute-epiglottitis-supraglottitis|Treatment#2	sp_epiglottitis	"Corticosteroids may reduce edema, shortening intensive care requirements."
+unilateral-vocal-fold-paralysis|Complete workup#1	sp_glottic_insuff	"Imaging generally extends from the skull base through the thoracic inlet and aortic arch, with additional brain or brainstem evaluation when neurologic findings warrant."
+unilateral-vocal-fold-paralysis|Complete workup#2	sp_glottic_insuff	"Palpation for arytenoid mobility under general anaesthesia, and laryngeal electromyography can help distinguish neurogenic dysfunction from arytenoid fixation or dislocation."
+unilateral-vocal-fold-paralysis|Differential diagnosis#0	sp_glottic_insuff	"Consider mechanical fixation, arytenoid dislocation, and infiltrative disease."
+laryngeal-nerves|clinical#1	sp_rln_anat	"Thyroid masses, mediastinal and lung tumors, and cardiovascular lesions can compress or otherwise impact the RLN, with the left RLN being more commonly affected."
+phonation-and-mucosal-wave|clinical#0	sp_strobe	"This condition produces 2 separate pitches simultaneously, disrupting the stroboscopy microphone's fundamental frequency estimate and causing irregular flashing."
+laryngeal-cartilages-and-joints|clinical#0	sp_sgs	"In pediatric patients, cricothyrotomy is contraindicated because the cricoid cartilage constitutes the narrowest portion of the airway."
+laryngeal-cartilages-and-joints|questions#0	sp_sgs	Same passage: cricoid is the narrowest portion of the young child's airway.
+embryology-of-the-larynx|questions#0	sp_larynx	"recanalizes during the 10th week as the epithelium breaks down."
+embryology-of-the-larynx|high_yield#1	sp_larynx	"recanalizes during the 10th week."

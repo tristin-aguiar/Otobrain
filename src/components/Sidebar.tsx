@@ -12,6 +12,7 @@ const main: Item[] = [
   { href: "/", label: "Home" },
   { href: "/calendar", label: "My calendar" },
   { href: "/consult-guides", label: "Consult guides" },
+  { href: "/study", label: "Study" },
   { href: "/this-week", label: "This week" },
 ];
 const libraryAll: Item[] = [

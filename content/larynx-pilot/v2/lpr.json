@@ -1,0 +1,246 @@
+{
+ "slug": "laryngopharyngeal-reflux",
+ "name": "Laryngopharyngeal reflux",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.7",
+ "board_yield": "high",
+ "definition": "Injury to the larynx and pharynx from acid, weakly acid or nonacid gastroduodenal reflux, causing hoarseness, throat clearing and globus, often without heartburn.",
+ "refs": [
+  {
+   "key": "sp_lpr",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519548/",
+   "authors": "Brown J, Matz O, Sutton AE, Shermetaro C",
+   "title": "Laryngopharyngeal Reflux",
+   "journal": "StatPearls",
+   "year": 2025,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "lechien2024dubai",
+   "pmid": "37929860",
+   "doi": "10.1002/lary.31134",
+   "authors": "Lechien JR, Vaezi MF, Chan WW, et al",
+   "title": "The Dubai definition and diagnostic criteria of laryngopharyngeal reflux: the IFOS consensus",
+   "journal": "Laryngoscope",
+   "year": 2024,
+   "design": "International Delphi consensus, 48 experts",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "lechien2026eu",
+   "pmid": "39719472",
+   "doi": "10.1007/s00405-024-09181-z",
+   "authors": "Lechien JR, Chiesa-Estomba CM, Hans S, et al",
+   "title": "European clinical practice guideline: managing and treating laryngopharyngeal reflux disease",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2026,
+   "design": "European Delphi consensus guideline, 23 experts",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "guo2016",
+   "pmid": "25906028",
+   "doi": "10.1097/MCG.0000000000000324",
+   "authors": "Guo H, Ma H, Wang J",
+   "title": "Proton pump inhibitor therapy for the treatment of laryngopharyngeal reflux: a meta-analysis of randomized controlled trials",
+   "journal": "J Clin Gastroenterol",
+   "year": 2016,
+   "design": "Meta-analysis of 14 RCTs, 771 patients",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "lechien2019",
+   "pmid": "30597577",
+   "doi": "10.1002/lary.27591",
+   "authors": "Lechien JR, Saussez S, Schindler A, et al",
+   "title": "Clinical outcomes of laryngopharyngeal reflux treatment: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2019,
+   "design": "Systematic review (72 studies) with meta-analysis of 10 RCTs",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "kim2026pep",
+   "pmid": "42554111",
+   "doi": "10.1111/coa.70154",
+   "authors": "Kim DH, Jang DW, Hwang SH",
+   "title": "Diagnostic accuracy and optimal thresholds of salivary pepsin (Peptest) in laryngopharyngeal reflux: a systematic review and meta-analysis",
+   "journal": "Clin Otolaryngol",
+   "year": 2026,
+   "design": "Diagnostic meta-analysis, 11 studies, 928 samples",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "vance2023",
+   "pmid": "33353768",
+   "doi": "10.1016/j.jvoice.2020.11.008",
+   "authors": "Vance D, Alnouri G, Shah P, et al",
+   "title": "The validity and reliability of the reflux finding score",
+   "journal": "J Voice",
+   "year": 2023,
+   "design": "Diagnostic reliability study, 92 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "tseng2018",
+   "pmid": "29399800",
+   "doi": "10.1002/lary.27111",
+   "authors": "Tseng WH, Tseng PH, Wu JF, et al",
+   "title": "Double-blind, placebo-controlled study with alginate suspension for laryngopharyngeal reflux disease",
+   "journal": "Laryngoscope",
+   "year": 2018,
+   "design": "RCT, 80 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "pizzorni2022",
+   "pmid": "35032204",
+   "doi": "10.1007/s00405-021-07219-0",
+   "authors": "Pizzorni N, Ambrogi F, Eplite A, et al",
+   "title": "Magnesium alginate versus proton pump inhibitors for the treatment of laryngopharyngeal reflux: a non-inferiority randomized controlled trial",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2022,
+   "design": "Non-inferiority RCT, 50 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "lechien2025tx",
+   "pmid": "40742828",
+   "doi": "10.1177/19160216251347602",
+   "authors": "Lechien JR",
+   "title": "Treatment for laryngopharyngeal reflux disease: a systematic review of controlled studies",
+   "journal": "J Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "Systematic review, 14 controlled studies, 1,269 patients",
+   "level": "3",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency:** about 10% of otolaryngology clinic patients have LPR symptoms, and LPR contributes to hoarseness in up to 55% of those affected [1].",
+    "**Demographics:** no racial preference; possibly more common in older patients and men [1]. In controlled treatment studies the mean age was 49.1 years and 59.6% were women [11].",
+    "**Risk factors and associations:** vocal overuse, smoking, allergies and recent infection are common in the history [1]. Chronic LPR is a risk factor for subglottic stenosis, laryngeal stenosis and laryngeal carcinoma [1].",
+    "**Gap:** prevalence estimates vary widely because there has been no agreed definition or gold-standard test until recently."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Definition:** a disease of the upper aerodigestive tract caused by direct or indirect effects of gastroduodenal reflux, producing morphological or neurological changes (IFOS consensus) [2].",
+    "**Molecular:** pepsin is taken into laryngeal cells even at neutral pH and later reactivated, causing mitochondrial and cell damage; this may explain LPR without GERD [1].",
+    "**Tissue:** squamous hyperplasia of the posterior larynx with chronic submucosal inflammation; chronic disease can cause ulceration, granulation tissue and fibrosis [1].",
+    "**Physiology:** LPR is typically upright, daytime reflux with normal esophageal motility, and the failure is at the upper rather than the lower esophageal sphincter [1].",
+    "**Neural:** distal esophageal acid can trigger cough through vagal reflexes, adding to mucosal irritation [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** hoarseness (in nearly all patients), throat clearing, globus, postnasal drip, cough, intermittent sore throat and vague dysphagia; heartburn is often absent [1].",
+    "**Reflux Symptom Index:** 9 items scored 0 to 5 (maximum 45); StatPearls treats a score above 10 as suggestive [1], while trials have used thresholds of 10 to 13 [9][10].",
+    "**Exam:** posterior laryngeal edema, erythema or ulceration, granulation and pseudosulcus [1].",
+    "**Red flags (guideline):** do not attribute hoarseness to reflux without looking at the larynx; expedite laryngoscopy with tobacco use, neck mass, stridor or recent surgery [4]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**GERD without laryngeal disease, eosinophilic esophagitis, hiatal hernia** [1].",
+    "**Laryngeal, pharyngeal, esophageal, lung or thyroid malignancy** [1].",
+    "**Allergic or vasomotor rhinitis with postnasal drip, sinusitis** [1].",
+    "**Neurologic dysphagia** (stroke, Parkinson disease, multiple sclerosis), **Zenker diverticulum**, chronic cough and functional voice disorders [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy first:** the guideline recommends against antireflux drugs for isolated dysphonia without visualizing the larynx (Recommendation against) [4].",
+    "**Gold standard:** hypopharyngeal-esophageal multichannel intraluminal impedance-pH monitoring; more than 1 pharyngeal reflux event in 24 hours supports LPR [2][3].",
+    "**Reflux Finding Score is unreliable:** inter-rater kappa was 0.479 and intrarater reliability 67.5% among 4 blinded observers [8].",
+    "**Salivary pepsin (Peptest):** at 45 to 50 ng/mL, diagnostic odds ratio 6.08 and AUC 0.772; multiple samples raise sensitivity to 0.82 vs 0.33 to 0.63 for a single sample. A negative test does not rule out LPR [7].",
+    "**Esophagoscopy:** esophagitis does not confirm LPR [1]. FEES with sensory testing assesses airway protection [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Persistent throat symptoms: laryngoscopy before any reflux drug [4]. Evidence: guideline Recommendation.",
+    "**Step 2.** Typical findings and no red flags: empiric diet, stress reduction and alginate or antacid for at least 2 months [3]. Evidence: expert consensus.",
+    "**Step 3.** Acid reflux with GERD features: proton pump inhibitor [3]. Evidence: meta-analysis of RCTs shows a modest benefit [5].",
+    "**Step 4.** Refractory symptoms: confirm with impedance-pH and change drug class rather than dose [3]. Evidence: expert consensus.",
+    "**Step 5.** Confirmed refractory disease with regurgitation, aspiration or laryngospasm: consider fundoplication [1]. Evidence: level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Diet and behavior:** small slow meals, no lying down for 2 to 3 hours after eating, and avoiding fatty food, chocolate, peppermint, caffeine, citrus, tomato, alcohol and tobacco [1].",
+    "**PPIs:** in 14 RCTs (771 patients), PPIs raised response rate over placebo (risk difference 0.15) and improved the symptom index, but not the finding score [5]. Another meta-analysis of 10 RCTs found a relative risk of 1.31, rising to 1.42 without diet advice [6].",
+    "**Alginates:** sodium alginate 1,000 mg three times daily for 8 weeks was safe but not better than placebo, because placebo response was large [9]. Magnesium alginate 20 mL three times daily was non-inferior to omeprazole 20 mg daily at 2 months [10].",
+    "**Combinations:** prokinetic plus PPI and alginate plus PPI outperformed PPI alone in some comparative studies [11].",
+    "**Duration:** as short as possible, at least 2 months, then taper [3].",
+    "**Surgery:** fundoplication succeeds in about 80% of refractory GERD at 20 years, but it is not first-line for LPR [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Gastroenterology:** for impedance-pH testing, endoscopy and GERD overlap [2].",
+    "**Speech-language pathology:** for throat clearing, voice overuse and swallowing assessment [1].",
+    "**Foregut surgery:** for refractory disease with regurgitation or aspiration [1].",
+    "**Dietitian:** for the diet changes that carry much of the benefit [6]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic PEPSIN** (Otobrain mnemonic, not from the literature): Posterior laryngeal findings, Exclude cancer first, Pepsin works even at neutral pH, Short course (at least 2 months), Impedance-pH if refractory, No PPI before you look.",
+    "No heartburn does not mean no reflux: LPR is upper sphincter, upright, daytime reflux [1].",
+    "The scope findings are unreliable; two observers often disagree [8].",
+    "Pitfall: empiric PPI for hoarseness without laryngoscopy [4].",
+    "Pitfall: escalating PPI dose for non-responders instead of switching class or testing [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**New definitions:** the 2024 Dubai (IFOS) consensus and the European guideline set common diagnostic criteria for research [2][3].",
+    "**Beyond acid:** consensus now emphasizes weakly acid and nonacid reflux, which PPIs do not treat [2][3].",
+    "**Pepsin testing** as a cheap screen, with multiple samples [7].",
+    "**Controversy:** whether PPIs beat placebo at all in LPR; a 2025 review states they have not shown superiority [11], while earlier meta-analyses found a modest benefit [5][6]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 48-year-old teacher has 6 months of throat clearing, globus and mild hoarseness without heartburn. Laryngoscopy shows posterior commissure edema and no lesion. Diet changes and an alginate after meals improve her symptom index over 3 months. (Composite case.)",
+    "**Atypical:** a 62-year-old smoker labeled with LPR has taken PPIs for a year with persistent hoarseness. Laryngoscopy, never done before, shows a glottic tumor. Lesson: scope before treating reflux [4]. (Composite case.)"
+   ]
+  }
+ ]
+}
