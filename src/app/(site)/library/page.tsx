@@ -5,6 +5,7 @@ import { hiddenLibrarySections } from "@/lib/library-visibility";
 export const metadata = { title: "Library" };
 
 const SECTIONS = [
+  { key: "study", title: "Study", lead: "Flashcards with spaced repetition, plus Anki export." },
   { key: "this-week", title: "This week in Otolaryngology", lead: "Didactics, grand rounds and posts." },
   { key: "curriculum", title: "Curriculum", lead: "Textbook chapters, your reading plan and private notes." },
   { key: "pathology", title: "Pathology", lead: "Disease entries by anatomical subsite." },
@@ -16,7 +17,7 @@ const SECTIONS = [
 export default async function LibraryPage() {
   const { supabase, isAdmin } = await getSessionProfile();
   const hidden = await hiddenLibrarySections(supabase, isAdmin);
-  const shown = SECTIONS.filter((s) => s.key === "this-week" || !hidden.includes(s.key));
+  const shown = SECTIONS.filter((s) => s.key === "this-week" || s.key === "study" || !hidden.includes(s.key));
   return (
     <div className="home">
       <h1 className="page-title">Library</h1>

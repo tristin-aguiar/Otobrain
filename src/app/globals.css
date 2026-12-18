@@ -306,3 +306,36 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 .cal-legend .cal-dot{display:inline-block}
 .upload-box{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px 12px;border:1px dashed var(--input);border-radius:8px;text-align:center;cursor:pointer}
 .upload-box:hover{border-color:var(--accent)}
+
+/* ---------- Study (flashcards) ---------- */
+.fc-session{display:flex;flex-direction:column;gap:14px;max-width:760px;margin:0 auto;width:100%}
+.fc-card{min-height:260px;gap:14px;padding:22px 24px}
+.fc-face{display:flex;flex-direction:column;gap:12px}
+.fc-text{margin:0;font-size:19px;line-height:1.55;color:var(--ink)}
+.fc-prompt{margin:0;font-size:15px;font-weight:600}
+.fc-blank{display:inline-block;padding:0 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
+.fc-revealed{padding:0 4px;border-radius:4px;background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
+.fc-answer{margin:0;font-size:18px;font-weight:600;color:var(--ink)}
+.fc-extra{margin:0;font-size:14px;color:var(--muted2);line-height:1.5}
+.fc-rule{border:0;border-top:1px solid var(--border);margin:2px 0}
+.fc-figure{max-width:420px;width:100%;margin:0 auto}
+.fc-figure svg{width:100%;height:auto;display:block}
+.fc-source{margin:0}
+.fc-show{min-height:52px;font-size:16px}
+.fc-show kbd,.fc-rate kbd{font:inherit;font-size:11px;padding:1px 5px;border:1px solid currentColor;border-radius:4px;opacity:.6}
+.fc-ratings{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.fc-rate{flex-direction:column;gap:2px;min-height:62px}
+.fc-rate-1{border-color:var(--danger-border)}
+.fc-rate-3{border-color:var(--accent)}
+.fc-done{text-align:center;align-items:center;padding:36px}
+.linkish{background:none;border:0;padding:0;color:var(--muted2);text-decoration:underline;cursor:pointer;font:inherit}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+.stat b{font-size:24px;font-weight:700;color:var(--ink)}
+.cite{font-size:11px;vertical-align:super;margin-left:1px;text-decoration:none;font-weight:600}
+.vstatus{display:inline-block;min-width:92px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;text-align:center}
+.vstatus.supported,.vstatus.confirmed{background:var(--accent-soft);color:var(--accent-ink)}
+.vstatus.needs_review,.vstatus.uncited{background:var(--warn-bg);color:var(--warn)}
+.card-list-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;border-top:1px solid var(--border);padding:12px 0}
+.card-list-item:first-child{border-top:0}
+@media (max-width:640px){.fc-ratings{grid-template-columns:repeat(2,1fr)}.fc-text{font-size:17px}}
