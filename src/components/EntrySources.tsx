@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { getSessionProfile } from "@/lib/supabase/server";
 
-export type Source = { n: number; key: string; label: string; url: string; kind: string };
+export type Source = {
+  n: number; key: string; label: string; url: string; kind: string;
+  // Optional detail for journal references.
+  authors?: string; title?: string; journal?: string; year?: number; doi?: string; pmid?: string;
+  design?: string; level?: string; key_article?: boolean;
+};
 export type VLine = { where: string; text: string; status: "supported" | "confirmed" | "needs_review" | "uncited"; score?: number; source?: string; evidence?: string };
 export type Verification = { checked_at?: string; method?: string; counts?: Record<string, number>; lines?: VLine[] };
 
@@ -13,12 +18,25 @@ export async function SourcesCard({ sources, further }: { sources: Source[]; fur
     : { data: [] };
   return (
     <section className="card" id="sources">
-      <h2>Sources used to verify this entry</h2>
+      <h2>References and citations</h2>
+      {sources.some((s) => s.level) && (
+        <p className="small muted" style={{ margin: 0 }}>
+          Evidence level uses the Oxford CEBM scale: 1 systematic review of randomized trials, 2 randomized trial, 3 cohort study or review of them, 4 case series, 5 expert or narrative review. ★ marks the key articles.
+        </p>
+      )}
       {sources.length ? (
         <ol style={{ paddingLeft: 22 }}>
           {sources.map((s) => (
-            <li key={s.n} id={`src-${s.n}`}>
-              {s.label} <a href={s.url} target="_blank" rel="noreferrer">Open</a> <span className="muted">· {s.kind}</span>
+            <li key={s.n} id={`src-${s.n}`} style={{ marginBottom: 4 }}>
+              {s.key_article && <span aria-label="Key article">★ </span>}
+              {s.title ? (
+                <>{s.authors}. {s.title}. <em>{s.journal}</em>. {s.year}.{s.doi && <> doi:{s.doi}.</>}</>
+              ) : s.label}{" "}
+              <a href={s.url} target="_blank" rel="noreferrer">Open</a>
+              {(s.design || s.level) && (
+                <span className="muted"> · {s.design}{s.level && <> · <span className="tag" style={{ fontSize: 11 }}>{/^\d/.test(s.level) ? `Level ${s.level}` : s.level}</span></>}</span>
+              )}
+              {!s.design && !s.level && <span className="muted"> · {s.kind}</span>}
             </li>
           ))}
         </ol>

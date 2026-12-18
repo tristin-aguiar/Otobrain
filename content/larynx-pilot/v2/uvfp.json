@@ -1,0 +1,367 @@
+{
+ "slug": "unilateral-vocal-fold-paralysis",
+ "name": "Unilateral vocal fold paralysis",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.01",
+ "board_yield": "high",
+ "definition": "Loss of motion of one vocal fold from injury to the vagus or recurrent laryngeal nerve, producing glottic insufficiency: a breathy, weak voice, a weak cough and a risk of aspiration.",
+ "refs": [
+  {
+   "key": "rosenthal2007",
+   "pmid": "17713451",
+   "doi": "10.1097/MLG.0b013e3180de4d49",
+   "authors": "Rosenthal LH, Benninger MS, Deeb RH",
+   "title": "Vocal fold immobility: a longitudinal analysis of etiology over 20 years",
+   "journal": "Laryngoscope",
+   "year": 2007,
+   "design": "Retrospective case series, 827 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "masroor2019",
+   "pmid": "30443781",
+   "doi": "10.1007/s00405-018-5207-x",
+   "authors": "Masroor F, Pan DR, Wei JC, et al",
+   "title": "The incidence and recovery rate of idiopathic vocal fold paralysis: a population-based study",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2019,
+   "design": "Population-based retrospective cohort, 264 patients",
+   "level": "3"
+  },
+  {
+   "key": "stonebraker2025",
+   "pmid": "40052370",
+   "doi": "10.1002/ohn.1195",
+   "authors": "Stonebraker C, Pein R, Valley ZA, et al",
+   "title": "Demographics, management, and outcomes associated with idiopathic vocal fold paralysis: a systematic review",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "Systematic review, 29 observational studies, 1,238 patients",
+   "level": "3"
+  },
+  {
+   "key": "tsai2018",
+   "pmid": "29405850",
+   "doi": "10.1177/0194599818756285",
+   "authors": "Tsai MS, Yang YH, Liu CY, et al",
+   "title": "Unilateral vocal fold paralysis and risk of pneumonia: a nationwide population-based cohort study",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "National matched cohort, 419 patients",
+   "level": "3"
+  },
+  {
+   "key": "schiedermayer2020",
+   "pmid": "31763701",
+   "doi": "10.1002/lary.28401",
+   "authors": "Schiedermayer B, Kendall KA, Stevens M, et al",
+   "title": "Prevalence, incidence, and characteristics of dysphagia in those with unilateral vocal fold paralysis",
+   "journal": "Laryngoscope",
+   "year": 2020,
+   "design": "Retrospective chart review, 415 patients",
+   "level": "4"
+  },
+  {
+   "key": "sp_glottic_insuff",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538207/",
+   "authors": "Tarzi D, Sutton AE, Al Yaghchi C",
+   "title": "Glottic Insufficiency",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "sp_rln_anat",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+   "authors": "Allen E, Minutello K, Jozsa F, Murcek BW",
+   "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+   "journal": "StatPearls",
+   "year": 2025,
+   "design": "Anatomy review",
+   "level": "5"
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "politano2021",
+   "pmid": "33009830",
+   "doi": "10.1002/lary.29152",
+   "authors": "Politano S, Morell F, Calamari K, et al",
+   "title": "Yield of imaging to evaluate unilateral vocal fold paralysis of unknown etiology",
+   "journal": "Laryngoscope",
+   "year": 2021,
+   "design": "Retrospective review, 145 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "rickert2012",
+   "pmid": "22147604",
+   "doi": "10.1002/lary.22354",
+   "authors": "Rickert SM, Childs LF, Carey BT, et al",
+   "title": "Laryngeal electromyography for prognosis of vocal fold palsy: a meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Meta-analysis, 503 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "sulica2008",
+   "pmid": "18496160",
+   "doi": "10.1097/MLG.0b013e31816f27ee",
+   "authors": "Sulica L",
+   "title": "The natural history of idiopathic unilateral vocal fold paralysis: evidence and problems",
+   "journal": "Laryngoscope",
+   "year": 2008,
+   "design": "Literature review of case series, 717 cases",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "alghonaim2013",
+   "pmid": "24499514",
+   "doi": "10.1186/1916-0216-42-24",
+   "authors": "Alghonaim Y, Roskies M, Kost K, et al",
+   "title": "Evaluating the timing of injection laryngoplasty for vocal fold paralysis in an attempt to avoid future type 1 thyroplasty",
+   "journal": "J Otolaryngol Head Neck Surg",
+   "year": 2013,
+   "design": "Retrospective cohort, 66 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "hsu2022",
+   "pmid": "34058910",
+   "doi": "10.1177/01945998211015174",
+   "authors": "Hsu CM, Tsai YT, Chang GH, et al",
+   "title": "Reduction in short- and long-term pneumonia rate with laryngoplasty for unilateral vocal fold paralysis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2022,
+   "design": "National retrospective cohort, 439 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "paniello2011",
+   "pmid": "21898419",
+   "doi": "10.1002/lary.21754",
+   "authors": "Paniello RC, Edgar JD, Kallogjeri D, Piccirillo JF",
+   "title": "Medialization versus reinnervation for unilateral vocal fold paralysis: a multicenter randomized clinical trial",
+   "journal": "Laryngoscope",
+   "year": 2011,
+   "design": "Multicenter RCT, 24 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "siu2016",
+   "pmid": "26485674",
+   "doi": "10.1002/lary.25739",
+   "authors": "Siu J, Tam S, Fung K",
+   "title": "A comparison of outcomes in interventions for unilateral vocal fold paralysis: a systematic review",
+   "journal": "Laryngoscope",
+   "year": 2016,
+   "design": "Systematic review, 17 comparative studies",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "mes2025",
+   "pmid": "41094224",
+   "doi": "10.1007/s00405-025-09737-7",
+   "authors": "Mes SD, Heijnen BJ, Hendriksma M, et al",
+   "title": "Laryngeal reinnervation for unilateral vocal fold paralysis in adults; a systematic review of the literature for the clinician",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2025,
+   "design": "Systematic review, 42 studies, 1,859 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "walton2017",
+   "pmid": "28007326",
+   "doi": "10.1016/j.jvoice.2016.11.002",
+   "authors": "Walton C, Conway E, Blackshaw H, Carding P",
+   "title": "Unilateral vocal fold paralysis: a systematic review of speech-language pathology management",
+   "journal": "J Voice",
+   "year": 2017,
+   "design": "Systematic review, 12 studies (case series and comparative)",
+   "level": "4"
+  },
+  {
+   "key": "dhar2022",
+   "pmid": "35412149",
+   "doi": "10.1007/s00455-022-10441-5",
+   "authors": "Dhar SI, Ryan MA, Davis AC, et al",
+   "title": "Does medialization improve swallowing function in patients with unilateral vocal fold paralysis? A systematic review",
+   "journal": "Dysphagia",
+   "year": 2022,
+   "design": "Systematic review, 9 prospective studies, 157 patients",
+   "level": "4"
+  },
+  {
+   "key": "lakhani2012",
+   "pmid": "23076955",
+   "doi": "10.1002/14651858.CD009239.pub2",
+   "authors": "Lakhani R, Fishman JM, Bleach N, Costello D, Birchall M",
+   "title": "Alternative injectable materials for vocal fold medialisation in unilateral vocal fold paralysis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2012,
+   "design": "Cochrane review (no eligible RCTs found)",
+   "level": "1 (empty review)",
+   "key_article": true
+  },
+  {
+   "key": "davey2022",
+   "pmid": "35422329",
+   "doi": "10.1016/j.amjsurg.2022.03.036",
+   "authors": "Davey MG, Cleere EF, Lowery AJ, Kerin MJ",
+   "title": "Intraoperative recurrent laryngeal nerve monitoring versus visualisation alone: a systematic review and meta-analysis of randomized controlled trials",
+   "journal": "Am J Surg",
+   "year": 2022,
+   "design": "Meta-analysis of 8 RCTs, 2,521 patients",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "sp_rln_injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560832/",
+   "authors": "Culp JM, Patel G",
+   "title": "Recurrent Laryngeal Nerve Injury",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Surgery is now the leading cause.** In 827 patients seen over 20 years at one tertiary center, 37% of vocal fold immobility followed surgery, and non-thyroid operations such as anterior cervical spine surgery and carotid endarterectomy outnumbered thyroidectomy (66% vs 33% of iatrogenic cases) [1].",
+    "Extralaryngeal malignancy used to be considered the main cause; in one series it still caused 24.7% of unilateral paralysis, 80% of it pulmonary or mediastinal [1][21].",
+    "**Idiopathic paralysis or paresis:** about 1.04 cases per 100,000 people per year in a large US integrated health system; 96.6% were unilateral and 89.8% of patients were over 45 [2].",
+    "Across 29 studies of idiopathic paralysis (1,238 patients), mean age was 55.8 years and 67.5% of cases were left-sided [3].",
+    "**Risk factors:** neck, chest and skull-base surgery, endotracheal intubation, and tumors along the nerve course [21]. The left side is more exposed because the left recurrent nerve loops under the aortic arch [7].",
+    "**Consequences:** UVFP was an independent risk factor for pneumonia in a national matched cohort (hazard ratio 1.97) [4]. Dysphagia prevalence ranged from 19% to 55% depending on how it was defined [5].",
+    "**Gap:** there is no population-based incidence for all-cause UVFP; the figures above come from single institutions or one national database."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Innervation:** the recurrent laryngeal nerve supplies every intrinsic laryngeal muscle except the cricothyroid, which is supplied by the external branch of the superior laryngeal nerve [7].",
+    "**Nerve injury grade:** in neurapraxia the axon stays intact and function returns in 6 to 8 weeks; axonotmesis damages the axon and has a variable prognosis [21].",
+    "**Muscle level:** denervation costs the thyroarytenoid tone and bulk. Regrowth can be misdirected (synkinesis), so returning electrical activity does not guarantee useful movement [6].",
+    "**Organ level:** the glottic gap lets air escape and lowers phonatory efficiency, giving a breathy, weak voice, short phonation time and vocal fatigue [6].",
+    "**Compensation:** patients push harder and squeeze the supraglottis, so the voice may sound strained rather than breathy [6].",
+    "**Airway protection:** incomplete closure weakens the cough and the protection of the airway during swallowing, which raises the risk of aspiration [6]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** a breathy, weak voice, running out of air mid-phrase, vocal fatigue, a weak cough, and coughing or choking with liquids [6].",
+    "**Time course:** usually sudden, after neck or chest surgery or intubation. Idiopathic cases present late (mean 114.5 days after onset), and a preceding viral illness was documented in only 4.3% [3].",
+    "**Red flags that need expedited laryngoscopy (guideline):** recent head, neck or chest surgery, recent intubation, a neck mass, stridor or respiratory distress, and tobacco use [8].",
+    "**Exam:** listen to the voice in conversation [6]. Laryngoscopy shows an immobile fold with incomplete closure, sometimes with a difference in vertical level between the folds [6]. Check the palate and other cranial nerves: palatal or pharyngeal weakness, or other cranial neuropathies, point to a proximal (vagal or skull-base) lesion [6]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Cricoarytenoid joint fixation:** the arytenoid does not move when palpated under anesthesia, and the EMG is neurologically normal [6].",
+    "**Arytenoid dislocation:** consider it whenever immobility follows intubation; do not assume nerve injury [21][6].",
+    "**Infiltrating malignancy:** tumor fixing the fold or joint; look for a mass on laryngoscopy and imaging [6].",
+    "**Vocal fold paresis:** partial weakness with movement still present [6].",
+    "**Bilateral immobility:** folds in a median or paramedian position, with stridor and a relatively good voice [6].",
+    "**Presbylaryngis:** atrophy and bowing with both folds moving [6]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy first.** Scope when dysphonia lasts beyond 4 weeks, or sooner if a serious cause is suspected (guideline: Recommendation) [8]. Do not order CT or MRI before the larynx has been seen (guideline: Recommendation against) [8].",
+    "**Imaging when the cause is unknown:** cover the whole nerve course from the skull base through the thoracic inlet and aortic arch, and add brain imaging if neurologic signs are present [6].",
+    "**Imaging yield:** in 145 patients of unknown cause, imaging found the cause in 20.7%, most often a malignancy. Left-sided causes were usually in the chest (15/21) and right-sided causes in the neck (6/9) [9].",
+    "In 26 patients who had both studies, an expanded-field CT neck (skull base to aortic arch) found everything a separate chest CT found [9].",
+    "**Laryngeal EMG:** most useful 4 weeks to 6 months after onset [6]. In a meta-analysis of 503 patients, a poor-prognosis EMG was right 90.9% of the time, but a favorable EMG predicted return of motion in only 55.6% [10].",
+    "**Swallowing:** clinicians found dysphagia symptoms in 55% of patients, but instrumental studies showed abnormal swallowing in only 19% [5]. Order a swallow study (FEES or videofluoroscopy) when there is coughing with meals or pneumonia (expert practice).",
+    "**Labs:** there is no evidence of yield for routine lab tests; order them only when the history points to a systemic cause (gap)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm immobility on laryngoscopy and assess the size of the gap, any aspiration and the airway [8][6].",
+    "**Step 2.** If the cause is known (for example, after thyroidectomy), skip imaging. If the cause is unknown, image the whole nerve course [6][9]. Evidence: level 4.",
+    "**Step 3.** If the patient is aspirating or the voice is disabling, offer temporary injection now rather than waiting for recovery [6][12][13]. Evidence: level 3 to 4.",
+    "**Step 4.** Between 4 weeks and 6 months, get an EMG if the prognosis would change the plan. A poor-prognosis EMG favors early definitive treatment [10][6]. Evidence: level 3.",
+    "**Step 5.** If the nerve may be intact, observe with voice therapy. Recovery usually happens within 6 to 12 months [6][11]. Evidence: level 4.",
+    "**Step 6.** If the paralysis persists past the recovery window, or the nerve is known to be cut, choose permanent treatment: thyroplasty (with arytenoid adduction for a posterior gap) or reinnervation (better in younger patients and within 2 years of denervation) [6][14][16]. Evidence: level 2 to 3."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Clinic:** refer to speech-language pathology for voice and swallowing. The guideline strongly recommends voice therapy for causes it can help (Strong recommendation) [8], but evidence specific to UVFP is low (12 studies, case series and small comparative studies) [17].",
+    "**Medications:** none has been shown to restore motion. In idiopathic cases, steroid use was not linked to recovery after multivariable adjustment [2]. The guideline recommends against routine steroids before the larynx is seen [8]. No doses are listed because no drug has proven benefit (gap).",
+    "**Injection laryngoplasty:** materials include hyaluronic acid, carboxymethylcellulose, calcium hydroxylapatite and autologous fat; avoid Teflon [6]. A Cochrane review found no randomized trials comparing materials, so no material is proven superior [19].",
+    "**Timing of injection:** among patients whose paralysis turned out to be permanent, 4.8% injected within 3 months later needed thyroplasty, compared with 71.4% injected after 6 months [12] (66 patients, retrospective).",
+    "**Pneumonia:** laryngoplasty, with or without voice therapy, was associated with fewer pneumonias (hazard ratio 0.49 for any treatment); voice therapy alone was not [13].",
+    "**Medialization thyroplasty:** a silicone or expanded PTFE implant is placed through a window in the thyroid cartilage, usually under local anesthesia so the voice can be tuned [6]. **Arytenoid adduction** is added for a posterior gap or a level difference [6].",
+    "**Reinnervation** (ansa cervicalis to recurrent laryngeal nerve) restores tone and bulk, not movement, and takes months to work, so bridge with an injection [6].",
+    "**Choosing between them:** in an RCT of 24 patients, medialization and reinnervation gave similar results at 12 months. Reinnervation did better under age 52 and medialization did better over 52 [14]. A systematic review of 17 studies found no consistent difference among thyroplasty, injection, arytenoid adduction and reinnervation [15].",
+    "**Swallowing after medialization:** evidence that it improves is limited (9 small studies at risk of bias) [18]. The guideline recommends offering surgery for glottic insufficiency (Recommendation) [8]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Speech-language pathology:** at diagnosis, for voice therapy and a swallowing assessment [17][6].",
+    "**Radiology:** request the expanded-field protocol (skull base to aortic arch) when the cause is unknown [9].",
+    "**Thoracic surgery or oncology:** when imaging shows a chest or neck lesion, which is most often a malignancy [9].",
+    "**Neurology:** when there are brainstem or other neurologic signs [6]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SITE** (Otobrain mnemonic, not from the literature): Scope first, Image the whole nerve if the cause is unknown, Time it (EMG at 4 weeks to 6 months; recovery within 6 to 12 months), Early injection if aspirating.",
+    "An immobile fold is not proof of paralysis: rule out fixation and dislocation, especially after intubation [6][21].",
+    "A strained voice can hide paralysis, because supraglottic squeeze compensates for the gap [6].",
+    "Pitfall: ordering CT before scoping [8]. Another pitfall: prescribing steroids in the hope of speeding recovery [2]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Nerve monitoring is debated.** A meta-analysis of 8 RCTs (2,521 patients) found that intraoperative monitoring did not significantly reduce nerve injury during thyroidectomy; permanent injury was 0.5% with monitoring and 0.6% without [20].",
+    "**Reinnervation:** a 2025 review of 42 studies found better results under age 60 and within 2 years of denervation, but whether preoperative EMG predicts outcome remains unclear [16].",
+    "**Injection vs thyroplasty:** a 2025 meta-analysis of 13 studies found similar voice gains within 6 months, but that does not prove they last equally long [6].",
+    "**New materials:** silk–hyaluronic acid is FDA-cleared; in a series of 160 injections, hemilaryngeal edema occurred in 3.8% [6].",
+    "**COVID-19:** in a 2026 cohort, mechanical ventilation was associated with a higher hazard of later vocal fold paralysis (hazard ratio 9.35), without proving a viral cause [6]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 58-year-old is seen on day 2 after anterior cervical discectomy with a breathy voice and coughing on water. Scope shows right fold immobility with a gap. The cause is known, so no imaging. A swallow study shows aspiration, so a temporary hyaluronic acid injection is placed at the bedside, with EMG at 6 weeks to guide the next step. (Composite case.)",
+    "**Atypical:** a 67-year-old smoker has 3 months of hoarseness and no surgery. The left fold is immobile. CT from skull base to aortic arch shows a mass in the aortopulmonary window, later confirmed as lung cancer. Lesson: a left-sided 'idiopathic' paralysis is a chest workup until proven otherwise [9][21]. (Composite case.)"
+   ]
+  }
+ ]
+}
