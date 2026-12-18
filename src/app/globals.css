@@ -251,3 +251,52 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 /* Loading placeholders */
 .skeleton{border-radius:10px;background:linear-gradient(90deg,var(--line) 25%,var(--chip) 50%,var(--line) 75%);background-size:200% 100%;animation:shimmer 1.2s infinite linear}
 @keyframes shimmer{to{background-position:-200% 0}}
+
+/* Private calendar */
+.cal-kind-case{--k:var(--accent);--kbg:var(--accent-soft);--kfg:var(--accent-ink)}
+.cal-kind-todo{--k:var(--urgent);--kbg:var(--warn-bg);--kfg:var(--warn)}
+.cal-kind-note{--k:var(--muted);--kbg:var(--chip);--kfg:var(--muted2)}
+.cal-kind-date{--k:var(--priv);--kbg:var(--priv-bg);--kfg:var(--priv)}
+.cal-kind{flex:none;display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:999px;font-size:11px;font-weight:600;background:var(--kbg);color:var(--kfg)}
+.cal-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+@media (min-width:1100px){.cal-layout:has(.cal-day){grid-template-columns:minmax(0,1fr) 340px}.cal-day{position:sticky;top:16px}}
+.cal-month{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.cal-head,.cal-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.cal-head span{padding:8px 10px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border)}
+.cal-week+.cal-week .cal-cell{border-top:1px solid var(--line)}
+.cal-cell{display:flex;flex-direction:column;gap:4px;min-height:104px;padding:6px;border-left:1px solid var(--line);text-decoration:none;color:var(--ink);min-width:0}
+.cal-cell:first-child{border-left:0}
+.cal-cell:hover{background:var(--selected);color:var(--ink)}
+.cal-cell.out{background:var(--bg)}
+.cal-cell.out .cal-num{color:var(--muted)}
+.cal-cell.sel{box-shadow:inset 0 0 0 2px var(--accent)}
+.cal-num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:13px;font-size:13px;font-weight:600}
+.cal-cell.today .cal-num{background:var(--accent);color:var(--on-accent)}
+.cal-chips{display:flex;flex-direction:column;gap:3px;min-width:0}
+.cal-chip{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:2px 6px;border-radius:5px;border-left:3px solid var(--k);background:var(--kbg);color:var(--kfg);font-size:12px;font-weight:500;line-height:1.35}
+.cal-more{font-size:11px;color:var(--muted);padding-left:4px}
+.cal-dots{display:none;gap:3px;justify-content:center;flex-wrap:wrap}
+.cal-dot{width:6px;height:6px;border-radius:3px;background:var(--k)}
+@media (max-width:699px){
+  .cal-cell{min-height:56px;align-items:center;padding:4px 2px}
+  .cal-chips{display:none}
+  .cal-dots{display:flex}
+  .cal-head span{padding:8px 0;text-align:center}
+}
+.cal-weeklist{display:flex;flex-direction:column;gap:10px}
+.cal-weekday{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.cal-weekday.today{border-color:var(--accent)}
+.cal-weekday.sel{box-shadow:0 0 0 2px var(--accent)}
+.cal-weekday-name{font-weight:600;color:var(--ink);text-decoration:none}
+.cal-items{list-style:none;margin:0;padding:0!important;display:flex;flex-direction:column;gap:2px!important}
+.cal-item{display:flex;align-items:center;gap:10px;min-height:40px;padding:4px 0;border-top:1px solid var(--line);font-size:14px}
+.cal-item:first-child{border-top:0}
+.cal-item form{display:flex}
+.cal-item-title{flex:1;min-width:0;color:var(--ink);text-decoration:none;font-weight:500}
+.cal-item-title:hover{color:var(--accent-ink)}
+.cal-prep{flex:none;font-weight:600}
+.cal-check{flex:none;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;border:1.5px solid var(--input);background:var(--surface);color:var(--on-accent);cursor:pointer;padding:0}
+.cal-check.on{background:var(--accent);border-color:var(--accent)}
+.cal-day{scroll-margin-top:80px}
+.cal-form-row{display:flex;flex-wrap:wrap;gap:10px}
+.cal-form .field{min-width:0}
