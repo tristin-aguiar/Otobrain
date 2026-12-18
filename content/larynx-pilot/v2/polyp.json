@@ -1,0 +1,341 @@
+{
+ "slug": "vocal-fold-polyp",
+ "name": "Vocal fold polyp",
+ "subspecialty": "Laryngology",
+ "icd10": "J38.1",
+ "board_yield": "high",
+ "definition": "A benign, usually unilateral exophytic lesion of the vocal fold edge caused by phonotrauma, often hemorrhagic, that may resolve with voice therapy or need office or operative removal.",
+ "refs": [
+  {
+   "key": "rev_polyps",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6331298/",
+   "doi": "10.1055/s-0038-1675391",
+   "authors": "de Vasconcelos D, Gomes AOC, de Araújo CMT",
+   "title": "Vocal fold polyps: literature review",
+   "journal": "Int Arch Otorhinolaryngol",
+   "year": 2019,
+   "design": "Literature review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "kenny2025",
+   "pmid": "37433709",
+   "doi": "10.1016/j.jvoice.2023.06.007",
+   "authors": "Kenny HL, Friedman L, Simpson CB, et al",
+   "title": "Vocal fold polyps: a scoping review",
+   "journal": "J Voice",
+   "year": 2025,
+   "design": "Scoping review, 59 papers",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "kim2016",
+   "pmid": "25985718",
+   "doi": "10.1016/j.jvoice.2015.04.010",
+   "authors": "Kim KH, Kim RB, Hwang DU, et al",
+   "title": "Prevalence of and sociodemographic factors related to voice disorders in South Korea",
+   "journal": "J Voice",
+   "year": 2016,
+   "design": "National cross-sectional survey with laryngoscopy, 19,636 adults",
+   "level": "3"
+  },
+  {
+   "key": "gray1995",
+   "pmid": "7832537",
+   "doi": "10.1177/000348949510400103",
+   "authors": "Gray SD, Hammond E, Hanson DF",
+   "title": "Benign pathologic responses of the larynx",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 1995,
+   "design": "Immunohistochemistry, 33 specimens",
+   "level": "5"
+  },
+  {
+   "key": "rosen2012",
+   "pmid": "22522621",
+   "doi": "10.1002/lary.22421",
+   "authors": "Rosen CA, Gartner-Schmidt J, Hathaway B, et al",
+   "title": "A nomenclature paradigm for benign midmembranous vocal fold lesions",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Consensus conference with video-perceptual validation",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "sp_vocalcords",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535342/",
+   "authors": "Saran M, Georgakopoulos B, Bordoni B",
+   "title": "Anatomy, Head and Neck, Larynx Vocal Cords",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "stachler2018",
+   "pmid": "29494321",
+   "doi": "10.1177/0194599817751030",
+   "authors": "Stachler RJ, Francis DO, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "AAO-HNS clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "jeong2014",
+   "pmid": "24676626",
+   "doi": "10.1001/jamaoto.2014.243",
+   "authors": "Jeong WJ, Lee SJ, Lee WY, Chang H, Ahn SH",
+   "title": "Conservative management for vocal fold polyps",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2014,
+   "design": "Case series, 94 conservatively managed polyps",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "klein2009",
+   "pmid": "18191376",
+   "doi": "10.1016/j.jvoice.2007.07.001",
+   "authors": "Klein AM, Lehmann M, Hapner ER, Johns MM",
+   "title": "Spontaneous resolution of hemorrhagic polyps of the true vocal fold",
+   "journal": "J Voice",
+   "year": 2009,
+   "design": "Case series, 34 patients",
+   "level": "4"
+  },
+  {
+   "key": "lee2016",
+   "pmid": "26696365",
+   "doi": "10.1111/coa.12611",
+   "authors": "Lee YC, Na SY, Kim HJ, et al",
+   "title": "Effect of postoperative proton pump inhibitor therapy on voice outcomes following phonomicrosurgery for vocal fold polyp: a randomized controlled study",
+   "journal": "Clin Otolaryngol",
+   "year": 2016,
+   "design": "RCT, 48 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "toptas2025",
+   "pmid": "40068642",
+   "doi": "10.1159/000545213",
+   "authors": "Toptas G, et al",
+   "title": "Does voice therapy after endolaryngeal microsurgery contribute to the treatment of vocal fold polyp?",
+   "journal": "Folia Phoniatr Logop",
+   "year": 2025,
+   "design": "Randomized prospective study, 40 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "ju2013",
+   "pmid": "24180598",
+   "doi": "10.1017/S0022215113002454",
+   "authors": "Ju YH, Jung KY, Kwon SY, et al",
+   "title": "Effect of voice therapy after phonomicrosurgery for vocal polyps: a prospective, historically controlled, clinical study",
+   "journal": "J Laryngol Otol",
+   "year": 2013,
+   "design": "Prospective cohort with historical controls, 118 patients",
+   "level": "3"
+  },
+  {
+   "key": "chadwick2024",
+   "pmid": "38742623",
+   "doi": "10.1002/lary.31484",
+   "authors": "Chadwick KA, Andreadis K, Sulica L",
+   "title": "Prospective outcomes of microlaryngoscopy versus office laser photoangiolysis for vocal fold polyps",
+   "journal": "Laryngoscope",
+   "year": 2024,
+   "design": "Prospective nonrandomized cohort, 44 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "wang2015",
+   "pmid": "25545269",
+   "doi": "10.1002/lary.25088",
+   "authors": "Wang CT, Liao LJ, Huang TW, et al",
+   "title": "Comparison of treatment outcomes of transnasal vocal fold polypectomy versus microlaryngoscopic surgery",
+   "journal": "Laryngoscope",
+   "year": 2015,
+   "design": "Matched retrospective cohort, 50 patients",
+   "level": "3"
+  },
+  {
+   "key": "wang2013",
+   "pmid": "22965481",
+   "doi": "10.1002/lary.23551",
+   "authors": "Wang CT, Liao LJ, Cheng PW, et al",
+   "title": "Intralesional steroid injection for benign vocal fold disorders: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2013,
+   "design": "Meta-analysis, 6 studies, 321 patients",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "hamdan2026",
+   "pmid": "42265571",
+   "doi": "10.1002/lary.70671",
+   "authors": "Hamdan AL, Abou Raji Feghali P, Ghzayel L, et al",
+   "title": "Office-based blue laser therapy and steroid injection of hemorrhagic and nonhemorrhagic vocal fold polyp",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Retrospective case series, 29 patients",
+   "level": "4"
+  },
+  {
+   "key": "miri2025",
+   "pmid": "41162263",
+   "doi": "10.1016/j.jvoice.2025.09.035",
+   "authors": "Miri M, Hamdan AL, Huet K, et al",
+   "title": "Surgical and voice outcomes of office-based laser therapy for benign lesions of the vocal folds: a systematic review of the literature",
+   "journal": "J Voice",
+   "year": 2025,
+   "design": "Systematic review, 41 studies, 1,936 patients",
+   "level": "4"
+  },
+  {
+   "key": "naunheim2017",
+   "pmid": "29099730",
+   "doi": "10.1097/MOO.0000000000000408",
+   "authors": "Naunheim MR, Carroll TL",
+   "title": "Benign vocal fold lesions: update on nomenclature, cause, diagnosis, and treatment",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2017,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "sp_dysphonia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK565881/",
+   "authors": "Neighbors C, Hashmi MF, Song SA",
+   "title": "Dysphonia",
+   "journal": "StatPearls",
+   "year": 2024,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "shoffel2019",
+   "pmid": "30575043",
+   "doi": "10.1002/lary.27731",
+   "authors": "Shoffel-Havakuk H, Sadoughi B, Sulica L, Johns MM",
+   "title": "In-office procedures for the treatment of benign vocal fold lesions in the awake patient: a contemporary review",
+   "journal": "Laryngoscope",
+   "year": 2019,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency:** polyps are one of the most common benign vocal fold lesions [2]. In a Korean national survey with laryngoscopy of 19,636 adults, voice disorders were present in 8.12%; 23.0% of people with polyps perceived a voice problem [3].",
+    "**Sex:** most series report more men than women (71% men in one large series), though some report a female predominance [1].",
+    "**Risk factors:** phonotrauma is the main driver, with laryngopharyngeal reflux and smoking also contributing [2].",
+    "**Gap:** there is no population incidence of polyps, and their link with anticoagulants is reported in practice but not well quantified in the sources reviewed here."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Mechanism:** mechanical strain during phonation ruptures small vessels in the lamina propria, causing hemorrhage that organizes into a polyp [1].",
+    "**Molecular pattern:** unlike nodules, polyps (like Reinke edema) show little fibronectin deposition and rare basement membrane zone injury [4].",
+    "**Histologic types:** gelatinous (translucent), fibrous (organized) and angiomatous (hemorrhagic); sessile or pedunculated [1]. Angiomatous polyps predominate in men and gelatinous polyps in women [1].",
+    "**Organ level:** the exophytic mass adds mass to one fold and disturbs closure and vibration, producing hoarseness and breathiness [19][6].",
+    "**Under study:** inflammatory mediators, apoptosis and reflux as contributors to benign lesions [18]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** hoarseness and breathiness, sometimes sudden after a loud vocal event (hemorrhagic polyp) [19][1].",
+    "**Red flags (guideline):** recent neck or chest surgery or intubation, neck mass, stridor or tobacco use call for expedited laryngoscopy [7].",
+    "**Exam:** an exophytic lesion, most often on the anterior free edge, unilateral or bilateral [6]; red (hemorrhagic) or translucent (gelatinous) [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Vocal fold cyst or pseudocyst:** separated by stroboscopy, response to therapy and intraoperative findings [5].",
+    "**Nodules:** bilateral and symmetric, with heavy fibronectin deposition on histology [5][4].",
+    "**Reinke edema:** diffuse bilateral swelling of the superficial lamina propria in smokers [6].",
+    "**Reactive lesion:** forms opposite a polyp or cyst [5].",
+    "**Leukoplakia, papilloma or carcinoma:** consider in smokers; squamous cell carcinoma is 85% to 95% of vocal fold cancers [19]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Laryngoscopy** for hoarseness beyond 4 weeks, sooner with red flags (guideline: Recommendation); before voice therapy (guideline: Recommendation) [7].",
+    "**Stroboscopy** characterizes benign lesions best [19]; diagnosis rests on history, stroboscopy, response to voice therapy and sometimes surgical findings [2].",
+    "**Ask about** smoking and reflux, both cofactors [1].",
+    "**Avoid** imaging before laryngoscopy and antireflux drugs without visualization (guideline: Recommendation against) [7].",
+    "**Accuracy:** no published sensitivity or specificity for stroboscopic diagnosis of polyps (gap). Excise and send for pathology any lesion that looks atypical (expert practice)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Laryngoscopy and stroboscopy confirm a polyp and rule out a suspicious lesion [7][19]. Evidence: guideline Recommendation.",
+    "**Step 2.** Small, recent polyps, especially in women: try voice therapy and observation; 38% resolved and 46% shrank, and 81% of resolutions occurred by 8 months [8]. Evidence: level 4.",
+    "**Step 3.** Hemorrhagic polyps can also resolve without surgery (9 of 16 in one series) [9]. Evidence: level 4.",
+    "**Step 4.** Persistent or large polyps, or high vocal demands: office procedure (angiolytic laser, steroid injection, transnasal polypectomy) or microlaryngoscopy [13][14][15]. Evidence: level 3 to 4.",
+    "**Step 5.** After surgery, add voice therapy; skip routine PPIs [11][10]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Conservative care:** voice therapy, smoking cessation and reflux control first in selected patients [1][8]. Polyps most likely to resolve were in women, small and of short duration [8].",
+    "**Microlaryngoscopy (phonomicrosurgery)** is the definitive treatment [2], used when therapy fails [19]. The guideline supports surgery for symptomatic benign lesions that fail conservative care (Recommendation) [7].",
+    "**Office vs operating room:** in 44 patients, KTP laser photoangiolysis in the office and microlaryngoscopy gave similar improvement in voice handicap and perceptual quality [13]. Transnasal office polypectomy matched microlaryngoscopy at 6 weeks in 50 matched patients [14].",
+    "**Intralesional steroid:** across 6 studies (321 patients), steroid injection improved voice handicap by 27.61 points; side effects (hematoma, triamcinolone deposits, mild atrophy) resolved in 1 to 2 months; recurrence was 4% to 31% [15]. With blue laser plus steroid, complete regression was 95.2% for hemorrhagic vs 62.5% for nonhemorrhagic polyps (29 patients) [16].",
+    "**Office lasers overall:** complications 2.4% across benign lesions [17]. Office techniques induce regression rather than removing the lesion [20].",
+    "**After surgery:** an RCT of 40 patients found surgery plus voice therapy improved phonation time more than surgery alone [11]; a cohort of 118 found better voice handicap scores with postoperative therapy [12].",
+    "**No routine PPI:** lansoprazole 15 mg twice daily for 2 months after surgery did not improve voice outcomes in an RCT of 48 patients [10]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Speech-language pathologist** before and after surgery [11][7].",
+    "**Primary care or cardiology:** review antithrombotic drugs if the polyp is hemorrhagic (expert practice).",
+    "**Smoking cessation support** for smokers [2]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic OPEN** (Otobrain mnemonic, not from the literature): Observe small, recent polyps; Phonotrauma history; Exophytic lesion at the free edge; Needle (steroid) or laser in the office before excision.",
+    "Polyps can be unilateral or bilateral and are exophytic; nodules are bilateral and symmetric [6][5].",
+    "Small, new polyps in women often go away on their own; give therapy a real trial [8].",
+    "Pitfall: assuming a polyp will not resolve; in one series about 4 in 10 observed polyps resolved [8].",
+    "Pitfall: prescribing PPIs after surgery out of habit [10]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Shift to office care:** office procedures are gaining ground as less costly and less invasive options [2], but head-to-head trials against microlaryngoscopy are still needed [20].",
+    "**Blue laser with steroid** is a new office combination with high regression in hemorrhagic polyps [16].",
+    "**Controversy:** how long to try conservative care before surgery; most resolutions occur within 8 months [8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 42-year-old male auctioneer has hoarseness that began after a loud weekend. There is a red, unilateral polyp at the anterior free edge. Voice therapy for 3 months shrinks it only slightly, so he chooses office KTP photoangiolysis and returns to work in days. (Composite case.)",
+    "**Atypical:** a 35-year-old woman with a small gelatinous polyp of 4 weeks' duration is booked for surgery but resolves completely with voice therapy before the date. Lesson: small, recent polyps in women are the likeliest to resolve [8]. (Composite case.)"
+   ]
+  }
+ ]
+}
