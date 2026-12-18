@@ -1,0 +1,121 @@
+# format: slug|kind|front-or-cloze|back (basic only)|extra
+acute-otitis-media|cloze|AAP diagnosis of AOM requires {{c1::moderate to severe bulging}} of the tympanic membrane, or new {{c2::otorrhea}} not due to otitis externa.||Mild bulging counts if ear pain is under 48 hours or there is intense erythema.
+acute-otitis-media|basic|What is the single most useful otoscopic sign of AOM?|Bulging of the tympanic membrane (a red drum alone is not AOM).|
+acute-otitis-media|cloze|In PCV13-immunized children, the leading AOM pathogen is now {{c1::H influenzae}}.||100% of M catarrhalis isolates made beta-lactamase.
+acute-otitis-media|cloze|First-line AOM antibiotic: high-dose amoxicillin {{c1::80 to 90}} mg/kg/day in 2 doses.||
+acute-otitis-media|basic|When is amoxicillin-clavulanate first line for AOM?|Amoxicillin in the past 30 days, or concurrent purulent conjunctivitis.|
+acute-otitis-media|cloze|In children 6 to 23 months, a {{c1::5}}-day course of amoxicillin-clavulanate failed more often than {{c2::10}} days (34% vs 16%).||Hoberman 2016, NEJM.
+acute-otitis-media|cloze|Antibiotics vs placebo in AOM: no effect on pain at {{c1::24 hours}}; NNT {{c2::20}} for pain at 2 to 3 days.||One extra adverse event per 14 children treated.
+acute-otitis-media|cloze|A wait-and-see prescription went unfilled by {{c1::62%}} of parents, with no difference in pain or fever.||Spiro 2006, JAMA.
+acute-otitis-media|basic|Recurrent AOM definition for considering tubes?|3 episodes in 6 months, or 4 in 12 months with 1 in the last 6 months; tubes only if effusion is present at evaluation.|
+acute-otitis-media|cloze|In children 6 to 35 months, tympanostomy tubes {{c1::did not}} lower the 2-year rate of AOM episodes compared with medical management.||Hoberman 2021, NEJM.
+acute-otitis-media|cloze|Tube otorrhea should be treated with {{c1::topical antibiotic drops}} only, not oral antibiotics.||Strong recommendation, AAO-HNSF 2022.
+acute-otitis-media|basic|Red flags for complicated AOM?|Postauricular swelling or protruding pinna (mastoiditis), facial weakness, vertigo, neck stiffness or altered consciousness.|
+chronic-suppurative-otitis-media|cloze|CSOM is persistent otorrhea through a {{c1::tympanic membrane perforation}}, classically lasting more than {{c2::6 weeks}}.||
+chronic-suppurative-otitis-media|cloze|The two leading CSOM pathogens are {{c1::Pseudomonas aeruginosa}} and {{c2::Staphylococcus aureus}}, often in biofilms.||
+chronic-suppurative-otitis-media|basic|First-line treatment of uncomplicated CSOM?|Aural toilet plus topical quinolone drops.|
+chronic-suppurative-otitis-media|cloze|Topical ciprofloxacin with aural toilet dried {{c1::84%}} of ears vs {{c2::12%}} with placebo at 1 to 2 weeks.||Single small trial, very low certainty (Cochrane 2025).
+chronic-suppurative-otitis-media|cloze|Adding oral ciprofloxacin to ciprofloxacin drops gives {{c1::little or no}} added benefit (RR 1.05).||
+chronic-suppurative-otitis-media|basic|Why avoid aminoglycoside drops in CSOM?|They can be ototoxic through a perforation; quinolones are not.|
+chronic-suppurative-otitis-media|cloze|Tubotympanic CSOM has a {{c1::central}} perforation; atticoantral ("danger") CSOM involves the attic and is linked to {{c2::cholesteatoma}}.||
+chronic-suppurative-otitis-media|cloze|Cartilage tympanoplasty grafts take in {{c1::92%}} vs {{c2::82%}} for temporalis fascia, with similar hearing.||NNT about 11 (Jalali 2017).
+chronic-suppurative-otitis-media|cloze|Non-EPI DWI MRI detects cholesteatoma with pooled sensitivity {{c1::91%}} and specificity {{c2::92%}}.||
+chronic-suppurative-otitis-media|basic|Indications for surgery in CSOM?|Otorrhea despite 4 to 6 weeks of treatment, nonhealing perforation, cholesteatoma, conductive loss, coalescent mastoiditis.|
+chronic-suppurative-otitis-media|cloze|Global CSOM prevalence is about {{c1::3.8%}}, or 297 million people, 85% in low- and middle-income countries.||Onifade 2025.
+chronic-suppurative-otitis-media|basic|Refractory otorrhea with bleeding and pain in an older adult: what must you exclude?|Squamous cell carcinoma (biopsy).|
+otitis-externa|cloze|The two main bacteria in acute otitis externa are {{c1::P aeruginosa}} and {{c2::S aureus}}.||
+otitis-externa|basic|Classic exam sign of otitis externa?|Pain with tragal pressure or pinna traction, with a red, swollen canal and debris.|
+otitis-externa|cloze|Do not give {{c1::oral antibiotics}} for uncomplicated diffuse otitis externa (strong recommendation).||Only for spread beyond the canal or high-risk hosts.
+otitis-externa|cloze|If the drum may be perforated or a tube is present, use {{c1::non-ototoxic (quinolone)}} drops.||
+otitis-externa|basic|What do you do if the canal is swollen shut?|Aural toilet and place a wick so drops reach the canal.|
+otitis-externa|cloze|Reassess otitis externa that does not improve within {{c1::48 to 72 hours}}.||Confirm the diagnosis, clean, culture, consider fungus.
+otitis-externa|cloze|Antibiotic-steroid drops vs placebo: OR {{c1::11}} for cure; no meaningful difference between topical agents.||Kaushik 2010 Cochrane.
+otitis-externa|basic|Pathognomonic exam finding of Pseudomonas necrotizing otitis externa?|Granulation tissue at the bony-cartilaginous junction of the canal floor.|
+otitis-externa|cloze|The cranial nerve most often involved in necrotizing otitis externa is the {{c1::facial nerve}} (about 21% of cases).||
+otitis-externa|basic|Which labs track response in necrotizing otitis externa?|ESR and CRP.|
+otitis-externa|cloze|First-line systemic therapy for necrotizing otitis externa is an antipseudomonal {{c1::fluoroquinolone}} plus tight glucose control.||
+otitis-externa|cloze|Topical therapies for otomycosis eradicate it in about {{c1::74%}} of patients; {{c2::clotrimazole}} is the most used.||
+eustachian-tube-dysfunction|basic|Three phenotypes of Eustachian tube dysfunction?|Dilatory (obstructive), baro-challenge-induced, and patulous.|
+eustachian-tube-dysfunction|cloze|The Eustachian tube opens with swallowing through the {{c1::tensor veli palatini}}.||
+eustachian-tube-dysfunction|cloze|A type {{c1::C}} tympanogram supports negative middle ear pressure in dilatory ETD.||It is not diagnostic on its own.
+eustachian-tube-dysfunction|basic|Hallmark symptom of patulous ETD?|Autophony of voice and breathing, better lying down; drum moves with breathing.|
+eustachian-tube-dysfunction|basic|Adult with persistent unilateral middle ear effusion: next step?|Nasopharyngoscopy to exclude a mass, including nasopharyngeal carcinoma.|
+eustachian-tube-dysfunction|cloze|Chronic ETD is defined as symptoms lasting more than {{c1::3 months}}.||Warrants specialist assessment.
+eustachian-tube-dysfunction|cloze|The ETDQ-7 measures {{c1::symptom burden}} but cannot diagnose ETD alone.||
+eustachian-tube-dysfunction|cloze|In the Poe RCT, balloon dilation normalized the tympanogram at 6 weeks in {{c1::51.8%}} vs {{c2::13.9%}} with medical care.||
+eustachian-tube-dysfunction|basic|Which ETD phenotype must never get balloon dilation or decongestants?|Patulous ETD.|
+eustachian-tube-dysfunction|cloze|A single RCT found {{c1::nasal steroids}} did not improve symptoms or middle ear function in ETD.||Treat allergy for its own sake.
+eustachian-tube-dysfunction|cloze|Rapid weight loss, including with {{c1::GLP-1 agonists}}, can cause patulous ETD.||Loss of tubal cushion bulk.
+eustachian-tube-dysfunction|basic|What conditions mimic ETD aural fullness?|TMJ disorders, inner ear disease (Ménière, sudden loss) and superior canal dehiscence.|
+tympanic-membrane-perforation|cloze|About {{c1::80%}} of tympanic membrane perforations heal spontaneously.||
+tympanic-membrane-perforation|basic|Initial care of an acute traumatic perforation?|Keep the ear dry, avoid oral steroids, no routine oral antibiotics, check for inner ear injury.|
+tympanic-membrane-perforation|cloze|Ofloxacin drops for traumatic perforations raised closure (RR {{c1::1.18}}) and sped healing by about {{c2::18}} days.||Kutbi 2024.
+tympanic-membrane-perforation|basic|After trauma, which findings suggest inner ear or temporal bone injury?|Vertigo, nystagmus, sensorineural loss or facial weakness.|
+tympanic-membrane-perforation|cloze|Persistent perforation follows {{c1::2.2%}} of short-term and {{c2::16.6%}} of long-term tympanostomy tubes.||Kay 2001.
+tympanic-membrane-perforation|cloze|Type I tympanoplasty closes {{c1::86.6%}} of perforations; children fail {{c2::5.8%}} more often.||Tan 2016, 26,097 patients.
+tympanic-membrane-perforation|cloze|In children, tympanoplasty failure is predicted by large perforations and an abnormal {{c1::contralateral ear}}, not age.||Hardman 2015.
+tympanic-membrane-perforation|basic|Conductive loss bigger than the hole predicts: what does it suggest?|Ossicular discontinuity or injury.|
+tympanic-membrane-perforation|cloze|For moderate to large traumatic perforations, {{c1::FGF-2}} with gelfoam ranked highest in a network meta-analysis.||Exploratory evidence.
+tympanic-membrane-perforation|cloze|Paper patching healed {{c1::92% to 93%}} of small acute perforations vs 67% to 97% with watchful waiting.||
+tympanic-membrane-perforation|basic|Which drops must be avoided through a perforation?|Aminoglycoside and alcohol-based drops.|
+tympanic-membrane-perforation|cloze|The thin {{c1::pars tensa}}, especially the anteroinferior quadrant, is most vulnerable to tears.||
+cholesteatoma|cloze|Primary acquired cholesteatoma starts as a {{c1::pars flaccida}} retraction pocket filling Prussak space.||
+cholesteatoma|basic|Four theories of acquired cholesteatoma?|Retraction pocket (invagination), epithelial migration, squamous metaplasia, basal cell hyperplasia.|
+cholesteatoma|cloze|Bone erosion in cholesteatoma is driven by matrix metalloproteinases and {{c1::RANKL}}-mediated osteoclast activation.||
+cholesteatoma|basic|Classic history of cholesteatoma?|Scant, foul, recurrent otorrhea with progressive hearing loss.|
+cholesteatoma|cloze|Congenital cholesteatoma is a white mass behind an {{c1::intact}} drum with no history of otitis media.||
+cholesteatoma|cloze|The labyrinthine fistula most often involves the {{c1::lateral}} semicircular canal.||Presents with vertigo.
+cholesteatoma|cloze|Recurrence after canal wall down is about {{c1::7%}} vs {{c2::16%}} after canal wall up.||Massoud 2025, 12,819 patients.
+cholesteatoma|cloze|Cumulative cholesteatoma recurrence reaches {{c1::39%}} at 15 years.||Long follow-up is needed.
+cholesteatoma|basic|Best imaging to detect residual or recurrent cholesteatoma?|Non-EPI diffusion-weighted MRI (sensitivity 91%, specificity 92%).|
+cholesteatoma|cloze|Endoscopic-guided resection lowers residual cholesteatoma (RR {{c1::0.65}}).||Giffoni 2025.
+cholesteatoma|cloze|In children, {{c1::7% to 10%}} have or develop cholesteatoma in the other ear.||Always examine the contralateral ear.
+cholesteatoma|basic|EAONO/JOS stages I to IV?|I one site; II two or more sites; III extracranial complications; IV intracranial complications.|
+otosclerosis|cloze|Otosclerosis starts at the {{c1::fissula ante fenestram}}, fixing the anterior stapes footplate.||
+otosclerosis|cloze|Histologic otosclerosis is found in up to {{c1::12%}} of White people, but only 0.3% to 0.4% have symptoms.||
+otosclerosis|cloze|The {{c1::Carhart notch}} is an apparent bone-conduction dip at {{c2::2 kHz}} from lost ossicular resonance.||
+otosclerosis|basic|What is the Schwartze sign?|A reddish blush on the promontory seen through the drum (about 10% of cases).|
+otosclerosis|basic|Paracusis of Willis?|Hearing speech better in noisy surroundings, typical of otosclerosis.|
+otosclerosis|cloze|Typical tympanogram in otosclerosis: type {{c1::As}}, with {{c2::absent}} stapedial reflexes.||
+otosclerosis|basic|Conductive gap with present stapedial reflexes: what should you suspect?|A third window lesion such as superior canal dehiscence, not otosclerosis.|
+otosclerosis|cloze|Stapes surgery closes the air-bone gap in about {{c1::90%}} of primary and {{c2::70%}} of revision cases.||
+otosclerosis|basic|Absolute contraindications to stapes surgery?|Only hearing ear, active infection, active Ménière disease, occupations needing intact balance.|
+otosclerosis|cloze|Endoscopic stapedotomy reduces {{c1::dysgeusia}} (RR 0.33) with equal hearing gain.||Albazee 2025, 11 RCTs.
+otosclerosis|cloze|CT sensitivity for otosclerosis ranges {{c1::60% to 95%}}; it adds little in typical cases.||
+otosclerosis|cloze|Cochlear implants in far advanced otosclerosis cause {{c1::facial nerve stimulation}} in about 18%.||
+meniere-disease|cloze|Definite Ménière vertigo attacks last {{c1::20 minutes to 12 hours}}.||Bárány / AAO-HNS criteria.
+meniere-disease|basic|What is required for definite Ménière disease?|2 or more vertigo attacks of 20 min to 12 h, audiometric low- to mid-frequency SNHL in the ear, and fluctuating aural symptoms in that ear.|
+meniere-disease|cloze|Endolymphatic hydrops is found in {{c1::97%}} of Ménière temporal bones, but also in people without symptoms.||
+meniere-disease|basic|What is a Tumarkin crisis?|A sudden drop attack without loss of consciousness, from otolith involvement in late Ménière disease.|
+meniere-disease|cloze|Bilateral Ménière disease develops in up to {{c1::35%}} at 10 years and {{c2::47%}} at 20 years.||
+meniere-disease|basic|Most common mimic of Ménière disease?|Vestibular migraine.|
+meniere-disease|cloze|In the BEMED trial, betahistine {{c1::did not}} reduce attacks vs placebo.||All arms improved (placebo effect and natural course).
+meniere-disease|cloze|Intratympanic methylprednisolone and gentamicin cut attacks by {{c1::90%}} and {{c2::87%}}, with no significant difference.||Patel 2016, Lancet.
+meniere-disease|cloze|Intratympanic gentamicin gives better vertigo control than steroid; steroid gives better {{c1::hearing}}.||
+meniere-disease|cloze|Recommended sodium intake in Ménière disease: {{c1::1,500 to 2,300}} mg a day.||No trial proves it prevents attacks.
+meniere-disease|cloze|Delayed gadolinium MRI (perilymphatic enhancement plus hydrops) has {{c1::87%}} sensitivity and {{c2::91%}} specificity.||Connor 2023.
+meniere-disease|basic|Ablative option for disabling vertigo with nonserviceable hearing?|Labyrinthectomy.|
+vestibular-schwannoma|cloze|Vestibular schwannoma arises from loss of the {{c1::NF2}} gene and its protein merlin.||
+vestibular-schwannoma|basic|Classic presentation of vestibular schwannoma?|Asymmetric SNHL with poor word recognition, unilateral tinnitus, imbalance.|
+vestibular-schwannoma|cloze|Clinical prevalence is about 1 in {{c1::2,000}} adults and 1 in {{c2::500}} people aged 70 or older.||Marinelli 2019.
+vestibular-schwannoma|cloze|MRI finds a vestibular schwannoma in only about {{c1::1% to 3%}} of patients scanned for asymmetric loss, tinnitus or sudden loss.||CNS 2026.
+vestibular-schwannoma|cloze|ABR sensitivity for tumors under 1 cm is only {{c1::85.8%}}.||Not reliable to exclude small tumors.
+vestibular-schwannoma|basic|Diagnostic gold standard for vestibular schwannoma?|Gadolinium-enhanced MRI of the internal auditory canals.|
+vestibular-schwannoma|cloze|For small tumors, {{c1::observation}} with serial MRI is weighed against radiosurgery.||Large tumors with compression need surgery.
+vestibular-schwannoma|cloze|Radiosurgery is {{c1::not superior}} to observation for hearing preservation in tumors under 2 cm.||CNS 2026 guideline.
+vestibular-schwannoma|cloze|Serviceable hearing at 10 years: {{c1::18.1%}} after radiosurgery vs {{c2::74.5%}} after hearing preservation microsurgery.||Selected patients.
+vestibular-schwannoma|basic|Which surgical approach sacrifices hearing?|Translabyrinthine.|
+vestibular-schwannoma|cloze|The only drug with a role in vestibular schwannoma is {{c1::bevacizumab}} in NF2-related schwannomatosis.||
+vestibular-schwannoma|basic|Does one episode of growth on observation mean the tumor will keep growing?|No; many pause (5-year growth-free 22% to 32% after first growth).|
+benign-paroxysmal-positional-vertigo|cloze|The lifetime prevalence of BPPV is {{c1::2.4%}}.||von Brevern 2007.
+benign-paroxysmal-positional-vertigo|basic|Dix-Hallpike findings in right posterior canal BPPV?|Torsional upbeating nystagmus with the right ear down, after a short latency, lasting under 60 s and fatiguing.|
+benign-paroxysmal-positional-vertigo|cloze|BPPV most often affects the {{c1::posterior}} semicircular canal.||
+benign-paroxysmal-positional-vertigo|basic|Canalolithiasis vs cupulolithiasis?|Free otoconia in the canal (brief nystagmus) vs otoconia stuck to the cupula (nystagmus persists while the position is held).|
+benign-paroxysmal-positional-vertigo|cloze|Test for lateral canal BPPV with the {{c1::supine roll test}}.||Use it if Dix-Hallpike shows horizontal or no nystagmus.
+benign-paroxysmal-positional-vertigo|cloze|Epley vs sham: complete resolution {{c1::56%}} vs {{c2::21%}}.||Hilton 2014 Cochrane.
+benign-paroxysmal-positional-vertigo|basic|Postural restrictions after canalith repositioning?|None (strong recommendation against).|
+benign-paroxysmal-positional-vertigo|cloze|The guideline recommends {{c1::against}} routine vestibular suppressants and imaging in typical BPPV.||
+benign-paroxysmal-positional-vertigo|basic|Positional nystagmus red flags for a central cause?|Pure downbeat or direction-changing nystagmus without latency or fatigue, other neurologic signs, failure of repeated maneuvers.|
+benign-paroxysmal-positional-vertigo|cloze|The most common secondary cause of BPPV is {{c1::head trauma}}.||7% to 17% of cases.
+benign-paroxysmal-positional-vertigo|cloze|Vitamin D and calcium in patients with low vitamin D cut BPPV recurrences with NNT {{c1::3.7}}.||Jeong 2020, Neurology.
+benign-paroxysmal-positional-vertigo|cloze|Reassess BPPV patients within {{c1::1 month}} of observation or treatment.||
