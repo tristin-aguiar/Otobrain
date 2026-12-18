@@ -314,10 +314,6 @@ function renderField(f: Field, v: any) {
   }
 }
 
-// Entries that show flashcards and references as dropdowns at the bottom.
-// Trial on one entry first (Tristin's review); add slugs once approved.
-const DROPDOWN_SLUGS = new Set(["unilateral-vocal-fold-paralysis"]);
-
 export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { sectionKey: string; slug: string; filter?: string; depth?: string; tab?: string }) {
   const sec = getSection(sectionKey);
   if (sec.key === "consult-guides") return <ConsultGuideEntry slug={slug} quick={depth === "quick"} />;
@@ -445,7 +441,7 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
               {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
                 <div className="empty">This {sec.noun} has no content yet.</div>
               )}
-              {itemType && DROPDOWN_SLUGS.has(slug) ? (
+              {itemType === "pathology" ? (
                 <>
                   <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
                   <ReferencesDropdown count={sources.length}>
