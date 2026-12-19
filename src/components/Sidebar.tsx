@@ -27,13 +27,13 @@ export const isActive = (path: string, href: string) =>
 
 const Brand = () => (
   <Link href="/" className="brand">
-    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+    <svg className="brand-logo" viewBox="0 0 28 28" aria-hidden="true">
       <rect x="1" y="1" width="26" height="26" rx="7" fill="var(--accent)" />
       <path d="M10 19c0-6 2-10 5-10s4 2 4 4-2 3-3 4-1 3-3 3" fill="none" stroke="var(--on-accent)" strokeWidth="2" strokeLinecap="round" />
     </svg>
-    <span style={{ display: "flex", flexDirection: "column" }}>
+    <span className="brand-text">
       <span className="brand-name">Otobrain</span>
-      <span className="small muted" style={{ fontSize: 12 }}>Otolaryngology–HNS</span>
+      <span className="brand-sub">Otolaryngology–HNS</span>
     </span>
   </Link>
 );
