@@ -352,3 +352,54 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 .entry-card-list{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:14px}
 .entry-card-list>li{padding-bottom:12px;border-bottom:1px solid var(--line, #e5e7eb)}
 .entry-answer summary{cursor:pointer;color:var(--muted2);margin-top:4px}
+
+/* Home: week in review beside a small calendar that can expand */
+.home.home-wide{max-width:1160px}
+.home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+.home-main,.home-side{display:flex;flex-direction:column;gap:28px;min-width:0}
+@media (min-width:1100px){
+  .home-grid{grid-template-columns:minmax(0,1fr) 360px}
+  .home-side{grid-column:2;grid-row:1;position:sticky;top:16px}
+  .home-main{grid-column:1;grid-row:1}
+}
+.review{gap:14px}
+.review-title{font-size:20px;font-weight:600;line-height:1.3}
+.review-dates{font-size:14px;font-weight:500;margin-left:6px}
+.review-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.review-stat{display:flex;flex-direction:column;gap:2px;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--ink)}
+.review-stat:hover{border-color:var(--accent);color:var(--ink)}
+.review-num{font-size:22px;font-weight:650;line-height:1.2;font-variant-numeric:tabular-nums}
+.review-lbl{font-size:12px;color:var(--muted)}
+.review-feature{text-decoration:none;color:var(--ink);border-left:4px solid var(--accent);padding:20px 22px}
+.review-feature:hover{color:var(--ink);border-color:var(--accent)}
+.review-feature-title{font-size:23px;font-weight:600;line-height:1.25}
+.review-feature-body{font-size:15px;color:var(--muted2)}
+.review-extras{display:flex;flex-wrap:wrap;gap:14px;align-items:stretch}
+.mini-cal{padding:14px 14px 0;gap:8px;overflow:hidden}
+.mini-cal-title{font-size:16px;font-weight:600}
+.mini-cal-title a{color:var(--ink);text-decoration:none}
+.mini-cal-title a:hover{color:var(--accent-ink)}
+.mini-cal .btn-sm{min-height:30px;padding:0 9px}
+.mini-grid .cal-head span{padding:4px 0;text-align:center;border-bottom:0}
+.mini-grid .cal-week+.cal-week .cal-cell{border-top:0}
+.mini-grid .cal-cell{min-height:40px;align-items:center;justify-content:flex-start;gap:2px;padding:2px 0;border-left:0;border-radius:8px}
+.mini-grid .cal-num{width:28px;height:28px;font-size:13px}
+.mini-grid .cal-cell.out{background:transparent}
+.mini-dots{display:flex;min-height:6px}
+.mini-legend{margin:0 -14px;padding:8px 14px;gap:10px}
+.mini-overlay{position:fixed;inset:0;z-index:60;background:rgba(10,16,20,.45);display:flex;align-items:stretch;justify-content:center;padding:24px}
+.mini-panel{background:var(--bg);border:1px solid var(--border);border-radius:16px;width:100%;max-width:1280px;display:flex;flex-direction:column;gap:14px;padding:18px 20px;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.mini-big-grid{flex:1;display:flex;flex-direction:column}
+.mini-big-grid .cal-week{flex:1}
+.mini-big-grid .cal-cell{min-height:96px}
+.mini-big-grid .cal-dots{display:none}
+@media (max-width:699px){
+  .review-stats{gap:8px}
+  .review-stat{padding:10px}
+  .review-num{font-size:19px}
+  .review-feature-title{font-size:20px}
+  .mini-overlay{padding:0}
+  .mini-panel{border-radius:0;padding:14px 12px calc(14px + env(safe-area-inset-bottom));padding-top:calc(14px + env(safe-area-inset-top))}
+  .mini-big-grid .cal-cell{min-height:64px}
+  .mini-big-grid .cal-dots{display:flex}
+}
