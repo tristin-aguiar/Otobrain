@@ -1,0 +1,252 @@
+{
+ "slug": "follicular-thyroid-carcinoma",
+ "name": "Follicular thyroid cancer",
+ "subsite": 8,
+ "subspecialty": "Head & neck",
+ "icd10": "C73",
+ "board_yield": "high",
+ "definition": "Follicular thyroid carcinoma, a RAS-like differentiated thyroid cancer defined by capsular or vascular invasion; spreads by blood to lung and bone, and its risk depends on the subtype and the number of invaded vessels.",
+ "refs": [
+  {
+   "key": "baloch2022",
+   "pmid": "35288841",
+   "authors": "Baloch ZW, Asa SL, Barletta JA, et al",
+   "title": "Overview of the 2022 WHO Classification of Thyroid Neoplasms",
+   "journal": "Endocr Pathol",
+   "year": 2022,
+   "design": "WHO 2022 classification overview",
+   "level": "5",
+   "doi": "10.1007/s12022-022-09707-3",
+   "key_article": true
+  },
+  {
+   "key": "juhlin2023",
+   "pmid": "36445235",
+   "authors": "Juhlin CC, Mete O, Baloch ZW",
+   "title": "The 2022 WHO classification of thyroid tumors: novel concepts in nomenclature and grading",
+   "journal": "Endocr Relat Cancer",
+   "year": 2023,
+   "design": "Review of WHO 2022 nomenclature and grading",
+   "level": "5",
+   "doi": "10.1530/ERC-22-0293"
+  },
+  {
+   "key": "ito2024",
+   "pmid": "39213599",
+   "authors": "Ito Y, Miyauchi A",
+   "title": "Prognostic factors of papillary and follicular carcinomas based on pre-, intra-, and post-operative findings",
+   "journal": "Eur Thyroid J",
+   "year": 2024,
+   "design": "Narrative review of prognostic factors",
+   "level": "5",
+   "doi": "10.1530/ETJ-24-0196",
+   "key_article": true
+  },
+  {
+   "key": "yamazaki2024",
+   "pmid": "38006314",
+   "authors": "Yamazaki H, Sugino K, Katoh R, et al",
+   "title": "Role of the Degree of Vascular Invasion in Predicting Prognosis of Follicular Thyroid Carcinoma",
+   "journal": "J Clin Endocrinol Metab",
+   "year": 2024,
+   "design": "Retrospective cohort, 474 patients",
+   "level": "3",
+   "doi": "10.1210/clinem/dgad689",
+   "key_article": true
+  },
+  {
+   "key": "yamazaki2022",
+   "pmid": "35169976",
+   "authors": "Yamazaki H, Katoh R, Sugino K, et al",
+   "title": "Encapsulated Angioinvasive Follicular Thyroid Carcinoma: Prognostic Impact of the Extent of Vascular Invasion",
+   "journal": "Ann Surg Oncol",
+   "year": 2022,
+   "design": "Retrospective cohort, 264 encapsulated angioinvasive FTC",
+   "level": "3",
+   "doi": "10.1245/s10434-022-11401-x",
+   "key_article": true
+  },
+  {
+   "key": "leong2023",
+   "pmid": "36031639",
+   "authors": "Leong D, Gill AJ, Turchini J, et al",
+   "title": "The Prognostic Impact of Extent of Vascular Invasion in Follicular Thyroid Carcinoma",
+   "journal": "World J Surg",
+   "year": 2023,
+   "design": "Retrospective cohort, 292 patients",
+   "level": "3",
+   "doi": "10.1007/s00268-022-06696-6",
+   "key_article": true
+  },
+  {
+   "key": "haugen2016",
+   "pmid": "26462967",
+   "authors": "Haugen BR, Alexander EK, Bible KC, et al",
+   "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+   "journal": "Thyroid",
+   "year": 2016,
+   "design": "ATA clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1089/thy.2015.0020",
+   "key_article": true
+  },
+  {
+   "key": "ali2023",
+   "pmid": "37427847",
+   "authors": "Ali SZ, Baloch ZW, Cochand-Priollet B, et al",
+   "title": "The 2023 Bethesda System for Reporting Thyroid Cytopathology",
+   "journal": "Thyroid",
+   "year": 2023,
+   "design": "Bethesda System 3rd edition (consensus)",
+   "level": "5",
+   "doi": "10.1089/thy.2023.0141",
+   "key_article": true
+  },
+  {
+   "key": "steward2019",
+   "pmid": "30419129",
+   "authors": "Steward DL, Carty SE, Sippel RS, et al",
+   "title": "Performance of a Multigene Genomic Classifier in Thyroid Nodules With Indeterminate Cytology: A Prospective Blinded Multicenter Study",
+   "journal": "JAMA Oncol",
+   "year": 2019,
+   "design": "Prospective blinded multicenter diagnostic study, 286 nodules",
+   "level": "2",
+   "doi": "10.1001/jamaoncol.2018.4616",
+   "key_article": true
+  },
+  {
+   "key": "perrier2018",
+   "pmid": "29092098",
+   "authors": "Perrier ND, Brierley JD, Tuttle RM",
+   "title": "Differentiated and anaplastic thyroid carcinoma: Major changes in the American Joint Committee on Cancer eighth edition cancer staging manual",
+   "journal": "CA Cancer J Clin",
+   "year": 2018,
+   "design": "AJCC 8th edition staging review",
+   "level": "5",
+   "doi": "10.3322/caac.21439",
+   "key_article": true
+  },
+  {
+   "key": "tondi2024",
+   "pmid": "38244615",
+   "authors": "Tondi Resta I, Gubbiotti MA, Montone KT, et al",
+   "title": "Differentiated high grade thyroid carcinomas: Diagnostic consideration and clinical features",
+   "journal": "Hum Pathol",
+   "year": 2024,
+   "design": "Institutional series and systematic review, 32 cases",
+   "level": "4",
+   "doi": "10.1016/j.humpath.2024.01.002"
+  },
+  {
+   "key": "schlumberger2015",
+   "pmid": "25671254",
+   "authors": "Schlumberger M, Tahara M, Wirth LJ, et al",
+   "title": "Lenvatinib versus placebo in radioiodine-refractory thyroid cancer",
+   "journal": "N Engl J Med",
+   "year": 2015,
+   "design": "Phase 3 RCT (SELECT), 392 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1406470",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency (standard teaching):** the second most common differentiated thyroid cancer, roughly 5% to 10% of cases; more common in iodine-deficient regions; peaks in the 40s to 60s, more often in women.",
+    "**Subtype mix:** in 474 resected cases, 30% were minimally invasive, 55% encapsulated angioinvasive and 16% widely invasive [4].",
+    "**Oncocytic carcinoma (standard teaching):** formerly Hürthle cell carcinoma; now a separate entity, older patients, more often radioiodine-resistant."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** follicular carcinoma is a RAS-like malignancy, with invasive encapsulated follicular variant PTC; papillary carcinomas are BRAF-like [1].",
+    "**Other drivers (standard teaching):** PAX8-PPARG fusion, PTEN and TERT promoter mutations; TERT marks aggressive disease.",
+    "**Diagnosis needs invasion:** capsular or vascular invasion separates carcinoma from follicular adenoma, so cytology cannot make the diagnosis [3].",
+    "**Spread:** hematogenous, to lung and bone, rather than lymphatic; nodal metastasis is uncommon [3].",
+    "**High grade:** tumors with necrosis or high mitotic count are now differentiated high-grade thyroid carcinoma [2], an aggressive group [11]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Typical (standard teaching):** solitary, painless, often larger nodule; euthyroid.",
+    "**Distant metastasis first (standard teaching):** a pathologic fracture or lytic bone lesion, or lung nodules, can be the first sign.",
+    "**Red flags:** rapid growth, fixation, hoarseness, bone pain (standard teaching)."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Follicular adenoma, follicular nodular disease (adenomatous nodules), NIFTP, follicular variant PTC, oncocytic adenoma or carcinoma** [1].",
+    "**Metastasis to the thyroid** (renal cell carcinoma) and parathyroid adenoma can mimic a follicular lesion (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Ultrasound, TSH and FNA:** a follicular lesion is usually reported as Bethesda IV (follicular neoplasm) [8].",
+    "**Bethesda IV risk of malignancy (2023 average about 30%; from the Bethesda manual, check against the source)** [8].",
+    "**Molecular testing of Bethesda III or IV:** ThyroSeq v3 sensitivity 94%, specificity 82%, NPV 97%, PPV 66%; may avoid diagnostic surgery in up to 61% [9].",
+    "**Staging (AJCC 8th):** same T, N, M and age 55 cutoff as papillary cancer; under 55 stage I, or II with distant metastasis; 55 or older, T3a over 4 cm confined is stage II, T4a stage III, T4b IVA, M1 IVB [10].",
+    "**Pathology report:** subtype (minimally invasive, encapsulated angioinvasive, widely invasive) and number of vessels invaded [1][4].",
+    "**Distant disease:** chest CT, bone imaging when symptomatic, and post-therapy radioiodine scan [7]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Bethesda IV: molecular testing or diagnostic lobectomy [7][9]. Evidence: level 2.",
+    "**Step 2.** Minimally invasive FTC after lobectomy: no completion surgery needed in most patients [7][4]. Evidence: level 3.",
+    "**Step 3.** Encapsulated angioinvasive FTC: completion thyroidectomy and radioiodine are favored with extensive vascular invasion (2 or more vessels in one series, 4 or more in another), age 55 or older, or size over 4 cm [5][6]. Evidence: level 3.",
+    "**Step 4.** Widely invasive FTC or distant metastasis: total thyroidectomy then radioiodine therapy [7]. Evidence: guideline.",
+    "**Step 5.** Radioiodine-refractory progressive disease: lenvatinib or other kinase inhibitors [12]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Outcome by subtype:** 10-year disease-free survival 97.3% (minimally invasive), 84.2% (encapsulated angioinvasive) and 69.9% (widely invasive); vascular invasion of 2 or more vessels HR 6.8 [4].",
+    "**Extent of vascular invasion:** distant metastasis 31.7% with 4 or more foci vs 6.3% with fewer than 4 vs 3.6% for minimally invasive [6].",
+    "**Vascular invasion beats capsular invasion** as a prognostic marker; widely invasive FTC without vascular invasion behaves like minimally invasive FTC [3].",
+    "**Radioiodine:** for distant metastases and high-risk disease; iodine-avid lung metastases in young patients respond best [7].",
+    "**SELECT:** lenvatinib 24 mg daily prolonged PFS (18.3 vs 3.6 months) in radioiodine-refractory differentiated cancer [12].",
+    "**Bone metastases (standard practice):** surgery or stereotactic radiotherapy for symptomatic or weight-bearing lesions; antiresorptive therapy."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Endocrinology and nuclear medicine** for radioiodine and TSH suppression; **pathology** for invasion counts [7].",
+    "**Orthopedics, radiation oncology and medical oncology** for distant disease (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic FOLLICLE** (Otobrain mnemonic, not from the literature): FNA can't tell, Only invasion makes cancer, Lungs and bones not nodes, Lobectomy for minimal invasion, Invasion of vessels drives risk, Completion when angioinvasive, Lenvatinib when refractory, Elderly and big do worse.",
+    "**Pearl:** count the vessels; vascular invasion matters more than capsular invasion [3].",
+    "**Pearl:** age 55 or older plus 2 or more invaded vessels gave 66.4% 10-year disease-free survival [5].",
+    "**Pitfall:** expecting FNA or frozen section to diagnose follicular carcinoma.",
+    "**Pitfall:** a 'thyroid' bone metastasis with no thyroid workup."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**WHO 2022:** oncocytic carcinoma separated from FTC; new differentiated high-grade category [2].",
+    "**Molecular classifiers** reduce diagnostic lobectomies for indeterminate nodules [9].",
+    "**Evidence gap:** the vascular invasion cutoff (2 vs 4 vessels) differs between cohorts, and no trial has tested completion thyroidectomy [5][6]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 46-year-old woman has a 3 cm Bethesda IV nodule; molecular test shows NRAS. Lobectomy shows minimally invasive FTC: observation, no completion surgery [9][4]. (Composite case.)",
+    "**Atypical:** a 68-year-old man presents with a pathologic femur fracture; biopsy shows thyroglobulin-positive follicular carcinoma. Total thyroidectomy, femur fixation and radioiodine: M1, stage IVB [10][7]. (Composite case.)"
+   ]
+  }
+ ]
+}

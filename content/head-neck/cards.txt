@@ -111,3 +111,59 @@ laryngeal-cancer|basic|VA Larynx trial main result?|Induction cisplatin-5FU then
 laryngeal-cancer|basic|T4a laryngeal cancer with cartilage destruction: standard treatment?|Total laryngectomy with neck dissection and adjuvant therapy.|Organ preservation chemoradiation is a pitfall here.
 laryngeal-cancer|basic|Subglottic cancer: which nodal level and organ must you address?|Level VI (paratracheal) nodes and the thyroid.|
 laryngeal-cancer|basic|Options for voice after total laryngectomy?|Tracheoesophageal puncture with voice prosthesis, electrolarynx, esophageal speech.|
+papillary-thyroid-carcinoma|basic|Most common thyroid cancer?|Papillary thyroid carcinoma.|Nearly all of the rise in US thyroid cancer incidence since 1975.
+papillary-thyroid-carcinoma|basic|Classic nuclear and histologic features of PTC?|Nuclear grooves, pseudoinclusions, optically clear (Orphan Annie) nuclei; papillae and psammoma bodies.|
+papillary-thyroid-carcinoma|cloze|AJCC 8 differentiated thyroid cancer: the age cutoff is {{c1::55}} years.||Under 55: stage I, or stage II only with distant metastasis.
+papillary-thyroid-carcinoma|basic|A 40-year-old with PTC and lung metastases: AJCC 8 stage?|Stage II.|Under 55, distant metastasis is the only way to reach stage II.
+papillary-thyroid-carcinoma|cloze|Age 55 or older: gross invasion of strap muscles only = {{c1::T3b}} (stage II); invasion of larynx, trachea, esophagus or RLN = {{c2::T4a}} (stage III).||T4b (prevertebral fascia, encased carotid or IJV) = stage IVA; M1 = IVB.
+papillary-thyroid-carcinoma|cloze|Central compartment nodes (level VI or VII) are {{c1::N1a}}; lateral or retropharyngeal nodes are {{c2::N1b}}.||Check T and N table against the AJCC manual.
+papillary-thyroid-carcinoma|basic|Main oncogenic driver groups in PTC?|BRAF V600E (most common), RET fusions, and RAS in follicular-patterned tumors.|TCGA left only 3.5% without a known driver.
+papillary-thyroid-carcinoma|cloze|PTC-specific mortality with both BRAF V600E and TERT promoter mutations: {{c1::22.7}}% vs 0.6% with neither.||
+papillary-thyroid-carcinoma|basic|What is NIFTP and how is it treated?|Noninvasive follicular thyroid neoplasm with papillary-like nuclear features; lobectomy alone, no radioiodine.|All 109 noninvasive cases were disease-free at a median 13 years.
+papillary-thyroid-carcinoma|basic|Did total thyroidectomy improve survival over lobectomy for 1 to 4 cm PTC?|No (HR 0.96, 61,775 patients).|Adam 2014 NCDB.
+papillary-thyroid-carcinoma|basic|ESTIMABL2 result?|In low-risk DTC, no radioiodine was noninferior to ablation (95.6% vs 95.9% event-free at 3 years).|
+papillary-thyroid-carcinoma|cloze|Active surveillance of small PTC: pooled 5-year growth of 3 mm or more {{c1::5.3}}%, new nodal metastasis {{c2::1.6}}%.||Younger patients progress more often.
+papillary-thyroid-carcinoma|basic|Lenvatinib (SELECT) in radioiodine-refractory DTC: PFS?|18.3 vs 3.6 months with placebo.|Hypertension in 67.8%.
+follicular-thyroid-carcinoma|basic|Why can't FNA diagnose follicular carcinoma?|The diagnosis requires capsular or vascular invasion, seen only on histology.|FNA reads it as Bethesda IV (follicular neoplasm).
+follicular-thyroid-carcinoma|basic|How does follicular carcinoma typically spread?|Hematogenously, to lung and bone; nodal spread is uncommon.|
+follicular-thyroid-carcinoma|basic|Three WHO subtypes of FTC?|Minimally invasive (capsular only), encapsulated angioinvasive, widely invasive.|
+follicular-thyroid-carcinoma|cloze|10-year DFS by FTC subtype: minimally invasive {{c1::97.3}}%, encapsulated angioinvasive {{c2::84.2}}%, widely invasive 69.9%.||
+follicular-thyroid-carcinoma|basic|Which matters more for FTC prognosis: capsular or vascular invasion?|Vascular invasion.|Widely invasive FTC without vascular invasion behaves like minimally invasive.
+follicular-thyroid-carcinoma|cloze|Encapsulated angioinvasive FTC: distant metastasis {{c1::31.7}}% with 4 or more invaded vessels vs 6.3% with fewer than 4.||Leong 2023.
+follicular-thyroid-carcinoma|basic|FTC belongs to which molecular group in WHO 2022?|RAS-like (with invasive encapsulated follicular variant PTC).|Other drivers: PAX8-PPARG, PTEN, TERT.
+follicular-thyroid-carcinoma|cloze|ThyroSeq v3 in Bethesda III and IV nodules: sensitivity {{c1::94}}%, specificity 82%, NPV {{c2::97}}%.||
+follicular-thyroid-carcinoma|basic|Minimally invasive FTC found at lobectomy: completion thyroidectomy?|Usually not needed.|
+follicular-thyroid-carcinoma|basic|Old name for oncocytic carcinoma?|Hürthle cell carcinoma.|Now a separate WHO entity; more often radioiodine-resistant.
+medullary-thyroid-carcinoma|basic|Cell of origin of medullary thyroid carcinoma?|Parafollicular C cells (neural crest), secreting calcitonin and CEA.|No iodine uptake; not TSH-dependent.
+medullary-thyroid-carcinoma|basic|What must be excluded before surgery for MTC?|Pheochromocytoma (plasma or urine metanephrines), plus hyperparathyroidism.|Remove a pheochromocytoma first.
+medullary-thyroid-carcinoma|basic|Which MTC patients need germline RET testing?|Every patient, including apparently sporadic cases.|About 25% of MTC is hereditary.
+medullary-thyroid-carcinoma|basic|Components of MEN2B?|MTC, pheochromocytoma, marfanoid habitus, mucosal neuromas, intestinal ganglioneuromatosis.|RET M918T; no hyperparathyroidism.
+medullary-thyroid-carcinoma|basic|Most reliable diagnostic marker for MTC?|Serum calcitonin (stimulation tests add nothing).|Also measure calcitonin in the FNA washout.
+medullary-thyroid-carcinoma|basic|Standard surgery for MTC without lateral nodes?|Total thyroidectomy with central (level VI) neck dissection.|Add lateral dissection for imaging-positive lateral nodes.
+medullary-thyroid-carcinoma|cloze|Calcitonin or CEA doubling time under {{c1::1 year}} predicts recurrence and death.||CEA doubling time predicts better than calcitonin.
+medullary-thyroid-carcinoma|basic|Role of radioiodine and TSH suppression in MTC?|None; levothyroxine is replacement only.|
+medullary-thyroid-carcinoma|cloze|LIBRETTO-531: selpercatinib vs cabozantinib or vandetanib, 12-month PFS {{c1::86.8% vs 65.7%}} (HR 0.28).||Discontinuation for adverse events 4.7% vs 26.8%.
+medullary-thyroid-carcinoma|cloze|Cabozantinib (EXAM) in progressive MTC: median PFS {{c1::11.2}} vs 4.0 months.||Vandetanib (ZETA): PFS HR 0.46.
+medullary-thyroid-carcinoma|basic|Timing of prophylactic thyroidectomy for RET M918T vs C634 carriers (ATA)?|M918T in the first year of life; C634 by age 5.|Check against the ATA guideline.
+anaplastic-thyroid-carcinoma|basic|AJCC 8 stage of every anaplastic thyroid carcinoma?|Stage IV (IVA intrathyroidal, IVB extrathyroidal or nodal, IVC distant).|
+anaplastic-thyroid-carcinoma|basic|Classic presentation of ATC?|Older patient with a rapidly enlarging, hard, fixed neck mass, hoarseness, dysphagia or stridor.|Often in long-standing goiter or prior DTC.
+anaplastic-thyroid-carcinoma|basic|Which test must be sent immediately once ATC is diagnosed?|BRAF V600E (immunohistochemistry or circulating tumor DNA).|Guides dabrafenib plus trametinib.
+anaplastic-thyroid-carcinoma|cloze|Dabrafenib plus trametinib in BRAF V600E ATC: response rate {{c1::69}}%, 12-month OS 80%.||Dabrafenib 150 mg twice daily, trametinib 2 mg daily.
+anaplastic-thyroid-carcinoma|cloze|ATC 2-year overall survival rose from {{c1::18}}% (2000 to 2013) to {{c2::42}}% (2017 to 2019).||Targeted therapy HR 0.49.
+anaplastic-thyroid-carcinoma|basic|Main rapid-growth thyroid mass to distinguish from ATC, which is treated without surgery?|Thyroid lymphoma (often in Hashimoto thyroiditis).|Core or open biopsy.
+anaplastic-thyroid-carcinoma|basic|WHO 2022: squamous cell carcinoma of the thyroid is now classified as what?|A subtype of anaplastic thyroid carcinoma.|
+anaplastic-thyroid-carcinoma|basic|Role of surgery after neoadjuvant BRAF/MEK therapy in ATC?|Resection of responding disease; 12-month OS 93.6% vs 38.5% without surgery (retrospective).|
+anaplastic-thyroid-carcinoma|cloze|Adding pembrolizumab to dabrafenib-trametinib: median OS {{c1::17.0 vs 9.0}} months (retrospective).||
+anaplastic-thyroid-carcinoma|basic|When should you avoid surgery for ATC up front?|When resection would leave gross disease; debulking delays systemic therapy.|
+benign-thyroid-nodules|cloze|High-frequency ultrasound finds thyroid nodules in about {{c1::68}}% of adults.||Guth 2009.
+benign-thyroid-nodules|basic|First two tests for a thyroid nodule?|TSH and thyroid and neck ultrasound.|Low TSH: radionuclide scan.
+benign-thyroid-nodules|basic|Should a hyperfunctioning (hot) nodule be biopsied?|No; hot nodules are rarely malignant.|
+benign-thyroid-nodules|cloze|Bethesda categories: III = {{c1::atypia of undetermined significance}}; IV = {{c2::follicular neoplasm}}; V = suspicious for malignancy.||
+benign-thyroid-nodules|cloze|Bethesda 2023 average risk of malignancy: II {{c1::4}}%, III 22%, IV 30%, V 74%, VI {{c2::97}}%.||Check against the Bethesda manual.
+benign-thyroid-nodules|cloze|ACR TI-RADS pooled sensitivity {{c1::0.89}}, specificity {{c2::0.70}}.||Best of 5 systems at selecting nodules for FNA.
+benign-thyroid-nodules|cloze|ACR TI-RADS FNA size thresholds: TR3 {{c1::2.5}} cm, TR4 {{c2::1.5}} cm, TR5 {{c3::1.0}} cm.||TR1 and TR2: no FNA.
+benign-thyroid-nodules|cloze|Benign nodules over 5 years: growth in {{c1::15.4}}% of patients, shrinkage in 18.5%, cancer in {{c2::0.3}}%.||Durante 2015.
+benign-thyroid-nodules|basic|Options for a Bethesda III or IV nodule?|Molecular testing, repeat FNA, or diagnostic lobectomy.|
+benign-thyroid-nodules|cloze|Afirma GEC: sensitivity 92%, specificity {{c1::52}}%; GSC raised specificity to {{c2::68}}%.||NPV about 96%.
+benign-thyroid-nodules|basic|Nonsurgical treatment for a symptomatic benign nodule?|Thermal ablation (radiofrequency best), durable over 3 years, complications about 3.8%.|
+benign-thyroid-nodules|basic|Is levothyroxine suppression recommended for benign nodules in iodine-sufficient areas?|No.|

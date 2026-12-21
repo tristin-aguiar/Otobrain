@@ -1,0 +1,263 @@
+{
+ "slug": "benign-thyroid-nodules",
+ "name": "Benign thyroid nodules",
+ "subsite": 8,
+ "subspecialty": "Head & neck",
+ "icd10": "E04.1",
+ "board_yield": "high",
+ "definition": "Thyroid nodules that are benign by cytology, ultrasound pattern or histology; very common, rarely grow or turn out malignant, and are evaluated with TSH, ultrasound risk systems, Bethesda cytology and molecular tests.",
+ "refs": [
+  {
+   "key": "guth2009",
+   "pmid": "19601965",
+   "authors": "Guth S, Theune U, Aberle J, et al",
+   "title": "Very high prevalence of thyroid nodules detected by high frequency (13 MHz) ultrasound examination",
+   "journal": "Eur J Clin Invest",
+   "year": 2009,
+   "design": "Cross-sectional ultrasound screening, 635 adults",
+   "level": "3",
+   "doi": "10.1111/j.1365-2362.2009.02162.x",
+   "key_article": true
+  },
+  {
+   "key": "durante2015",
+   "pmid": "25734734",
+   "authors": "Durante C, Costante G, Lucisano G, et al",
+   "title": "The natural history of benign thyroid nodules",
+   "journal": "JAMA",
+   "year": 2015,
+   "design": "Prospective multicenter cohort, 992 patients",
+   "level": "2",
+   "doi": "10.1001/jama.2015.0956",
+   "key_article": true
+  },
+  {
+   "key": "haugen2016",
+   "pmid": "26462967",
+   "authors": "Haugen BR, Alexander EK, Bible KC, et al",
+   "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+   "journal": "Thyroid",
+   "year": 2016,
+   "design": "ATA clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1089/thy.2015.0020",
+   "key_article": true
+  },
+  {
+   "key": "tessler2017",
+   "pmid": "28372962",
+   "authors": "Tessler FN, Middleton WD, Grant EG, et al",
+   "title": "ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee",
+   "journal": "J Am Coll Radiol",
+   "year": 2017,
+   "design": "ACR TI-RADS white paper (consensus)",
+   "level": "5",
+   "doi": "10.1016/j.jacr.2017.01.046",
+   "key_article": true
+  },
+  {
+   "key": "li2021",
+   "pmid": "32603229",
+   "authors": "Li W, Wang Y, Wen J, et al",
+   "title": "Diagnostic Performance of American College of Radiology TI-RADS: A Systematic Review and Meta-Analysis",
+   "journal": "AJR Am J Roentgenol",
+   "year": 2021,
+   "design": "Systematic review and meta-analysis, 21,882 nodules",
+   "level": "2",
+   "doi": "10.2214/AJR.19.22691",
+   "key_article": true
+  },
+  {
+   "key": "castellana2020",
+   "pmid": "31690937",
+   "authors": "Castellana M, Castellana C, Treglia G, et al",
+   "title": "Performance of Five Ultrasound Risk Stratification Systems in Selecting Thyroid Nodules for FNA",
+   "journal": "J Clin Endocrinol Metab",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 18,750 nodules",
+   "level": "2",
+   "doi": "10.1210/clinem/dgz170"
+  },
+  {
+   "key": "ali2023",
+   "pmid": "37427847",
+   "authors": "Ali SZ, Baloch ZW, Cochand-Priollet B, et al",
+   "title": "The 2023 Bethesda System for Reporting Thyroid Cytopathology",
+   "journal": "Thyroid",
+   "year": 2023,
+   "design": "Bethesda System 3rd edition (consensus)",
+   "level": "5",
+   "doi": "10.1089/thy.2023.0141",
+   "key_article": true
+  },
+  {
+   "key": "alexander2012",
+   "pmid": "22731672",
+   "authors": "Alexander EK, Kennedy GC, Baloch ZW, et al",
+   "title": "Preoperative diagnosis of benign thyroid nodules with indeterminate cytology",
+   "journal": "N Engl J Med",
+   "year": 2012,
+   "design": "Prospective multicenter validation, 265 indeterminate nodules",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1203208",
+   "key_article": true
+  },
+  {
+   "key": "patel2018",
+   "pmid": "29799911",
+   "authors": "Patel KN, Angell TE, Babiarz J, et al",
+   "title": "Performance of a Genomic Sequencing Classifier for the Preoperative Diagnosis of Cytologically Indeterminate Thyroid Nodules",
+   "journal": "JAMA Surg",
+   "year": 2018,
+   "design": "Blinded validation study, 191 samples",
+   "level": "2",
+   "doi": "10.1001/jamasurg.2018.1153",
+   "key_article": true
+  },
+  {
+   "key": "steward2019",
+   "pmid": "30419129",
+   "authors": "Steward DL, Carty SE, Sippel RS, et al",
+   "title": "Performance of a Multigene Genomic Classifier in Thyroid Nodules With Indeterminate Cytology: A Prospective Blinded Multicenter Study",
+   "journal": "JAMA Oncol",
+   "year": 2019,
+   "design": "Prospective blinded multicenter diagnostic study, 286 nodules",
+   "level": "2",
+   "doi": "10.1001/jamaoncol.2018.4616",
+   "key_article": true
+  },
+  {
+   "key": "juhlin2023",
+   "pmid": "36445235",
+   "authors": "Juhlin CC, Mete O, Baloch ZW",
+   "title": "The 2022 WHO classification of thyroid tumors: novel concepts in nomenclature and grading",
+   "journal": "Endocr Relat Cancer",
+   "year": 2023,
+   "design": "Review of WHO 2022 nomenclature and grading",
+   "level": "5",
+   "doi": "10.1530/ERC-22-0293"
+  },
+  {
+   "key": "cho2020",
+   "pmid": "32615718",
+   "authors": "Cho SJ, Baek JH, Chung SR, et al",
+   "title": "Long-Term Results of Thermal Ablation of Benign Thyroid Nodules: A Systematic Review and Meta-Analysis",
+   "journal": "Endocrinol Metab (Seoul)",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, follow-up over 3 years",
+   "level": "2",
+   "doi": "10.3803/EnM.2020.35.2.339",
+   "key_article": true
+  },
+  {
+   "key": "guo2021",
+   "pmid": "33556187",
+   "authors": "Guo DM, Chen Z, Zhai YX, et al",
+   "title": "Comparison of radiofrequency ablation and microwave ablation for benign thyroid nodules: A systematic review and meta-analysis",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": 2021,
+   "design": "Systematic review and meta-analysis, 5 studies",
+   "level": "2",
+   "doi": "10.1111/cen.14438"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Very common:** high-frequency ultrasound found nodules in 68% of adults at a health check, rising with age; 53% were under 5 mm [1].",
+    "**Cancer risk (standard teaching):** about 5% to 15% of nodules that undergo evaluation are malignant; risk is higher with childhood radiation, family history, and in men and the young.",
+    "**Natural history:** over 5 years, only 15.4% of patients with benign nodules had growth, 18.5% had nodules shrink, and cancer was found in 0.3% [2]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Thyroid follicular nodular disease:** WHO 2022 term for the clonal and non-clonal nodules of multinodular goiter [11].",
+    "**Types (standard teaching):** hyperplastic (colloid) nodules, follicular adenoma, cysts and degenerating nodules, thyroiditis-related nodules, and autonomous (hot) nodules from TSH receptor or GNAS mutations.",
+    "**Drivers (standard teaching):** iodine deficiency, TSH stimulation, age, female sex, radiation."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Usually incidental** on imaging or exam; euthyroid (standard teaching).",
+    "**Compressive symptoms:** dysphagia, pressure, cough, or positional dyspnea with large or substernal goiter (standard teaching).",
+    "**Hyperthyroid symptoms** with an autonomous nodule; sudden painful enlargement with hemorrhage into a cyst (standard teaching).",
+    "**Red flags for cancer (standard teaching):** rapid growth, hoarseness, fixation, firm nodes, childhood radiation, family history of thyroid cancer or MEN2."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Thyroid cancer** (papillary, follicular, medullary, anaplastic), **lymphoma, parathyroid adenoma, thyroglossal duct cyst, metastasis** (standard teaching).",
+    "**Thyroiditis:** Hashimoto pseudonodules, subacute thyroiditis (painful, high ESR) (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**First tests:** TSH and dedicated thyroid and neck ultrasound; if TSH is low, do a radionuclide scan, and do not biopsy a hot nodule [3].",
+    "**Ultrasound risk systems:** ACR TI-RADS scores composition, echogenicity, shape, margin and echogenic foci and sets size thresholds for FNA or follow-up [4]; pooled sensitivity 0.89, specificity 0.70 [5]; it selected nodules for FNA best among 5 systems [6].",
+    "**TI-RADS thresholds (from the white paper, check against the source):** TR3 FNA at 2.5 cm or more (follow at 1.5 cm); TR4 FNA at 1.5 cm (follow at 1.0 cm); TR5 FNA at 1.0 cm (follow at 0.5 cm); TR1 and TR2 no FNA [4].",
+    "**ATA patterns (check against the source):** FNA at 1 cm or more for high or intermediate suspicion, 1.5 cm for low suspicion, 2 cm (or observe) for very low suspicion; no FNA for pure cysts [3].",
+    "**Bethesda 2023 categories:** I nondiagnostic, II benign, III atypia of undetermined significance, IV follicular neoplasm, V suspicious for malignancy, VI malignant [7].",
+    "**Bethesda average risk of malignancy (from the Bethesda manual, check against the source):** I 13%, II 4%, III 22%, IV 30%, V 74%, VI 97% [7].",
+    "**Calcitonin** when MTC is suspected; **CT of neck and chest** for substernal goiter or compressive symptoms (standard practice)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Low TSH: scan; hot nodule is treated for hyperthyroidism, not biopsied [3]. Evidence: guideline.",
+    "**Step 2.** FNA by ultrasound pattern and size [4][3]. Evidence: level 2.",
+    "**Step 3.** Bethesda I: repeat FNA under ultrasound; Bethesda II: follow by ultrasound pattern, not routine repeat FNA [3]. Evidence: guideline.",
+    "**Step 4.** Bethesda III or IV: molecular testing, repeat FNA, or diagnostic lobectomy [10][9]. Evidence: level 2.",
+    "**Step 5.** Benign but symptomatic or growing: surgery or thermal ablation [12]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Surveillance:** most benign nodules do not grow over 5 years; growth was linked to multiple nodules, volume over 0.2 mL and male sex [2].",
+    "**Molecular testing:** Afirma gene expression classifier sensitivity 92%, specificity 52% [8]; the genomic sequencing classifier raised specificity to 68% (NPV 96%) [9]; ThyroSeq v3 sensitivity 94%, specificity 82%, NPV 97% [10].",
+    "**Thermal ablation:** durable volume reduction over 3 years, complication rate 3.8%, radiofrequency better than laser [12]; radiofrequency 12-month volume reduction 86.2% vs 80.0% with microwave [13].",
+    "**Surgery (standard practice):** lobectomy for a symptomatic unilateral nodule; total thyroidectomy for large bilateral or substernal goiter.",
+    "**Radioiodine (standard practice):** for toxic nodules or toxic multinodular goiter in selected patients.",
+    "**Levothyroxine suppression** is not recommended for benign nodules in iodine-sufficient areas [3]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Endocrinology** (function, surveillance), **radiology** (ultrasound and FNA), **cytopathology** and **surgery** [3].",
+    "**Interventional ablation** teams where available (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic NODULE** (Otobrain mnemonic, not from the literature): Need a TSH first, Only ultrasound decides FNA, Don't biopsy a hot nodule, Use Bethesda for cytology, Leave most benign nodules alone, Escalate to molecular tests for III and IV.",
+    "**Pearl:** a benign FNA plus low-risk ultrasound rarely hides cancer; 5-year cancer rate 0.3% [2].",
+    "**Pearl:** molecular classifiers have high NPV, so a negative result can spare surgery [10].",
+    "**Pitfall:** biopsying every nodule under 1 cm.",
+    "**Pitfall:** missing a hot nodule because TSH was not checked first."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Thermal ablation** as first-line for symptomatic benign nodules [12].",
+    "**Next-generation classifiers** with higher specificity [9][10].",
+    "**Evidence gap:** TI-RADS thresholds rest on consensus [4], and molecular test PPV depends on local cancer prevalence [10]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 44-year-old woman has an incidental 1.8 cm spongiform nodule (TR2) on carotid ultrasound; TSH normal. No FNA; no routine follow-up needed [4]. (Composite case.)",
+    "**Atypical:** a 39-year-old man has a 2.2 cm solid hypoechoic nodule (TR4), Bethesda III. ThyroSeq is negative (NPV 97%): ultrasound follow-up, no surgery [10]. (Composite case.)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "anaplastic-thyroid-carcinoma",
+ "name": "Anaplastic thyroid cancer",
+ "subsite": 8,
+ "subspecialty": "Head & neck",
+ "icd10": "C73",
+ "board_yield": "high",
+ "definition": "Anaplastic thyroid carcinoma, an undifferentiated and rapidly fatal thyroid cancer that is always stage IV; airway care, rapid BRAF testing and targeted therapy have changed its outlook.",
+ "refs": [
+  {
+   "key": "bible2021",
+   "pmid": "33728999",
+   "authors": "Bible KC, Kebebew E, Brierley J, et al",
+   "title": "2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic Thyroid Cancer",
+   "journal": "Thyroid",
+   "year": 2021,
+   "design": "ATA clinical practice guideline (31 recommendations)",
+   "level": "Guideline",
+   "doi": "10.1089/thy.2020.0944",
+   "key_article": true
+  },
+  {
+   "key": "maniakas2020",
+   "pmid": "32761153",
+   "authors": "Maniakas A, Dadu R, Busaidy NL, et al",
+   "title": "Evaluation of Overall Survival in Patients With Anaplastic Thyroid Carcinoma, 2000-2019",
+   "journal": "JAMA Oncol",
+   "year": 2020,
+   "design": "Single-institution cohort, 479 patients, 2000 to 2019",
+   "level": "3",
+   "doi": "10.1001/jamaoncol.2020.3362",
+   "key_article": true
+  },
+  {
+   "key": "subbiah2018",
+   "pmid": "29072975",
+   "authors": "Subbiah V, Kreitman RJ, Wainberg ZA, et al",
+   "title": "Dabrafenib and Trametinib Treatment in Patients With Locally Advanced or Metastatic BRAF V600-Mutant Anaplastic Thyroid Cancer",
+   "journal": "J Clin Oncol",
+   "year": 2018,
+   "design": "Phase 2 basket trial, 16 ATC patients",
+   "level": "3",
+   "doi": "10.1200/JCO.2017.73.6785",
+   "key_article": true
+  },
+  {
+   "key": "hamidi2024c",
+   "pmid": "38990526",
+   "authors": "Hamidi S, Dadu R, Zafereo ME, et al",
+   "title": "Initial Management of BRAF V600E-Variant Anaplastic Thyroid Cancer: The FAST Multidisciplinary Group Consensus Statement",
+   "journal": "JAMA Oncol",
+   "year": 2024,
+   "design": "Multidisciplinary consensus statement (FAST group)",
+   "level": "5",
+   "doi": "10.1001/jamaoncol.2024.2133",
+   "key_article": true
+  },
+  {
+   "key": "hamidi2024",
+   "pmid": "38226606",
+   "authors": "Hamidi S, Iyer PC, Dadu R, et al",
+   "title": "Checkpoint Inhibition in Addition to Dabrafenib/Trametinib for BRAF^V600E^-Mutated Anaplastic Thyroid Carcinoma",
+   "journal": "Thyroid",
+   "year": 2024,
+   "design": "Retrospective cohort, 71 patients",
+   "level": "3",
+   "doi": "10.1089/thy.2023.0573",
+   "key_article": true
+  },
+  {
+   "key": "wang2019",
+   "pmid": "31319771",
+   "authors": "Wang JR, Zafereo ME, Dadu R, et al",
+   "title": "Complete Surgical Resection Following Neoadjuvant Dabrafenib Plus Trametinib in BRAF^V600E^-Mutated Anaplastic Thyroid Carcinoma",
+   "journal": "Thyroid",
+   "year": 2019,
+   "design": "Case series, 6 patients",
+   "level": "4",
+   "doi": "10.1089/thy.2019.0133",
+   "key_article": true
+  },
+  {
+   "key": "zhao2023",
+   "pmid": "36762947",
+   "authors": "Zhao X, Wang JR, Dadu R, et al",
+   "title": "Surgery After BRAF-Directed Therapy Is Associated with Improved Survival in BRAF^V600E^ Mutant Anaplastic Thyroid Cancer: A Single-Center Retrospective Cohort Study",
+   "journal": "Thyroid",
+   "year": 2023,
+   "design": "Retrospective cohort, 57 patients",
+   "level": "3",
+   "doi": "10.1089/thy.2022.0504",
+   "key_article": true
+  },
+  {
+   "key": "perrier2018",
+   "pmid": "29092098",
+   "authors": "Perrier ND, Brierley JD, Tuttle RM",
+   "title": "Differentiated and anaplastic thyroid carcinoma: Major changes in the American Joint Committee on Cancer eighth edition cancer staging manual",
+   "journal": "CA Cancer J Clin",
+   "year": 2018,
+   "design": "AJCC 8th edition staging review",
+   "level": "5",
+   "doi": "10.3322/caac.21439",
+   "key_article": true
+  },
+  {
+   "key": "juhlin2023",
+   "pmid": "36445235",
+   "authors": "Juhlin CC, Mete O, Baloch ZW",
+   "title": "The 2022 WHO classification of thyroid tumors: novel concepts in nomenclature and grading",
+   "journal": "Endocr Relat Cancer",
+   "year": 2023,
+   "design": "Review of WHO 2022 nomenclature and grading",
+   "level": "5",
+   "doi": "10.1530/ERC-22-0293"
+  },
+  {
+   "key": "xu2015",
+   "pmid": "29147413",
+   "authors": "Xu J, Liao Z, Li JJ, et al",
+   "title": "The Role of Tracheostomy in Anaplastic Thyroid Carcinoma",
+   "journal": "World J Oncol",
+   "year": 2015,
+   "design": "Narrative review of airway management",
+   "level": "5",
+   "doi": "10.14740/wjon899w"
+  },
+  {
+   "key": "liu2017",
+   "pmid": "27581851",
+   "authors": "Liu R, Bishop J, Zhu G, et al",
+   "title": "Mortality Risk Stratification by Combining BRAF V600E and TERT Promoter Mutations in Papillary Thyroid Cancer: Genetic Duet of BRAF and TERT Promoter Mutations in Thyroid Cancer Mortality",
+   "journal": "JAMA Oncol",
+   "year": 2017,
+   "design": "Genetic-clinical cohort, 1,051 PTC patients",
+   "level": "3",
+   "doi": "10.1001/jamaoncol.2016.3288"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Rare but lethal:** anaplastic thyroid carcinoma (ATC) causes about half of thyroid cancer deaths [4].",
+    "**Patients:** median age 65, 51% men; at presentation 11% stage IVA, 36% IVB and 53% IVC [2].",
+    "**Background (standard teaching):** about 1% to 2% of thyroid cancers; often arises in long-standing goiter or a prior differentiated cancer."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Dedifferentiation (standard teaching):** ATC arises from differentiated papillary or follicular cancer by added TP53, TERT promoter and PI3K pathway mutations; loss of thyroglobulin, TTF-1 and iodine uptake.",
+    "**BRAF V600E:** a key targetable driver, present in a large subset; identify it fast [4].",
+    "**TERT link:** BRAF plus TERT promoter mutations mark the most lethal differentiated cancers [11].",
+    "**WHO 2022:** squamous cell carcinoma of the thyroid is now a subtype of ATC [9]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Typical (standard teaching):** older patient with a rapidly enlarging, hard, fixed neck mass over weeks; hoarseness, dysphagia, dyspnea or stridor; neck pain.",
+    "**Airway threat:** impending airway obstruction, hemorrhage risk and dysphagia are common at diagnosis [6].",
+    "**Distant metastasis** (lung most often) in about half at diagnosis (standard teaching)."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Thyroid lymphoma** (rapid growth in Hashimoto, treated without surgery), **poorly differentiated or high-grade carcinoma, sarcoma, metastasis, Riedel thyroiditis** (standard teaching).",
+    "**Core or open biopsy** often needed to separate ATC from lymphoma (standard practice)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Speed matters:** rapid tissue diagnosis, staging and treatment start; test BRAF V600E at once by immunohistochemistry or circulating tumor DNA [4][6].",
+    "**Airway:** laryngoscopy for vocal fold function and airway; CT neck and chest; PET/CT for distant disease [1].",
+    "**Molecular profiling** (BRAF, RET, NTRK, ALK, PD-L1) guides targeted therapy [1].",
+    "**Staging (AJCC 8th):** ATC uses the same T definitions as differentiated cancer [8]; every ATC is stage IV: IVA intrathyroidal N0, IVB extrathyroidal extension or nodal disease, IVC distant metastasis (stage groups from the AJCC manual, check against the source) [8].",
+    "**Goals of care** discussion at diagnosis [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Secure the airway plan and confirm the diagnosis within days [4]. Evidence: consensus.",
+    "**Step 2.** Resectable stage IVA or IVB: surgery for gross complete (R0 or R1) resection, then chemoradiation [1]. Evidence: guideline.",
+    "**Step 3.** BRAF V600E-mutant, unresectable or metastatic: start dabrafenib plus trametinib at once [3][4]. Evidence: level 3.",
+    "**Step 4.** Responding BRAF-mutant disease: consider surgery after neoadjuvant therapy [6][7]. Evidence: level 3 to 4.",
+    "**Step 5.** No targetable mutation: radiotherapy with chemotherapy (taxane or anthracycline-based), clinical trials, or palliative care [1]. Evidence: guideline."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Dabrafenib 150 mg twice daily plus trametinib 2 mg daily:** response 69% in BRAF V600E ATC; 12-month overall survival 80% [3].",
+    "**Adding pembrolizumab:** median overall survival 17.0 vs 9.0 months and PFS 11.0 vs 4.0 months compared with dabrafenib-trametinib alone (retrospective) [5].",
+    "**Neoadjuvant then surgery:** 12-month overall survival 93.6% vs 38.5% without surgery after BRAF-directed therapy [7]; complete resection in all 6 of a first series [6].",
+    "**Survival trend:** 2-year overall survival rose from 18% (2000 to 2013) to 42% (2017 to 2019); targeted therapy HR 0.49 [2].",
+    "**Tracheostomy:** can allow palliative treatment in patients with stridor, but timing must weigh short life expectancy [10].",
+    "**Radiation (standard practice):** intensity-modulated radiotherapy, often 60 to 66 Gy with weekly chemotherapy after resection."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Same-week team:** head and neck surgery, medical oncology, radiation oncology, endocrinology, pathology and palliative care [4][1].",
+    "**Speech and swallow, nutrition (feeding tube), and airway teams** (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic FAST-BRAF** (Otobrain mnemonic, not from the literature): Fast-growing hard neck mass, Airway first, Stage is always IV, Test BRAF today, BRAF/MEK then Resect, Add immunotherapy, Family meeting on goals.",
+    "**Pearl:** every ATC is stage IV [8].",
+    "**Pearl:** BRAF-mutant ATC is no longer uniformly fatal; neoadjuvant targeted therapy can make it resectable [7].",
+    "**Pitfall:** a debulking operation that leaves gross disease and delays systemic therapy.",
+    "**Pitfall:** a rushed tracheostomy through tumor when targeted therapy could shrink it."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Immunotherapy with BRAF/MEK** and neoadjuvant sequencing [5].",
+    "**Consensus care pathways** for BRAF-mutant ATC [4].",
+    "**Evidence gap:** almost all data come from single-center, non-randomized cohorts [2][7]; options for BRAF wild-type ATC remain poor [1]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 72-year-old woman with a long-standing goiter has a hard mass that doubled in 3 weeks and new hoarseness. Core biopsy shows ATC, BRAF V600E positive; CT shows lung metastases (stage IVC). Dabrafenib plus trametinib started within days [3][4]. (Composite case.)",
+    "**Atypical:** a 61-year-old man has an 'unresectable' BRAF-mutant ATC invading the trachea. After 3 months of dabrafenib-trametinib it shrinks; total thyroidectomy is complete, followed by chemoradiation [6][7]. (Composite case.)"
+   ]
+  }
+ ]
+}
