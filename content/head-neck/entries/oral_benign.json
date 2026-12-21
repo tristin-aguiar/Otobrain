@@ -1,0 +1,256 @@
+{
+ "slug": "benign-oral-cavity-tumors",
+ "name": "Benign tumors of the oral cavity",
+ "subsite": 3,
+ "subspecialty": "Head & neck",
+ "icd10": "D10.30",
+ "board_yield": "high",
+ "definition": "Benign masses of the lips, tongue, gingiva, buccal mucosa, floor of mouth and palate, mostly reactive (fibroma, pyogenic granuloma), plus papilloma, granular cell tumor, minor salivary pleomorphic adenoma, vascular lesions, ranula and tori.",
+ "refs": [
+  {
+   "key": "lakkam2020",
+   "pmid": "32508452",
+   "authors": "Lakkam BD, Astekar M, Alam S, et al",
+   "title": "Relative frequency of oral focal reactive overgrowths: An institutional retrospective study",
+   "journal": "J Oral Maxillofac Pathol",
+   "year": 2020,
+   "design": "Retrospective series, 2,849 biopsies (449 reactive lesions)",
+   "level": "4",
+   "doi": "10.4103/jomfp.JOMFP_350_19",
+   "key_article": true
+  },
+  {
+   "key": "lafuente2020",
+   "pmid": "31898368",
+   "authors": "Lafuente Ibáñez de Mendoza I, López Ortega K, Trierveiler M, et al",
+   "title": "Oral granular cell tumour: A multicentric study of 56 cases and a systematic review",
+   "journal": "Oral Dis",
+   "year": 2020,
+   "design": "Case series (56) and systematic review (282 cases)",
+   "level": "4",
+   "doi": "10.1111/odi.13273",
+   "key_article": true
+  },
+  {
+   "key": "dispirito2023",
+   "pmid": "36831439",
+   "authors": "Di Spirito F, Pantaleo G, Di Palo MP, et al",
+   "title": "Oral Human Papillomavirus Benign Lesions and HPV-Related Cancer in Healthy Children: A Systematic Review",
+   "journal": "Cancers (Basel)",
+   "year": 2023,
+   "design": "Systematic review, 60 studies (pediatric HPV lesions)",
+   "level": "4",
+   "doi": "10.3390/cancers15041096",
+   "key_article": true
+  },
+  {
+   "key": "li2022",
+   "pmid": "34511341",
+   "authors": "Li Y, Xiao N, Dai Y, et al",
+   "title": "Comprehensive characterization of pleomorphic adenoma at intraoral unusual sites",
+   "journal": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+   "year": 2022,
+   "design": "Institutional series (1,039 PAs) and literature review",
+   "level": "4",
+   "doi": "10.1016/j.oooo.2021.05.006",
+   "key_article": true
+  },
+  {
+   "key": "hellquist2019",
+   "pmid": "31209701",
+   "authors": "Hellquist H, Paiva-Correia A, Vander Poorten V, et al",
+   "title": "Analysis of the Clinical Relevance of Histological Classification of Benign Epithelial Salivary Gland Tumours",
+   "journal": "Adv Ther",
+   "year": 2019,
+   "design": "Systematic literature review",
+   "level": "4",
+   "doi": "10.1007/s12325-019-01007-3"
+  },
+  {
+   "key": "leaute2015",
+   "pmid": "25693013",
+   "authors": "Léauté-Labrèze C, Hoeger P, Mazereeuw-Hautier J, et al",
+   "title": "A randomized, controlled trial of oral propranolol in infantile hemangioma",
+   "journal": "N Engl J Med",
+   "year": 2015,
+   "design": "Phase 2/3 RCT, 460 infants",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1404710",
+   "key_article": true
+  },
+  {
+   "key": "dany2019",
+   "pmid": "31584779",
+   "authors": "Dany M",
+   "title": "Beta-Blockers for Pyogenic Granuloma: A Systematic Review of Case Reports, Case Series, and Clinical Trials",
+   "journal": "J Drugs Dermatol",
+   "year": 2019,
+   "design": "Systematic review of case reports, series and single-arm trials",
+   "level": "4"
+  },
+  {
+   "key": "asnaashari2023",
+   "pmid": "38028885",
+   "authors": "Asnaashari M, Behnam Roudsari M, Shirmardi MS",
+   "title": "Evaluation of the Effectiveness of the Carbon Dioxide (CO2) Laser in Minor Oral Surgery: A Systematic Review",
+   "journal": "J Lasers Med Sci",
+   "year": 2023,
+   "design": "Systematic review, 37 studies",
+   "level": "4",
+   "doi": "10.34172/jlms.2023.44",
+   "key_article": true
+  },
+  {
+   "key": "nguyen2026",
+   "pmid": "41841403",
+   "authors": "Nguyen K, Goodman E, Vibhute M, et al",
+   "title": "Systematic Review and Meta-Analysis of the Management and Outcomes of Recurrent Ranulas",
+   "journal": "Oral Dis",
+   "year": 2026,
+   "design": "Systematic review, 71 studies (809 patients)",
+   "level": "4",
+   "doi": "10.1111/odi.70274",
+   "key_article": true
+  },
+  {
+   "key": "souza2025",
+   "pmid": "40921455",
+   "authors": "Souza MRF, Gonçalves MWA, Martins-Chaves RR, et al",
+   "title": "Treatments to Avoid Ranula Recurrence: A Network Meta-Analysis",
+   "journal": "J Oral Pathol Med",
+   "year": 2025,
+   "design": "Network meta-analysis, 18 nonrandomized studies",
+   "level": "3",
+   "doi": "10.1111/jop.70041",
+   "key_article": true
+  },
+  {
+   "key": "lucas2021",
+   "pmid": "33296834",
+   "authors": "Lucas JP, Allen M, Siegel B, et al",
+   "title": "Diagnosis and management of congenital floor of mouth masses: A systematic review",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2021,
+   "design": "Systematic review, 85 infants",
+   "level": "4",
+   "doi": "10.1016/j.ijporl.2020.110541",
+   "key_article": true
+  },
+  {
+   "key": "walsh2021",
+   "pmid": "34282854",
+   "authors": "Walsh T, Macey R, Kerr AR, et al",
+   "title": "Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2021,
+   "design": "Cochrane diagnostic review, 63 studies",
+   "level": "1",
+   "doi": "10.1002/14651858.CD010276.pub3",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Reactive overgrowths are most common:** 15% of 2,849 oral biopsies; irritation fibroma (focal fibrous hyperplasia) 62% and pyogenic granuloma 20% of these; peak age 21 to 40, more women, buccal mucosa most often [1].",
+    "**Granular cell tumor:** uncommon, usually a single painless tongue nodule in adult women [2].",
+    "**HPV lesions in children:** verruca vulgaris, squamous papilloma and condyloma (47.26%) and focal epithelial hyperplasia (51.37%); mean onset age 8.5 years [3].",
+    "**Minor salivary pleomorphic adenoma:** palate most common; outside palate, upper lip and buccal mucosa lead [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Reactive:** chronic irritation or trauma drives fibroma, pyogenic granuloma, peripheral ossifying fibroma and peripheral giant cell granuloma [1].",
+    "**Pyogenic granuloma:** a lobular capillary proliferation that expresses beta-adrenergic receptors, like infantile hemangioma [7].",
+    "**Granular cell tumor:** Schwann cell origin; overlying pseudoepitheliomatous hyperplasia (about one third) can mimic SCC on a shallow biopsy [2].",
+    "**Papillomas:** HPV 6 and 11 (and 13 and 32 in focal epithelial hyperplasia) [3].",
+    "**Infantile hemangioma:** proliferates in the first months then involutes; beta blockade shrinks it [6]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Irritation fibroma (standard teaching):** firm, smooth, pink, painless nodule on the bite line, lip or tongue.",
+    "**Pyogenic granuloma:** red, friable, bleeding, often on the gingiva; 'pregnancy tumor' in pregnancy (standard teaching).",
+    "**Papilloma:** pedunculated, cauliflower or finger-like white lesion, often on the palate or tongue (standard teaching).",
+    "**Mucocele and ranula:** bluish, fluctuant swelling of the lower lip (mucocele) or floor of mouth (ranula); plunging ranula presents as a soft neck mass (standard teaching).",
+    "**Tori (standard teaching):** bony, hard, midline palate or lingual mandible; normal mucosa; no workup needed.",
+    "**Red flags:** induration, ulceration, fixation, rapid growth, numbness, or a lesion that does not resolve after removing the irritant."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**SCC and verrucous carcinoma:** biopsy any persistent or atypical lesion; no adjunct test replaces biopsy [12].",
+    "**Minor salivary gland tumors** (PA vs carcinoma) for firm submucosal palatal or lip masses [4][5].",
+    "**Vascular malformations, lipoma, neurofibroma, schwannoma, lymphangioma, dermoid** (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Excisional biopsy** for small lesions; incisional for large or suspicious ones; histology is the reference standard [12].",
+    "**Granular cell tumor:** take a deep enough specimen to separate pseudoepitheliomatous hyperplasia from carcinoma [2].",
+    "**Imaging:** MRI or ultrasound for deep, vascular, plunging or congenital floor of mouth masses; imaging matched final pathology in only 59% of congenital floor of mouth masses [11].",
+    "**Vascular lesions:** Doppler ultrasound or MRI to separate hemangioma from venous or lymphatic malformation (standard practice)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Remove irritants (sharp tooth, denture, biting habit) and review in 2 weeks; biopsy anything that persists [1][12]. Evidence: level 4.",
+    "**Step 2.** Small benign-appearing nodule: excisional biopsy (scalpel or CO2 laser) [8]. Evidence: level 4.",
+    "**Step 3.** Palatal submucosal mass: biopsy for salivary neoplasm, then wide local excision [4]. Evidence: level 4.",
+    "**Step 4.** Ranula: remove the ipsilateral sublingual gland [9]. Evidence: level 4.",
+    "**Step 5.** Problematic infantile hemangioma: oral propranolol [6]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Reactive lesions:** surgical excision with removal of the irritant; recurrence is infrequent [1].",
+    "**CO2 laser:** effective for fibroepithelial lesions, pyogenic granuloma and mucoceles with fewer intra- and postoperative complications [8].",
+    "**Pyogenic granuloma:** excision with the base; topical timolol is reported in case series [7].",
+    "**Ranula:** excision with sublingual gland removal had recurrence under 10%; marsupialization or excision without the gland 15% to 30%; bleomycin 3% to 10%; OK-432 over 50% [9]; network meta-analysis found no clearly superior option, with very low certainty [10].",
+    "**Congenital floor of mouth masses:** surgical excision recurred in 8.8% vs 80% for marsupialization [11].",
+    "**Infantile hemangioma:** propranolol 3 mg/kg/day for 6 months succeeded in 60% vs 4% with placebo; 10% needed retreatment [6].",
+    "**Minor salivary PA:** complete excision; recurrence and malignant change were extremely rare at unusual intraoral sites [4]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Dentistry** for irritants, dentures and tori before prostheses; **oral pathology** for diagnosis (standard practice).",
+    "**Pediatric dermatology or vascular anomalies clinic** for hemangiomas and malformations [6].",
+    "**Obstetrics** when a pyogenic granuloma occurs in pregnancy (often regresses after delivery) (standard teaching)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic FROGS** (Otobrain mnemonic, not from the literature): Fibroma most common, Remove the irritant, Observe 2 weeks then biopsy, Granular cell tumor can mimic cancer, Sublingual gland out for ranula.",
+    "**Pearl:** irritation fibroma is the commonest oral soft tissue mass [1].",
+    "**Pearl:** a ranula is a sublingual gland problem; remove the gland [9].",
+    "**Pitfall:** a shallow biopsy of granular cell tumor read as SCC because of pseudoepitheliomatous hyperplasia [2].",
+    "**Pitfall:** relying on imaging alone for an infant's floor of mouth mass [11]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Topical beta blockers** for pyogenic granuloma [7].",
+    "**Bleomycin sclerotherapy** for ranula as a gland-sparing option [9].",
+    "**Evidence gap:** no RCTs for ranula or reactive lesion treatment; data are case series [10][9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 35-year-old has a 6 mm firm, smooth nodule on the left buccal mucosa at the bite line. Excisional biopsy: irritation fibroma; night guard for cheek biting [1]. (Composite case.)",
+    "**Atypical:** a 28-year-old woman has a painless firm nodule on the dorsal tongue. Superficial biopsy suggests well-differentiated SCC; deeper excision shows granular cell tumor with pseudoepitheliomatous hyperplasia [2]. (Composite case.)"
+   ]
+  }
+ ]
+}
