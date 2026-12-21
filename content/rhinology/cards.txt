@@ -1,0 +1,95 @@
+# format: slug|kind|front-or-cloze|back (basic only)|extra
+chronic-rhinosinusitis|cloze|CRS: {{c1::12}} weeks or more of at least {{c2::2}} cardinal symptoms plus {{c3::objective evidence}} of inflammation.||Cardinal symptoms: mucopurulent drainage, obstruction, facial pain or pressure, reduced smell. Objective evidence: anterior rhinoscopy, endoscopy or CT.
+chronic-rhinosinusitis|basic|Name the 4 cardinal symptoms of chronic rhinosinusitis.|Mucopurulent drainage, nasal obstruction, facial pain-pressure-fullness, reduced smell.|Mnemonic 12-2-1: 12 weeks, 2 symptoms, 1 objective sign.
+chronic-rhinosinusitis|cloze|About {{c1::2.1}}% of US adults report 2 or more cardinal CRS symptoms.||NHANES 2013-2014; no significant sex difference.
+chronic-rhinosinusitis|cloze|SNOT-22 minimal clinically important difference: {{c1::8.9}} points.||Internal consistency 0.91; test-retest reliability 0.93.
+chronic-rhinosinusitis|basic|Which chronic conditions must you screen for in CRS because they change management (AAO-HNS 2025)?|Asthma, cystic fibrosis, immunocompromised state, primary ciliary dyskinesia, and AERD (added in 2025).|
+chronic-rhinosinusitis|basic|First-line treatment for CRS (AAO-HNS)?|Saline irrigation, intranasal corticosteroids, or both.|Do not use topical or systemic antifungals.
+chronic-rhinosinusitis|basic|AAO-HNS 2025: should biologics be used for CRS without nasal polyps?|No (recommendation against).|For CRS with polyps, educate patients about biologics.
+chronic-rhinosinusitis|basic|MACRO trial (2025): how did ESS compare with clarithromycin and placebo at 6 months?|ESS lowered SNOT-22 by 18.1 vs clarithromycin and 20.4 vs placebo; clarithromycin no better than placebo.|ESS recommended when intranasal medication fails.
+chronic-rhinosinusitis|basic|Why avoid empiric antibiotics in CRS before surgery or imaging?|AAO-HNS 2025 recommends against antibiotics given solely to meet a third-party (payer) requirement.|
+chronic-rhinosinusitis|cloze|ESS vs continued medical therapy for refractory CRS: about ${{c1::5,900}} per QALY, cost-effective within year {{c2::3}}.||Rudmik 2015 decision model.
+chronic-rhinosinusitis|basic|Young adult with pansinusitis, wet cough and recurrent otitis: what must you test for?|Cystic fibrosis and primary ciliary dyskinesia (secondary CRS).|
+chronic-rhinosinusitis-with-nasal-polyps|cloze|CRSwNP prevalence: {{c1::1}}% to {{c2::2.6}}%, more common in {{c3::men}}.||Asthma and allergy are the commonest comorbidities.
+chronic-rhinosinusitis-with-nasal-polyps|basic|What is the triad of aspirin-exacerbated respiratory disease?|Nasal polyps, asthma, and respiratory reactions to aspirin and other COX-1 inhibitors.|Treat with complete surgery then aspirin desensitization, or a biologic.
+chronic-rhinosinusitis-with-nasal-polyps|basic|Name the target of each CRSwNP biologic: dupilumab, omalizumab, mepolizumab, tezepelumab.|Dupilumab IL-4 receptor alpha; omalizumab IgE; mepolizumab IL-5; tezepelumab TSLP.|
+chronic-rhinosinusitis-with-nasal-polyps|cloze|SINUS-24 and SINUS-52: dupilumab lowered nasal polyp score by {{c1::2.06}} and {{c2::1.80}} more than placebo at 24 weeks.||SNOT-22 improved 19.6 points (Cochrane, high certainty).
+chronic-rhinosinusitis-with-nasal-polyps|cloze|WAYPOINT: surgery was indicated in {{c1::0.5}}% with tezepelumab vs {{c2::22.1}}% with placebo.||Systemic steroid use 5.2% vs 18.3%.
+chronic-rhinosinusitis-with-nasal-polyps|basic|EVEREST (2025): which biologic won the first head-to-head trial in CRSwNP with asthma?|Dupilumab over omalizumab (polyp score difference 1.60; UPSIT 8.0).|
+chronic-rhinosinusitis-with-nasal-polyps|cloze|SYNAPSE: mepolizumab lowered the proportion on a surgery waiting list to {{c1::13.9}}% from {{c2::28.5}}%.||Benefit irrespective of time since last surgery or baseline eosinophils.
+chronic-rhinosinusitis-with-nasal-polyps|basic|Unilateral 'nasal polyp': what must you exclude?|Inverted papilloma, malignancy, antrochoanal polyp, encephalocele (image before biopsy), juvenile angiofibroma in an adolescent boy.|
+chronic-rhinosinusitis-with-nasal-polyps|basic|A child has nasal polyps: what disease do you test for?|Cystic fibrosis (also primary ciliary dyskinesia).|
+chronic-rhinosinusitis-with-nasal-polyps|basic|What does aspirin desensitization improve in AERD?|Polyp size and recurrence, nasal symptoms, smell, number of acute episodes and systemic steroid use.|Larivee 2020 systematic review.
+allergic-and-nonallergic-rhinitis|cloze|Allergic rhinitis affects about {{c1::1 in 6}} Americans and is the most common chronic disease in {{c2::children}}.||Direct costs $2 to $5 billion a year.
+allergic-and-nonallergic-rhinitis|basic|AAO-HNS strong recommendations for allergic rhinitis?|Intranasal steroid when symptoms affect quality of life; second-generation oral antihistamine for sneezing and itch.|
+allergic-and-nonallergic-rhinitis|basic|When should you order specific IgE (skin or blood) testing in allergic rhinitis?|Failed empiric treatment, uncertain diagnosis, or when the allergen must be known to target therapy (such as immunotherapy).|
+allergic-and-nonallergic-rhinitis|basic|Which drug class is NOT recommended as primary therapy for allergic rhinitis?|Oral leukotriene receptor antagonists.|Also no routine sinus imaging.
+allergic-and-nonallergic-rhinitis|basic|Which intranasal treatment ranks highest for allergic rhinitis (ARIA 2024-2025, network meta-analysis)?|Combined intranasal antihistamine plus corticosteroid (azelastine-fluticasone).|Combination beat placebo by 2.41, azelastine by 1.40 and fluticasone by 0.74 on TNSS.
+allergic-and-nonallergic-rhinitis|basic|Define non-allergic rhinitis.|At least 2 nasal symptoms without infection and without systemic sensitization to inhalant allergens.|Subtypes: drug-induced, occupational, hormonal, gustatory, senile, idiopathic.
+allergic-and-nonallergic-rhinitis|basic|What is local allergic rhinitis and how is it diagnosed?|Local IgE-mediated type 2 nasal inflammation with negative skin and blood tests; diagnosed by nasal allergen challenge.|About a quarter of 'non-allergic' patients react locally.
+allergic-and-nonallergic-rhinitis|basic|Best drug for watery rhinorrhea in gustatory or senile rhinitis?|Ipratropium nasal spray.|Standard practice.
+allergic-and-nonallergic-rhinitis|cloze|Dry eye after vidian neurectomy: {{c1::30.8}}% vs {{c2::0}}% after selective posterior nasal neurectomy.||Both improve refractory non-allergic rhinitis.
+allergic-and-nonallergic-rhinitis|basic|When is allergen immunotherapy offered in allergic rhinitis?|Inadequate response to pharmacologic therapy with or without environmental control; sublingual or subcutaneous.|Reduces symptom and medication scores.
+allergic-and-nonallergic-rhinitis|basic|Congestion that worsens after a week of oxymetazoline: diagnosis?|Rhinitis medicamentosa.|Rebound after more than 3 to 5 days of topical decongestant.
+allergic-fungal-rhinosinusitis|basic|List the 5 major Bent and Kuhn criteria for AFRS.|Type 1 hypersensitivity to fungi, nasal polyps, characteristic CT, eosinophilic mucin without invasion, positive fungal stain.|Mnemonic PEACH. All 5 are needed.
+allergic-fungal-rhinosinusitis|basic|Classic CT finding in AFRS?|Serpiginous high-attenuation (hyperdense) mucin in expanded sinuses, often with bone thinning or erosion.|MRI: low T2 signal in mucin.
+allergic-fungal-rhinosinusitis|basic|Is the bone erosion of AFRS due to invasion?|No. It is pressure remodeling from expanding mucin; fungi do not invade tissue.|Invasion means invasive fungal sinusitis.
+allergic-fungal-rhinosinusitis|cloze|In Bent and Kuhn's series, fungal stain was positive in all {{c1::15}} patients but culture in only {{c2::11}}.||A negative culture does not exclude AFRS.
+allergic-fungal-rhinosinusitis|basic|Molecular defect thought to impair fungal clearance in AFRS?|Low histatins and other antimicrobial peptides, with an exaggerated type 2 response.|
+allergic-fungal-rhinosinusitis|basic|Core treatment of AFRS?|Complete endoscopic sinus surgery to remove all mucin, then topical corticosteroids.|Short oral steroids with caution; immunotherapy, antifungals or biologics for recalcitrant disease.
+allergic-fungal-rhinosinusitis|basic|How does pediatric AFRS differ from adult AFRS?|More aggressive: higher IgE and more bone erosion and facial deformity.|
+allergic-fungal-rhinosinusitis|basic|AFRS vs fungal ball: key differences?|Fungal ball: single sinus, no polyps, no atopy, metallic densities, cured by removal. AFRS: atopic, polyps, expansile, recurs.|
+allergic-fungal-rhinosinusitis|cloze|AFRS accounted for about {{c1::6}}% to {{c2::8}}% of surgical chronic sinusitis in the original series.||
+allergic-fungal-rhinosinusitis|basic|Immunocompromised diabetic with black, insensate turbinate: AFRS?|No. Suspect acute invasive fungal sinusitis; urgent biopsy and debridement.|
+acute-rhinosinusitis|cloze|Acute rhinosinusitis lasts up to {{c1::4}} weeks.||Purulent drainage plus obstruction, facial pain-pressure-fullness, or both.
+acute-rhinosinusitis|basic|Three presentations that suggest acute bacterial rhinosinusitis in adults?|More than 10 days without improvement; severe onset (fever over 39 °C with purulent discharge or facial pain for 3 or more days); worsening after initial improvement (double sickening).|Mnemonic 10-3-5.
+acute-rhinosinusitis|cloze|Without antibiotics, {{c1::46}}% of adults with acute rhinosinusitis are cured at 1 week and {{c2::64}}% at 14 days.||Cochrane 2018.
+acute-rhinosinusitis|cloze|Antibiotics for clinically diagnosed acute rhinosinusitis: NNT {{c1::19}}, NNH {{c2::8}}.||Cure more likely if CT shows a fluid level or total opacification (NNT 4).
+acute-rhinosinusitis|basic|AAO-HNS 2025: initial management of uncomplicated acute bacterial rhinosinusitis?|Watchful waiting or antibiotics, now for all severities.|
+acute-rhinosinusitis|basic|First-line antibiotic for acute bacterial rhinosinusitis (AAO-HNS 2025, AAP)?|Amoxicillin with or without clavulanate.|5 to 10 days in adults.
+acute-rhinosinusitis|basic|When should imaging be done in acute rhinosinusitis?|Only when a complication or alternative diagnosis is suspected; contrast CT for suspected orbital or CNS complications.|
+acute-rhinosinusitis|basic|Reassess an adult with acute bacterial rhinosinusitis when?|If worse at any time or not improved by 7 days.|Confirm diagnosis, exclude other causes, look for complications.
+acute-rhinosinusitis|basic|AAP: child with persistent symptoms (more than 10 days): treatment options?|Antibiotics or 3 more days of observation.|Severe onset or worsening course: antibiotics.
+acute-rhinosinusitis|basic|Effect of intranasal corticosteroids in acute sinusitis?|Small benefit (risk difference 0.08), greater at 21 days and with higher doses.|
+acute-rhinosinusitis|basic|Common bacteria in acute bacterial rhinosinusitis?|Streptococcus pneumoniae, nontypeable Haemophilus influenzae, Moraxella catarrhalis.|
+inverted-papilloma|basic|Most common benign neoplasm of the nasal cavity?|Inverted papilloma.|Unilateral, lateral nasal wall, men in their 50s and 60s.
+inverted-papilloma|cloze|Inverted papilloma: pooled recurrence {{c1::17.5}}%; malignancy {{c2::5.6}}%.||Synchronous 4.3%, metachronous 1.3% (68 studies).
+inverted-papilloma|basic|Krouse stage III inverted papilloma?|Lateral or inferior maxillary sinus, or frontal or sphenoid sinus involvement.|I nasal cavity; II ethmoid and medial or superior maxillary; IV outside sinonasal cavity or malignancy.
+inverted-papilloma|basic|What CT finding often marks the attachment site of an inverted papilloma?|Focal hyperostosis (bony cone).|
+inverted-papilloma|basic|Classic MRI sign of benign inverted papilloma?|Convoluted cerebriform pattern.|Its loss, low ADC, orbital wall attachment and bone erosion suggest carcinoma.
+inverted-papilloma|cloze|Activating {{c1::EGFR}} mutations are found in {{c2::88}}% of inverted papillomas.||Mutually exclusive with HPV; HPV-positive, EGFR wild-type tumors progress to carcinoma more often.
+inverted-papilloma|basic|Which Schneiderian papilloma carries KRAS mutations?|Oncocytic papilloma.|Inverted carries EGFR; exophytic is usually HPV-related.
+inverted-papilloma|basic|Key surgical step to prevent IP recurrence?|Strip mucosa at the attachment site and drill the underlying bone.|Frozen sections: recurrence 3.4% vs 7.3%.
+inverted-papilloma|basic|Which IP attachment site recurs most often?|Sphenoid sinus (10.4%).|Most common site: maxillary sinus (50.9%).
+inverted-papilloma|basic|De novo vs papilloma-associated sinonasal SCC: which has worse survival?|De novo (HR 1.87 for death).|5-year survival 56% vs 65%.
+inverted-papilloma|basic|Why is Caldwell-Luc alone inadequate for IP?|Limited approaches leave the attachment site and have unacceptable recurrence.|
+sinonasal-mucocele|basic|Most common sites of sinonasal mucocele?|Frontal and frontoethmoidal, then ethmoid.|Sphenoid and maxillary are less common.
+sinonasal-mucocele|cloze|Mean time to mucocele: {{c1::5.3}} years after ESS, {{c2::17.7}} after trauma, {{c3::18.1}} after open surgery.||Long-term follow-up matters.
+sinonasal-mucocele|basic|Mechanism of bone erosion in a mucocele?|Pressure plus inflammatory mediators (IL-1, IL-6, PGE2) driving osteoclastic remodeling.|
+sinonasal-mucocele|basic|Treatment of choice for most mucoceles?|Endoscopic marsupialization (wide opening into the nose; lining left in place).|Recurrence 0.9% in 108 mucoceles.
+sinonasal-mucocele|cloze|After ESS for polyps, {{c1::13.1}}% developed a mucocele over 7 or more years; risk rose with Lund-Mackay over {{c2::19}}.||
+sinonasal-mucocele|basic|Infected mucocele is called what?|Pyocele.|
+sinonasal-mucocele|cloze|Vision improved in {{c1::71.5}}% after endoscopic surgery for mucocele-related vision loss.||Operate promptly; emergency surgery is not required for recovery.
+sinonasal-mucocele|basic|Only factor tied to visual outcome in mucocele optic neuropathy (Kim 2011)?|Presence of infection; control it along with drainage.|
+sinonasal-mucocele|basic|CT and MRI appearance of a mucocele?|CT: smooth expansile non-enhancing opacity with thinned bone. MRI: variable signal, thin rim enhancement only.|Solid enhancement suggests tumor.
+nasal-septal-perforation|basic|Most common cause of nasal septal perforation in surgical series?|Iatrogenic (prior septal surgery).|Then trauma and idiopathic.
+nasal-septal-perforation|basic|Two leading causes of septal perforation in children?|Iatrogenic (40%) and button battery (20%).|A nasal button battery is an emergency.
+nasal-septal-perforation|basic|Why does bilateral mucoperichondrial injury cause perforation?|Septal cartilage depends on the perichondrium for nutrition and necroses without it.|Same reason septal hematoma must be drained.
+nasal-septal-perforation|basic|Workup of a septal perforation of unclear cause?|History of surgery, trauma, drugs and sprays; ANCA, ACE, treponemal test, urinalysis, urine toxicology; biopsy of the posterior edge.|
+nasal-septal-perforation|basic|Strongest predictor of failed septal perforation repair?|Size (over 2 cm fails more often).|
+nasal-septal-perforation|cloze|Pooled closure after surgical repair: {{c1::91}}%, with no difference between {{c2::open and endonasal}} approaches.||64 studies, 1,591 patients.
+nasal-septal-perforation|cloze|Anterior ethmoidal artery flap closure rate: {{c1::84.6}}% for perforations under {{c2::2.5}} cm.||
+nasal-septal-perforation|basic|Long-term fate of silicone septal buttons?|67% removed over a mean 13 years; only 11% of patients felt the button was optimal.|Pooled prosthesis success 65%.
+nasal-septal-perforation|basic|Septal and palatal perforation with saddle nose: two key diagnoses?|Granulomatosis with polyangiitis and cocaine-induced midline destructive lesion.|ANCA can be positive in both; no repair until controlled.
+nasal-septal-perforation|basic|Does an asymptomatic septal perforation need repair?|No.|Small posterior perforations are usually silent.
+orbital-complications-of-sinusitis|cloze|Chandler: I {{c1::preseptal cellulitis}}, II orbital cellulitis, III {{c2::subperiosteal abscess}}, IV orbital abscess, V {{c3::cavernous sinus thrombosis}}.||Mnemonic POSOC.
+orbital-complications-of-sinusitis|basic|Most common sinus source of orbital complications in children?|Ethmoid sinus, through the lamina papyracea and valveless veins.|
+orbital-complications-of-sinusitis|basic|Examination findings that separate preseptal from postseptal infection?|Postseptal: pain with eye movement, ophthalmoplegia, proptosis, chemosis, reduced vision or color, afferent pupillary defect.|
+orbital-complications-of-sinusitis|basic|Imaging for suspected orbital complication of sinusitis?|Contrast CT of orbits and sinuses; MRI for intracranial or cavernous sinus concern.|
+orbital-complications-of-sinusitis|basic|Oxford criteria for medical management of a medial subperiosteal abscess?|Normal vision, pupil and retina; no ophthalmoplegia; IOP under 20; proptosis 5 mm or less; abscess width 4 mm or less.|
+orbital-complications-of-sinusitis|cloze|Subperiosteal abscess volume above threshold raised the need for surgery {{c1::3.61}}-fold.||Proptosis RR 1.65, gaze restriction RR 1.90.
+orbital-complications-of-sinusitis|basic|Most common organism in pediatric subperiosteal abscess?|Staphylococcus aureus.|Streptococcus anginosus group common in pus; S pneumoniae declining.
+orbital-complications-of-sinusitis|basic|Markers that a child with orbital complication needs surgery?|Age over 9, large abscess, impaired vision, ophthalmoplegia, proptosis, high CRP or neutrophils, instability, no improvement after 48 to 72 h, Chandler III or higher.|
+orbital-complications-of-sinusitis|basic|Effect of systemic steroids in pediatric orbital complications?|No change in surgery or abscess rates; shorter hospital stay.|
+orbital-complications-of-sinusitis|basic|Bilateral eye signs and cranial nerve palsies after sinusitis: diagnosis?|Cavernous sinus thrombosis (Chandler V).|
+orbital-complications-of-sinusitis|basic|What is a Pott puffy tumor?|Frontal bone osteomyelitis with subperiosteal abscess from frontal sinusitis.|Intracranial complications are common.

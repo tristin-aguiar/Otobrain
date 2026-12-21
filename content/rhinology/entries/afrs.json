@@ -1,0 +1,218 @@
+{
+ "slug": "allergic-fungal-rhinosinusitis",
+ "name": "Allergic fungal rhinosinusitis",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J32.9",
+ "board_yield": "high",
+ "definition": "A type 2, non-invasive form of chronic rhinosinusitis with nasal polyps in atopic, immunocompetent patients, defined by IgE sensitivity to fungi and thick eosinophilic mucin containing hyphae that expands the sinuses.",
+ "refs": [
+  {
+   "key": "bent1994",
+   "pmid": "7970796",
+   "authors": "Bent JP, Kuhn FA",
+   "title": "Diagnosis of allergic fungal sinusitis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 1994,
+   "design": "Prospective case series (15 patients) defining diagnostic criteria",
+   "level": "4",
+   "doi": "10.1177/019459989411100508",
+   "key_article": true
+  },
+  {
+   "key": "chua2023",
+   "pmid": "36854353",
+   "authors": "Chua AJ, Jafar A, Luong AU",
+   "title": "Update on allergic fungal rhinosinusitis",
+   "journal": "Ann Allergy Asthma Immunol",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1016/j.anai.2023.02.018",
+   "key_article": true
+  },
+  {
+   "key": "roland2025",
+   "pmid": "40310935",
+   "authors": "Roland LT, Damask C, Luong AU, et al",
+   "title": "Allergic Fungal Rhinosinusitis Diagnosis, Management, Associated Conditions, Pathophysiology, and Future Directions: Summary of a Multidisciplinary Workshop",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2025,
+   "design": "NIH multidisciplinary workshop summary",
+   "level": "5",
+   "doi": "10.1002/alr.23582",
+   "key_article": true
+  },
+  {
+   "key": "cameron2023",
+   "pmid": "36848273",
+   "authors": "Cameron BH, Luong AU",
+   "title": "New Developments in Allergic Fungal Rhinosinusitis Pathophysiology and Treatment",
+   "journal": "Am J Rhinol Allergy",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1177/19458924231152983",
+   "key_article": true
+  },
+  {
+   "key": "glass2011",
+   "pmid": "21960761",
+   "authors": "Glass D, Amedee RG",
+   "title": "Allergic fungal rhinosinusitis: a review",
+   "journal": "Ochsner J",
+   "year": 2011,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "tyler2018",
+   "pmid": "30506049",
+   "authors": "Tyler MA, Luong AU",
+   "title": "Current understanding of allergic fungal rhinosinusitis",
+   "journal": "World J Otorhinolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1016/j.wjorl.2018.08.003"
+  },
+  {
+   "key": "suzuki2021",
+   "pmid": "34545860",
+   "authors": "Suzuki M, Connell J, Psaltis AJ",
+   "title": "Pediatric allergic fungal rhinosinusitis: optimizing outcomes",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2021,
+   "design": "Narrative review (pediatric)",
+   "level": "5",
+   "doi": "10.1097/MOO.0000000000000761",
+   "key_article": true
+  },
+  {
+   "key": "banata2025",
+   "pmid": "41204602",
+   "authors": "Bani-Ata M, Al-Ameri M, Bani-Ata A, et al",
+   "title": "Recurrence of allergic fungal rhinosinusitis after endoscopic sinus surgery: A retrospective comparative study between nasal and oral steroids",
+   "journal": "Medicine (Baltimore)",
+   "year": 2025,
+   "design": "Retrospective comparative cohort, 39 patients",
+   "level": "4",
+   "doi": "10.1097/MD.0000000000045807",
+   "key_article": true
+  },
+  {
+   "key": "medikeri2020",
+   "pmid": "32982320",
+   "authors": "Medikeri G, Javer A",
+   "title": "Optimal Management of Allergic Fungal Rhinosinusitis",
+   "journal": "J Asthma Allergy",
+   "year": 2020,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.2147/JAA.S217658"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Share of surgical CRS:** about 6% to 8% of chronic sinusitis cases that need surgery in the original series [1].",
+    "**Who (standard teaching):** immunocompetent, atopic adolescents and young adults; more common in warm, humid regions (US South, Gulf, Middle East, India) and among Black patients in US series.",
+    "**Children:** similar features to adults but more aggressive, with higher serum IgE and more bone erosion and facial bone deformity [7].",
+    "**High recurrence:** AFRS recurs more than other polyp subtypes [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Endotype:** AFRS is a type 2 endotype of CRS with nasal polyps, with thick eosinophilic mucin and expansile sinus change [2][4].",
+    "**Molecular:** low histatins and other antimicrobial peptides impair fungal clearance; fungal proteases and toxins disrupt the epithelium and trigger an exaggerated type 2 response [2][4].",
+    "**Overlap with CRSwNP:** type 2 inflammatory profiles make AFRS look like other polyp disease in the lab, although it is clinically distinct [6].",
+    "**Not invasive:** fungi sit in the mucin and do not invade tissue [1].",
+    "**Organ level (standard teaching):** inspissated mucin expands sinuses and thins or remodels bone by pressure, so CT shows erosion that looks aggressive, but the mucosa is not invaded. Dematiaceous fungi (Bipolaris, Curvularia) and Aspergillus are typical."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**In the original 15 patients:** nasal polyps in all, asthma in 8, unilateral predominance in 13, and bone erosion on CT in 12 [1].",
+    "**Symptoms (standard teaching):** slowly progressive obstruction, thick brown-green 'peanut butter' mucus, smell loss; often few symptoms until the face or eye changes.",
+    "**Red flags (standard teaching):** proptosis, telecanthus, diplopia or vision loss, facial asymmetry; these can develop in children because of bone remodeling."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Invasive fungal sinusitis (standard teaching):** immunocompromised or diabetic patient, black or insensate mucosa, tissue invasion on biopsy; a surgical emergency.",
+    "**Fungal ball (standard teaching):** single sinus (usually maxillary), no polyps, no atopy, metallic densities on CT; cured by removal.",
+    "**Eosinophilic mucin CRS without fungi, CRSwNP, inverted papilloma, mucocele, malignancy** (standard teaching).",
+    "**Allergic bronchopulmonary aspergillosis:** the lung analogue; ask about it in AFRS patients with asthma [3]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Bent and Kuhn criteria** remain the standard [5][2]: major criteria are type 1 hypersensitivity to fungi, nasal polyps, characteristic CT, eosinophilic mucin without invasion, and positive fungal stain [1]. All 5 are needed, because single criteria lack specificity [2].",
+    "**CT:** serpiginous high-attenuation areas within expanded sinuses in every patient [1]; MRI shows low T2 signal in the mucin (standard teaching).",
+    "**Allergy:** history of mold allergy, raised total IgE, or positive fungal skin or specific IgE test in 100% [1].",
+    "**Pathology:** eosinophilic mucin without invasion; fungus on smear in all 15 patients but culture positive in only 11; Charcot-Leyden crystals and peripheral eosinophilia in 6 of 15 each [1].",
+    "**At surgery (standard practice):** send mucin for fungal stain and culture and mucosa for histology to exclude invasion."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Suspect AFRS from asymmetric expansile disease with hyperdense mucin; confirm atopy [1]. Evidence: level 4.",
+    "**Step 2.** Complete endoscopic sinus surgery to clear all mucin and open sinuses for topical therapy [7][2]. Evidence: level 5.",
+    "**Step 3.** Postoperative topical steroids for all; short oral steroid courses with caution [2][8]. Evidence: level 4 to 5.",
+    "**Step 4.** Recalcitrant disease: fungal immunotherapy, systemic antifungals or biologics [2][4]. Evidence: level 5.",
+    "**Step 5.** Long-term endoscopic follow-up for early recurrence [9]. Evidence: level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Surgery plus topical steroid** is the core of treatment [2].",
+    "**Oral steroids after surgery:** recurrence needing revision was 7.7% with nasal plus oral steroids versus 34.6% with nasal steroid alone (P = .069, not significant, 39 patients) [8].",
+    "**Trend:** practice is moving away from long oral steroid courses toward high-volume topical steroid delivery and biologics [4].",
+    "**Typical regimen (expert practice, not from the cited sources):** budesonide 0.5 mg in 240 mL saline irrigation once or twice daily; prednisone taper over about 2 weeks after surgery in selected patients.",
+    "**Immunotherapy and antifungals:** options in recalcitrant disease with limited evidence [2][7].",
+    "**Biologics:** show early promise; randomized trial data are awaited [2]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Allergy:** fungal sensitization and immunotherapy [5].",
+    "**Pulmonology:** asthma and allergic bronchopulmonary aspergillosis [3].",
+    "**Ophthalmology:** any orbital or visual finding (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic for Bent and Kuhn, PEACH** (Otobrain mnemonic, not from the literature): Polyps, Eosinophilic mucin, Allergy to fungi (type 1), CT hyperdensity, Hyphae on stain.",
+    "**Pearl:** bone erosion in AFRS comes from expansion, not invasion [1].",
+    "**Pearl:** a negative fungal culture does not exclude AFRS; stain the mucin [1].",
+    "**Pitfall:** leaving mucin behind at surgery invites recurrence [7].",
+    "**Pitfall:** labeling an immunocompromised patient's fungal disease as allergic; biopsy for invasion (standard teaching)."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**New criteria:** an NIH workshop (2023) called the Bent and Kuhn criteria outdated and set priorities for criteria, severity and mechanisms [3].",
+    "**Mechanisms:** local antimicrobial peptide deficiency may define new drug targets [4].",
+    "**Evidence gap:** no randomized trial guides postoperative steroids, antifungals or biologics in AFRS [2][8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 17-year-old with mold allergy has left-sided polyps and CT showing an expanded left ethmoid and maxillary sinus with hyperdense mucin and thinned lamina papyracea. Complete ESS, topical steroid irrigation and close follow-up [1][2]. (Composite case.)",
+    "**Atypical:** a 12-year-old presents with painless proptosis and telecanthus; CT shows bilateral expansile disease with skull base remodeling. Pediatric AFRS: urgent surgery [7]. (Composite case.)"
+   ]
+  }
+ ]
+}

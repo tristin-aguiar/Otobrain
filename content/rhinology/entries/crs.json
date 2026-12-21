@@ -1,0 +1,244 @@
+{
+ "slug": "chronic-rhinosinusitis",
+ "name": "Chronic rhinosinusitis",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J32.9",
+ "board_yield": "high",
+ "definition": "Inflammation of the nose and paranasal sinuses lasting 12 weeks or more, with at least 2 cardinal symptoms and objective evidence on endoscopy or CT; this entry covers the overall syndrome and disease without polyps.",
+ "refs": [
+  {
+   "key": "orlandi2021",
+   "pmid": "33236525",
+   "authors": "Orlandi RR, Kingdom TT, Smith TL, et al",
+   "title": "International consensus statement on allergy and rhinology: rhinosinusitis 2021",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2021,
+   "design": "International consensus statement (ICAR-RS-2021), graded evidence",
+   "level": "Guideline",
+   "doi": "10.1002/alr.22741",
+   "key_article": true
+  },
+  {
+   "key": "fokkens2020",
+   "pmid": "32077450",
+   "authors": "Fokkens WJ, Lund VJ, Hopkins C, et al",
+   "title": "European Position Paper on Rhinosinusitis and Nasal Polyps 2020",
+   "journal": "Rhinology",
+   "year": 2020,
+   "design": "European position paper (EPOS 2020)",
+   "level": "Guideline",
+   "doi": "10.4193/Rhin20.600",
+   "key_article": true
+  },
+  {
+   "key": "payne2025",
+   "pmid": "40741969",
+   "authors": "Payne SC, McKenna M, Buckley J, et al",
+   "title": "Executive Summary of the Clinical Practice Guideline on Adult Sinusitis Update",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "AAO-HNSF clinical practice guideline update (executive summary)",
+   "level": "Guideline",
+   "doi": "10.1002/ohn.1342",
+   "key_article": true
+  },
+  {
+   "key": "rosenfeld2015",
+   "pmid": "25832968",
+   "authors": "Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al",
+   "title": "Clinical practice guideline (update): adult sinusitis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2015,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1177/0194599815572097",
+   "key_article": true
+  },
+  {
+   "key": "bhattacharyya2018",
+   "pmid": "29737908",
+   "authors": "Bhattacharyya N, Gilani S",
+   "title": "Prevalence of Potential Adult Chronic Rhinosinusitis Symptoms in the United States",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "National cross-sectional survey (NHANES 2013-2014)",
+   "level": "2",
+   "doi": "10.1177/0194599818774006",
+   "key_article": true
+  },
+  {
+   "key": "hopkins2009",
+   "pmid": "19793277",
+   "authors": "Hopkins C, Gillett S, Slack R, et al",
+   "title": "Psychometric validity of the 22-item Sinonasal Outcome Test",
+   "journal": "Clin Otolaryngol",
+   "year": 2009,
+   "design": "Prospective validation cohort, 2,803 patients",
+   "level": "2",
+   "doi": "10.1111/j.1749-4486.2009.01995.x",
+   "key_article": true
+  },
+  {
+   "key": "chong2016saline",
+   "pmid": "27115216",
+   "authors": "Chong LY, Head K, Hopkins C, et al",
+   "title": "Saline irrigation for chronic rhinosinusitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2016,
+   "design": "Cochrane systematic review, 2 RCTs (116 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD011995.pub2",
+   "key_article": true
+  },
+  {
+   "key": "chong2016incs",
+   "pmid": "27115217",
+   "authors": "Chong LY, Head K, Hopkins C, et al",
+   "title": "Intranasal steroids versus placebo or no intervention for chronic rhinosinusitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2016,
+   "design": "Cochrane systematic review and meta-analysis, 18 RCTs (2,738 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD011996.pub2",
+   "key_article": true
+  },
+  {
+   "key": "philpott2025",
+   "pmid": "40885584",
+   "authors": "Philpott C, Beard DJ, Saeedi E, et al",
+   "title": "The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, three-arm, randomised, placebo-controlled phase 4 trial",
+   "journal": "Lancet",
+   "year": 2025,
+   "design": "Randomized controlled trial (MACRO), 514 patients",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(25)01248-6",
+   "key_article": true
+  },
+  {
+   "key": "rudmik2015",
+   "pmid": "25186499",
+   "authors": "Rudmik L, Soler ZM, Mace JC, et al",
+   "title": "Economic evaluation of endoscopic sinus surgery versus continued medical therapy for refractory chronic rhinosinusitis",
+   "journal": "Laryngoscope",
+   "year": 2015,
+   "design": "Cost-utility decision model",
+   "level": "4",
+   "doi": "10.1002/lary.24916",
+   "key_article": true
+  },
+  {
+   "key": "sedaghat2023",
+   "pmid": "37804121",
+   "authors": "Sedaghat AR, Fokkens WJ, Lund VJ, et al",
+   "title": "Consensus criteria for chronic rhinosinusitis disease control: an international Delphi Study",
+   "journal": "Rhinology",
+   "year": 2023,
+   "design": "International Delphi consensus study",
+   "level": "5",
+   "doi": "10.4193/Rhin23.335"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Prevalence:** 2.1% of US adults report 2 or more cardinal sinonasal symptoms compatible with chronic rhinosinusitis (CRS), with no significant difference between men (1.9%) and women (2.2%) [5].",
+    "**Single symptoms are common:** smell loss in 8.1% and nasal blockage in 6.0% of US adults, so symptoms alone overcall CRS [5].",
+    "**Comorbid conditions that change management:** asthma, cystic fibrosis, immunocompromised state, primary ciliary dyskinesia and, since the 2025 update, aspirin-exacerbated respiratory disease (AERD) [3][4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular (standard teaching):** CRS is a syndrome of persistent mucosal inflammation, not a persistent infection. Endotypes are grouped by dominant inflammation: type 2 (IL-4, IL-5, IL-13, eosinophils, IgE) drives most polyp disease in Western patients; type 1 and type 3 (neutrophilic) patterns dominate many patients without polyps.",
+    "**Epithelial level (standard teaching):** barrier dysfunction, impaired mucociliary clearance and microbial dysbiosis (biofilm, Staphylococcus aureus) keep inflammation going; the ostiomeatal complex is where obstruction and inflammation meet.",
+    "**Classification:** EPOS 2020 splits CRS into primary and secondary disease, then into localized and diffuse disease by anatomic distribution [2]. The polyp phenotype must be documented, because it changes treatment [4][3]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Definition (AAO-HNS and EPOS, standard teaching):** 12 weeks or more of at least 2 of: mucopurulent drainage, nasal obstruction, facial pain or pressure, and reduced smell, plus objective evidence of inflammation.",
+    "**Objective evidence is required:** confirm the diagnosis with anterior rhinoscopy, nasal endoscopy or CT; symptoms alone are not enough [4].",
+    "**Distinguish patterns:** separate CRS and recurrent acute rhinosinusitis from isolated acute bacterial episodes and other causes of sinonasal symptoms [4].",
+    "**Red flags (standard teaching):** unilateral disease, epistaxis, cranial neuropathy, orbital signs (proptosis, diplopia, visual change), facial swelling or numbness, or severe headache. Image and scope promptly to exclude neoplasm or complication."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Facial pain without inflammation (standard teaching):** migraine, tension-type headache and midfacial segment pain. Facial pain alone with a normal endoscopy and CT is rarely CRS.",
+    "**Rhinitis (allergic, non-allergic), septal deviation, turbinate hypertrophy, adenoid disease in children** (standard teaching); see the rhinitis entry.",
+    "**Unilateral disease (standard teaching):** inverted papilloma, malignancy, odontogenic sinusitis, fungal ball, allergic fungal rhinosinusitis, mucocele.",
+    "**Secondary CRS:** cystic fibrosis, primary ciliary dyskinesia, immune deficiency and other systemic disease [2][4]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Nasal endoscopy** for polyps, purulence and edema; confirm presence or absence of polyps in every patient with CRS [4].",
+    "**CT sinus without contrast (standard practice):** to confirm disease when endoscopy is equivocal and for surgical planning (image guidance); Lund-Mackay score 0 to 24. Not needed for uncomplicated acute disease.",
+    "**Allergy and immune testing** is an option in CRS or recurrent acute rhinosinusitis [4]; check for asthma, cystic fibrosis, immune deficiency, ciliary dyskinesia and AERD [3].",
+    "**SNOT-22** measures disease-specific quality of life: internal consistency 0.91, test-retest reliability 0.93, and a minimal clinically important difference of 8.9 points [6].",
+    "**Disease control:** consensus core criteria are overall symptom severity, CRS-related systemic steroids in the prior 6 months, nasal obstruction severity and patient-reported control [11]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm CRS with objective evidence and document polyp status [4]. Evidence: guideline strong recommendation.",
+    "**Step 2.** Start saline irrigation, intranasal corticosteroids or both [4]; screen for comorbidities that change management [3]. Evidence: guideline recommendation.",
+    "**Step 3.** Avoid empiric antibiotics given only to satisfy an insurer before surgery or imaging, and avoid antifungals [3][4]. Evidence: guideline recommendation against.",
+    "**Step 4.** If intranasal medication does not control symptoms, recommend endoscopic sinus surgery (ESS) [9]. Evidence: level 2 (RCT).",
+    "**Step 5.** With polyps and uncontrolled disease, discuss biologics (see the CRSwNP entry); do not use biologics for CRS without polyps [3]. Evidence: guideline recommendation."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Saline irrigation:** large-volume (150 mL) hypertonic irrigation improved quality of life at 3 months (RSDI mean difference 6.3) and 6 months (13.5) versus usual care, with low to very low certainty; 23% had minor side effects [7].",
+    "**Intranasal corticosteroids:** improve nasal blockage, rhinorrhea and smell, with moderate certainty, and raise the risk of epistaxis (RR 2.74) [8]; in the one study of CRS without polyps that measured disease severity, the difference was not important [8].",
+    "**Typical regimen (expert practice, not from the cited sources):** fluticasone or mometasone 2 sprays per nostril daily, or budesonide 0.5 mg in 240 mL saline irrigation once or twice daily after surgery.",
+    "**Endoscopic sinus surgery:** in MACRO, ESS lowered SNOT-22 at 6 months by 18.1 points versus clarithromycin and 20.4 versus placebo; clarithromycin did no better than placebo (difference 3.1, not significant) [9].",
+    "**Cost:** ESS cost $5,901.90 per quality-adjusted life year versus continued medical therapy and becomes the cost-effective choice within the third year after surgery [10].",
+    "**Graded evidence base:** ICAR-RS-2021 lists 22 medical and 4 surgical topics with grade A or B evidence and gives a management algorithm [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Allergy and immunology:** allergy and immune testing, AERD [4][3].",
+    "**Pulmonology:** unified airway; asthma screening and control (standard practice).",
+    "**Genetics or cystic fibrosis center; primary ciliary dyskinesia testing** for children or early-onset disease (standard practice).",
+    "**Dentistry or oral surgery:** suspected odontogenic sinusitis (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic 12-2-1** (Otobrain mnemonic, not from the literature): 12 weeks, 2 symptoms, 1 objective sign.",
+    "**Pearl:** symptoms are sensitive but not specific; always document objective inflammation [4][5].",
+    "**Pearl:** a SNOT-22 change smaller than 9 points is within noise [6].",
+    "**Pitfall:** prescribing serial antibiotics to meet a payer's 'maximal medical therapy' rule [3].",
+    "**Pitfall:** missing a long-term macrolide null result; in MACRO, low-dose clarithromycin did not beat placebo [9]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**MACRO (2025):** the first large pragmatic RCT showing ESS beats medical therapy for quality of life at 6 months [9].",
+    "**AAO-HNS 2025 update** added AERD as a modifying condition and three new CRS statements on biologics and antibiotics [3].",
+    "**Disease control definitions** are being standardized to guide escalation [11].",
+    "**Evidence gap:** saline irrigation trials are small and of low certainty [7]; endotype-guided therapy for CRS without polyps remains unproven."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 45-year-old has 6 months of nasal blockage and thick drainage; endoscopy shows edema and pus in the middle meatus without polyps. Start irrigation and an intranasal steroid; CT and ESS if not controlled [4][9]. (Composite case.)",
+    "**Atypical:** a 19-year-old with lifelong wet cough, recurrent otitis and pansinusitis on CT. Think secondary CRS: test for cystic fibrosis and primary ciliary dyskinesia before surgery [2][4]. (Composite case.)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "slug": "acute-rhinosinusitis",
+ "name": "Acute rhinosinusitis",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J01.90",
+ "board_yield": "high",
+ "definition": "Symptomatic inflammation of the nose and sinuses lasting up to 4 weeks, usually viral; acute bacterial rhinosinusitis is suspected from duration, severity or a biphasic course.",
+ "refs": [
+  {
+   "key": "payne2025",
+   "pmid": "40741969",
+   "authors": "Payne SC, McKenna M, Buckley J, et al",
+   "title": "Executive Summary of the Clinical Practice Guideline on Adult Sinusitis Update",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "AAO-HNSF clinical practice guideline update (executive summary)",
+   "level": "Guideline",
+   "doi": "10.1002/ohn.1342",
+   "key_article": true
+  },
+  {
+   "key": "rosenfeld2015",
+   "pmid": "25832968",
+   "authors": "Rosenfeld RM, Piccirillo JF, Chandrasekhar SS, et al",
+   "title": "Clinical practice guideline (update): adult sinusitis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2015,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1177/0194599815572097",
+   "key_article": true
+  },
+  {
+   "key": "wald2013",
+   "pmid": "23796742",
+   "authors": "Wald ER, Applegate KE, Bordley C, et al",
+   "title": "Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years",
+   "journal": "Pediatrics",
+   "year": 2013,
+   "design": "AAP clinical practice guideline (children 1 to 18 years)",
+   "level": "Guideline",
+   "doi": "10.1542/peds.2013-1071",
+   "key_article": true
+  },
+  {
+   "key": "chow2012",
+   "pmid": "22438350",
+   "authors": "Chow AW, Benninger MS, Brook I, et al",
+   "title": "IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults",
+   "journal": "Clin Infect Dis",
+   "year": 2012,
+   "design": "IDSA clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1093/cid/cir1043",
+   "key_article": true
+  },
+  {
+   "key": "harris2016",
+   "pmid": "26785402",
+   "authors": "Harris AM, Hicks LA, Qaseem A, et al",
+   "title": "Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention",
+   "journal": "Ann Intern Med",
+   "year": 2016,
+   "design": "ACP and CDC high-value care advice",
+   "level": "Guideline",
+   "doi": "10.7326/M15-1840",
+   "key_article": true
+  },
+  {
+   "key": "fokkens2020",
+   "pmid": "32077450",
+   "authors": "Fokkens WJ, Lund VJ, Hopkins C, et al",
+   "title": "European Position Paper on Rhinosinusitis and Nasal Polyps 2020",
+   "journal": "Rhinology",
+   "year": 2020,
+   "design": "European position paper (EPOS 2020)",
+   "level": "Guideline",
+   "doi": "10.4193/Rhin20.600"
+  },
+  {
+   "key": "lemiengre2018",
+   "pmid": "30198548",
+   "authors": "Lemiengre MB, van Driel ML, Merenstein D, et al",
+   "title": "Antibiotics for acute rhinosinusitis in adults",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2018,
+   "design": "Cochrane systematic review and meta-analysis, 15 RCTs (3,057 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD006089.pub5",
+   "key_article": true
+  },
+  {
+   "key": "young2008",
+   "pmid": "18342685",
+   "authors": "Young J, De Sutter A, Merenstein D, et al",
+   "title": "Antibiotics for adults with clinically diagnosed acute rhinosinusitis: a meta-analysis of individual patient data",
+   "journal": "Lancet",
+   "year": 2008,
+   "design": "Individual patient data meta-analysis, 9 RCTs",
+   "level": "1",
+   "doi": "10.1016/S0140-6736(08)60416-X",
+   "key_article": true
+  },
+  {
+   "key": "hayward2012",
+   "pmid": "22585889",
+   "authors": "Hayward G, Heneghan C, Perera R, et al",
+   "title": "Intranasal corticosteroids in management of acute sinusitis: a systematic review and meta-analysis",
+   "journal": "Ann Fam Med",
+   "year": 2012,
+   "design": "Systematic review and meta-analysis, 6 RCTs (2,495 patients)",
+   "level": "1",
+   "doi": "10.1370/afm.1338",
+   "key_article": true
+  },
+  {
+   "key": "zhao2020",
+   "pmid": "32408012",
+   "authors": "Zhao EE, Koochakzadeh S, Nguyen SA, et al",
+   "title": "Orbital complications of acute bacterial rhinosinusitis in the pediatric population: A systematic review and meta-analysis",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 35 studies (pediatric orbital complications)",
+   "level": "3",
+   "doi": "10.1016/j.ijporl.2020.110078"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Very common (standard teaching):** adults average 2 to 3 colds a year and 0.5% to 2% of viral episodes are complicated by bacterial sinusitis; it is one of the most common reasons for an outpatient antibiotic.",
+    "**Antibiotic overuse:** acute respiratory tract infection is the most common reason adults receive antibiotics, often inappropriately [5].",
+    "**Natural history:** without antibiotics, 46% of adults are cured at 1 week and 64% at 14 days [7]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Viral first (standard teaching):** rhinovirus and other respiratory viruses inflame the mucosa, swell the ostia and impair mucociliary clearance; CT changes are common in simple colds.",
+    "**Bacterial superinfection (standard teaching):** Streptococcus pneumoniae, nontypeable Haemophilus influenzae and Moraxella catarrhalis (more in children); Staphylococcus aureus and anaerobes in complicated or odontogenic disease.",
+    "**Changing microbiology:** in pediatric orbital complications, S pneumoniae-positive cultures fell from 20.5% to 9.1% in more recent studies [10]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Definition (AAO-HNS, standard teaching):** up to 4 weeks of purulent nasal drainage with nasal obstruction, facial pain-pressure-fullness, or both.",
+    "**When to suspect bacterial disease (adults):** symptoms persisting more than 10 days; severe onset with fever over 39 °C and purulent discharge or facial pain for 3 or more consecutive days; or worsening after an initially improving viral illness of about 5 days ('double sickening') [5].",
+    "**Children:** persistent illness (discharge or daytime cough more than 10 days), worsening course, or severe onset (fever of 39 °C or more and purulent discharge for 3 days) [3].",
+    "**Distinguish** presumed bacterial disease from viral and non-infectious causes [2].",
+    "**Red flags (standard teaching):** periorbital swelling or erythema, proptosis, diplopia, reduced vision, severe headache, frontal swelling (Pott puffy tumor), altered mental status, meningism. See the orbital complications entry."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Viral rhinosinusitis (common cold), allergic rhinitis, dental infection (odontogenic sinusitis), migraine or tension headache, nasal foreign body in a child (unilateral foul discharge)** (standard teaching).",
+    "**Recurrent acute rhinosinusitis versus CRS:** separate recurrent episodes and chronic disease from isolated episodes [2]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Clinical diagnosis.** No imaging for uncomplicated acute rhinosinusitis unless a complication or alternative diagnosis is suspected [2].",
+    "**Children:** no imaging to separate bacterial from viral disease; contrast CT of the sinuses when an orbital or central nervous system complication is suspected [3].",
+    "**Signs predict little:** common signs and symptoms cannot identify adults who clearly benefit from antibiotics [8].",
+    "**Endoscopic culture (standard practice):** from the middle meatus for treatment failure, immunocompromise or complications."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Viral rhinosinusitis: symptomatic care only; analgesics, intranasal steroids and saline are options [2]. Evidence: guideline option.",
+    "**Step 2.** Uncomplicated bacterial rhinosinusitis in adults: watchful waiting or antibiotics, now regardless of severity [1]. Evidence: guideline recommendation.",
+    "**Step 3.** If treating: amoxicillin with or without clavulanate first line [1], for 5 to 10 days [2]. Evidence: guideline recommendation.",
+    "**Step 4.** Worse or not better by 7 days: reassess to confirm the diagnosis, exclude other causes and detect complications [2]. Evidence: guideline recommendation.",
+    "**Step 5.** Children: antibiotics for severe onset or worsening course; antibiotics or 3 more days of observation for persistent illness [3]. Evidence: guideline recommendation."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Antibiotics, modest benefit:** only 5 to 11 more people per 100 are cured faster; NNT 19 for clinically diagnosed disease, and side effects occur in 13 more per 100 (NNH 8) [7].",
+    "**Who benefits more:** cure was more likely with antibiotics when CT showed a fluid level or total opacification (NNT 4) [7].",
+    "**Individual patient data:** 15 patients must be treated for 1 extra cure; longer symptoms do not by themselves justify antibiotics [8].",
+    "**Intranasal corticosteroids:** small benefit (risk difference 0.08 at 14 to 21 days), larger at 21 days and with higher doses [9].",
+    "**Typical regimen (expert practice, not from the cited sources):** amoxicillin 500 mg three times daily or 875 mg twice daily, or amoxicillin-clavulanate 875/125 mg twice daily; high dose (2 g twice daily) for risk of resistance; doxycycline or a respiratory fluoroquinolone for true penicillin allergy. Children: amoxicillin 45 to 90 mg/kg/day.",
+    "**IDSA** guidance covers empiric antibiotics and adjuncts for children and adults [4]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**ENT, same day:** any orbital or intracranial sign (standard practice).",
+    "**Ophthalmology, infectious disease, neurosurgery:** complications (standard practice).",
+    "**Dentistry:** odontogenic source (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic 10-3-5 for bacterial disease** (Otobrain mnemonic, not from the literature): more than 10 days, 3 days of severe fever and pus, or worse after 5 days of improving.",
+    "**Pearl:** most adults improve without antibiotics; watchful waiting is guideline-endorsed [1][7].",
+    "**Pearl:** no single sign justifies antibiotics; even with purulent discharge in the pharynx, 8 patients must be treated for 1 extra cure [8].",
+    "**Pitfall:** sinus imaging for an uncomplicated episode [2][3].",
+    "**Pitfall:** missing periorbital swelling in a child with a 'cold' (standard teaching)."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**2025 AAO-HNS update:** extended watchful waiting to all uncomplicated bacterial cases and changed first line to amoxicillin with or without clavulanate [1].",
+    "**EPOS 2020** adds updated care pathways for acute and chronic disease, including self-care and pharmacists [6].",
+    "**Evidence gap:** better tools are needed to pick the few adults who benefit from antibiotics [8][7]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 34-year-old has 12 days of congestion and purulent drainage with maxillary pressure, no fever, no eye signs. Offer watchful waiting with a safety-net prescription or amoxicillin-clavulanate; saline and intranasal steroid for symptoms [1][9]. (Composite case.)",
+    "**Atypical:** a 9-year-old had a cold that improved, then 2 days later spiked a fever with eyelid swelling. Worsening course with a possible orbital complication: contrast CT and admission [3]. (Composite case.)"
+   ]
+  }
+ ]
+}

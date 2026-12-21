@@ -1,0 +1,264 @@
+{
+ "slug": "inverted-papilloma",
+ "name": "Sinonasal inverted papilloma",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "D14.0",
+ "board_yield": "high",
+ "definition": "A benign but locally aggressive Schneiderian papilloma of the lateral nasal wall and sinuses that grows inward, recurs if the attachment site is not cleared, and transforms into squamous cell carcinoma in a minority.",
+ "refs": [
+  {
+   "key": "krouse2000",
+   "pmid": "10852514",
+   "authors": "Krouse JH",
+   "title": "Development of a staging system for inverted papilloma",
+   "journal": "Laryngoscope",
+   "year": 2000,
+   "design": "Staging system derived from literature review",
+   "level": "5",
+   "doi": "10.1097/00005537-200006000-00015",
+   "key_article": true
+  },
+  {
+   "key": "krouse2001",
+   "pmid": "11283822",
+   "authors": "Krouse JH",
+   "title": "Endoscopic treatment of inverted papilloma: safety and efficacy",
+   "journal": "Am J Otolaryngol",
+   "year": 2001,
+   "design": "Systematic review of endoscopic treatment",
+   "level": "3",
+   "doi": "10.1053/ajot.2001.22563",
+   "key_article": true
+  },
+  {
+   "key": "mchugh2026",
+   "pmid": "43025857",
+   "authors": "McHugh N, Bawa J, Qureishi A, et al",
+   "title": "Prevalence of Synchronous and Metachronous Malignancy in Sinonasal Inverted Papilloma: Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Systematic review and meta-analysis, 68 studies (7,412 patients)",
+   "level": "2",
+   "doi": "10.1002/lary.71054",
+   "key_article": true
+  },
+  {
+   "key": "re2017",
+   "pmid": "28432463",
+   "authors": "Re M, Gioacchini FM, Bajraktari A, et al",
+   "title": "Malignant transformation of sinonasal inverted papilloma and related genetic alterations: a systematic review",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2017,
+   "design": "Systematic review and meta-analysis, 29 studies (3,177 patients)",
+   "level": "3",
+   "doi": "10.1007/s00405-017-4571-2",
+   "key_article": true
+  },
+  {
+   "key": "trent2022",
+   "pmid": "34637363",
+   "authors": "Trent MS, Goshtasbi K, Hui L, et al",
+   "title": "A Systematic Review of Definitive Treatment for Inverted Papilloma Attachment Site and Associations With Recurrence",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2022,
+   "design": "Systematic review, 14 studies (585 patients)",
+   "level": "3",
+   "doi": "10.1177/01945998211051975",
+   "key_article": true
+  },
+  {
+   "key": "udager2015",
+   "pmid": "25931286",
+   "authors": "Udager AM, Rolland DCM, McHugh JB, et al",
+   "title": "High-Frequency Targetable EGFR Mutations in Sinonasal Squamous Cell Carcinomas Arising from Inverted Sinonasal Papilloma",
+   "journal": "Cancer Res",
+   "year": 2015,
+   "design": "Molecular cohort study (next-generation sequencing)",
+   "level": "3",
+   "doi": "10.1158/0008-5472.CAN-15-0340",
+   "key_article": true
+  },
+  {
+   "key": "udager2018",
+   "pmid": "29145573",
+   "authors": "Udager AM, McHugh JB, Goudsmit CM, et al",
+   "title": "Human papillomavirus (HPV) and somatic EGFR mutations are essential, mutually exclusive oncogenic mechanisms for inverted sinonasal papillomas and associated sinonasal squamous cell carcinomas",
+   "journal": "Ann Oncol",
+   "year": 2018,
+   "design": "Molecular cohort study (HPV and EGFR)",
+   "level": "3",
+   "doi": "10.1093/annonc/mdx736",
+   "key_article": true
+  },
+  {
+   "key": "udager2016",
+   "pmid": "27234382",
+   "authors": "Udager AM, McHugh JB, Betz BL, et al",
+   "title": "Activating KRAS mutations are characteristic of oncocytic sinonasal papilloma and associated sinonasal squamous cell carcinoma",
+   "journal": "J Pathol",
+   "year": 2016,
+   "design": "Molecular cohort study (oncocytic papilloma)",
+   "level": "3",
+   "doi": "10.1002/path.4750"
+  },
+  {
+   "key": "yan2019",
+   "pmid": "30515841",
+   "authors": "Yan CH, Tong CCL, Penta M, et al",
+   "title": "Imaging predictors for malignant transformation of inverted papilloma",
+   "journal": "Laryngoscope",
+   "year": 2019,
+   "design": "Retrospective imaging cohort",
+   "level": "4",
+   "doi": "10.1002/lary.27582",
+   "key_article": true
+  },
+  {
+   "key": "lee2021",
+   "pmid": "33507208",
+   "authors": "Lee JJ, Peterson AM, Embry TW, et al",
+   "title": "Survival Outcomes of De Novo vs Inverted Papilloma-Associated Sinonasal Squamous Cell Carcinoma: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2021,
+   "design": "Systematic review and meta-analysis, 18 studies",
+   "level": "3",
+   "doi": "10.1001/jamaoto.2020.5261",
+   "key_article": true
+  },
+  {
+   "key": "birkenbeuel2022",
+   "pmid": "35141984",
+   "authors": "Birkenbeuel JL, Pang JC, Lee A, et al",
+   "title": "Long-term outcomes in sinonasal squamous cell carcinoma arising from inverted papilloma: Systematic review",
+   "journal": "Head Neck",
+   "year": 2022,
+   "design": "Systematic review, 28 studies (663 patients)",
+   "level": "3",
+   "doi": "10.1002/hed.26995",
+   "key_article": true
+  },
+  {
+   "key": "anari2010",
+   "pmid": "20388243",
+   "authors": "Anari S, Carrie S",
+   "title": "Sinonasal inverted papilloma: narrative review",
+   "journal": "J Laryngol Otol",
+   "year": 2010,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1017/S0022215110000599"
+  },
+  {
+   "key": "tong2021",
+   "pmid": "33337611",
+   "authors": "Tong CCL, Palmer JN",
+   "title": "Updates in the cause of sinonasal inverted papilloma and malignant transformation to squamous cell carcinoma",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2021,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1097/MOO.0000000000000692"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Most common benign sinonasal neoplasm** with a known risk of recurrence [5].",
+    "**Patients (standard teaching):** men about 3 to 1, peak age 50 to 60, almost always unilateral, arising from the lateral nasal wall or maxillary sinus.",
+    "**Recurrence:** pooled 17.5% across 68 studies [3].",
+    "**Malignancy:** pooled 5.6% (synchronous 4.3%, metachronous 1.3%) [3]; an older meta-analysis of all Schneiderian papillomas found 9% [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Tissue (standard teaching):** one of three Schneiderian papillomas (inverted, exophytic, oncocytic); thickened epithelium grows inward (endophytic) into stroma with an intact basement membrane, often with transmigrating neutrophils.",
+    "**Molecular:** activating EGFR mutations in 88% of inverted papillomas and 77% of associated squamous cell carcinomas, identical in matched pairs; not found in exophytic or oncocytic papillomas [6].",
+    "**HPV versus EGFR:** EGFR mutation and HPV infection are mutually exclusive, alternative drivers; progression to carcinoma is linked to HPV and absent EGFR mutation [7]. HPV detection rates vary from 0% to 100% by method [13].",
+    "**Oncocytic papilloma** carries KRAS mutations instead [8]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Symptoms (standard teaching):** unilateral nasal obstruction, rhinorrhea, epistaxis, hyposmia; often found incidentally.",
+    "**Exam (standard teaching):** unilateral, firm, papillary, more vascular-looking mass than a polyp, often from the middle meatus.",
+    "**Signs that suggest carcinoma:** loss of the convoluted cerebriform pattern on MRI, low ADC on diffusion imaging, orbital wall attachment and bone erosion on CT [9].",
+    "**Red flags (standard teaching):** pain, cranial neuropathy, proptosis, cheek swelling or numbness, rapid growth."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Inflammatory polyp, antrochoanal polyp, other Schneiderian papillomas, squamous cell carcinoma, juvenile angiofibroma (adolescent boy), olfactory neuroblastoma, melanoma** (standard teaching).",
+    "**Carcinoma arising in papilloma versus de novo carcinoma:** de novo disease carries nearly twice the risk of death (HR 1.87) [10]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Endoscopy and office biopsy (standard practice):** biopsy any unilateral mass after imaging if a vascular or skull base lesion is possible.",
+    "**CT (standard teaching):** focal hyperostosis or a bony 'cone' often marks the attachment site.",
+    "**MRI:** convoluted cerebriform pattern supports benign papilloma; its loss and low ADC raise concern for carcinoma [9].",
+    "**Krouse staging (stage I to IV, often written T1 to T4):** I nasal cavity only; II ethmoid and medial or superior maxillary sinus; III lateral or inferior maxillary sinus, frontal or sphenoid sinus; IV spread outside the nose and sinuses or any malignancy [1].",
+    "**No reliable marker** yet predicts recurrence or malignant change [12]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Unilateral mass: image (CT plus MRI), then biopsy [9]. Evidence: level 4.",
+    "**Step 2.** Plan complete resection around the attachment site; endoscopic surgery when the whole attachment can be reached [2][5]. Evidence: level 3.",
+    "**Step 3.** Add frozen sections at the margins [5]. Evidence: level 3.",
+    "**Step 4.** Carcinoma found: manage as sinonasal squamous cell carcinoma with tumor board review [11]. Evidence: level 3.",
+    "**Step 5.** Long-term endoscopic surveillance, with MRI for poorly seen sites [3]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Attachment-site management:** debulk, strip mucosa over the attachment and drill the underlying bone; pooled recurrence 5.8% in studies reporting attachment site [5].",
+    "**Site matters:** the maxillary sinus is the most common attachment (50.9%); the sphenoid has the highest recurrence (10.4%) [5].",
+    "**Frozen sections:** clear margins lowered recurrence to 3.4% from 7.3% [5].",
+    "**Endoscopic versus open:** endoscopic results match external approaches with less morbidity; Caldwell-Luc and limited intranasal excision have unacceptable recurrence [2].",
+    "**Adjuncts (standard teaching):** endoscopic medial maxillectomy or prelacrimal approach for anterior or lateral maxillary attachment; Draf III or osteoplastic flap for lateral frontal disease.",
+    "**Carcinoma ex papilloma:** 74% present at T3 or T4; 5-year survival 62%; 24% recur at a mean of 24 months [11]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Head and neck tumor board, radiation and medical oncology:** any carcinoma [11].",
+    "**Neuroradiology:** MRI review for malignant features and recurrence (standard practice).",
+    "**Ophthalmology or neurosurgery:** orbital or skull base extension (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic I-PAP** (Otobrain mnemonic, not from the literature): Inward growth, Papilloma on one side, Attachment site drilled, Persistent surveillance.",
+    "**Pearl:** the cure is at the attachment site, not the bulk of the tumor [5].",
+    "**Pearl:** about 1 in 6 recur and about 1 in 20 harbor cancer; counsel and follow for years [3].",
+    "**Pitfall:** calling a unilateral polyp benign without pathology (standard teaching).",
+    "**Pitfall:** stopping surveillance after 2 years; recurrence after carcinoma averages 24 months and can be later [11]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Targeted therapy:** irreversible EGFR inhibitors blocked growth of papilloma-associated carcinoma cells in the lab [6].",
+    "**Imaging biomarkers:** MRI pattern and ADC may predict transformation before surgery [9].",
+    "**Evidence gap:** staging systems and outcome reporting are not standardized, which limits comparison between studies [12]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 58-year-old man has 1 year of right nasal obstruction; endoscopy shows a papillary middle meatal mass and CT a hyperostotic spot on the medial maxillary wall. Biopsy shows inverted papilloma, Krouse T2. Endoscopic resection with drilling of the attachment and frozen margins [1][5]. (Composite case.)",
+    "**Atypical:** a 66-year-old with a 'recurrent papilloma' now has cheek numbness; MRI shows loss of the cerebriform pattern and orbital floor erosion. Suspect carcinoma ex papilloma: biopsy and tumor board [9][10]. (Composite case.)"
+   ]
+  }
+ ]
+}

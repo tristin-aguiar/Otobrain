@@ -1,0 +1,213 @@
+{
+ "slug": "sinonasal-mucocele",
+ "name": "Sinonasal mucocele",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J34.1",
+ "board_yield": "medium",
+ "definition": "An epithelium-lined, mucus-filled sac that forms when a sinus outflow tract is blocked and slowly expands, remodeling bone toward the orbit and skull base.",
+ "refs": [
+  {
+   "key": "scangas2013",
+   "pmid": "23696282",
+   "authors": "Scangas GA, Gudis DA, Kennedy DW",
+   "title": "The natural history and clinical characteristics of paranasal sinus mucoceles: a clinical review",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2013,
+   "design": "Retrospective series and review, 133 mucoceles",
+   "level": "4",
+   "doi": "10.1002/alr.21178",
+   "key_article": true
+  },
+  {
+   "key": "harel2001",
+   "pmid": "11802010",
+   "authors": "Har-El G",
+   "title": "Endoscopic management of 108 sinus mucoceles",
+   "journal": "Laryngoscope",
+   "year": 2001,
+   "design": "Retrospective series, 108 mucoceles",
+   "level": "4",
+   "doi": "10.1097/00005537-200112000-00009",
+   "key_article": true
+  },
+  {
+   "key": "lund1998",
+   "pmid": "9538443",
+   "authors": "Lund VJ",
+   "title": "Endoscopic management of paranasal sinus mucocoeles",
+   "journal": "J Laryngol Otol",
+   "year": 1998,
+   "design": "Retrospective series, 48 mucoceles",
+   "level": "4",
+   "doi": "10.1017/s0022215100139854",
+   "key_article": true
+  },
+  {
+   "key": "benkhatar2018",
+   "pmid": "30273428",
+   "authors": "Benkhatar H, Khettab I, Sultanik P, et al",
+   "title": "Mucocele development after endoscopic sinus surgery for nasal polyposis: A long-term analysis",
+   "journal": "Ear Nose Throat J",
+   "year": 2018,
+   "design": "Retrospective cohort, 153 patients, 7 years or more of follow-up",
+   "level": "4",
+   "doi": "10.1177/014556131809700918",
+   "key_article": true
+  },
+  {
+   "key": "zukin2017",
+   "pmid": "28695766",
+   "authors": "Zukin LM, Hink EM, Liao S, et al",
+   "title": "Endoscopic Management of Paranasal Sinus Mucoceles: Meta-analysis of Visual Outcomes",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2017,
+   "design": "Systematic review and meta-analysis, 85 studies (207 patients)",
+   "level": "4",
+   "doi": "10.1177/0194599817717674",
+   "key_article": true
+  },
+  {
+   "key": "kim2011",
+   "pmid": "21819766",
+   "authors": "Kim YS, Kim K, Lee JG, et al",
+   "title": "Paranasal sinus mucoceles with ophthalmologic manifestations: a 17-year review of 96 cases",
+   "journal": "Am J Rhinol Allergy",
+   "year": 2011,
+   "design": "Retrospective series, 352 patients (96 with eye findings)",
+   "level": "4",
+   "doi": "10.2500/ajra.2011.25.3624",
+   "key_article": true
+  },
+  {
+   "key": "aladeyelu2025",
+   "pmid": "39825197",
+   "authors": "Aladeyelu OS, Burge PM, Atiba PM, et al",
+   "title": "Paranasal sinus mucoceles and its distortion of craniofacial-orbital anatomy: a narrative synthesis",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2025,
+   "design": "Narrative synthesis, 18 studies (638 patients)",
+   "level": "4",
+   "doi": "10.1007/s00405-024-09174-y",
+   "key_article": true
+  },
+  {
+   "key": "nazar2011",
+   "pmid": "21683933",
+   "authors": "Nazar R, Naser A, Pardo J, et al",
+   "title": "[Endoscopic management of paranasal sinus mucoceles: experience with 46 patients]",
+   "journal": "Acta Otorrinolaringol Esp",
+   "year": 2011,
+   "design": "Retrospective series, 46 patients",
+   "level": "4",
+   "doi": "10.1016/j.otorri.2011.04.004"
+  },
+  {
+   "key": "paksoy2024",
+   "pmid": "38883479",
+   "authors": "Paksoy M, Keskin S, Erdoğan BA",
+   "title": "The Relationship Between Destruction Sites and Clinical Findings in Diffuse Paranasal Sinus Mucoceles",
+   "journal": "Indian J Otolaryngol Head Neck Surg",
+   "year": 2024,
+   "design": "Retrospective series, 19 patients with extensive mucoceles",
+   "level": "4",
+   "doi": "10.1007/s12070-024-04533-x"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Site:** frontal (26.4%), ethmoid (24.0%) and frontoethmoidal (23.3%) mucoceles are most common [7]; sphenoid and maxillary are rarer [2].",
+    "**Latency:** diagnosed a mean 5.3 years after endoscopic sinus surgery, 17.7 years after facial trauma and 18.1 years after open sinus surgery; mean age 53 [1].",
+    "**After surgery for polyps:** 13.1% developed a mucocele over 7 or more years, a mean 6.25 years after surgery [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Mechanism (standard teaching):** outflow obstruction (scar, trauma, polyps, tumor, prior surgery) traps mucus in an epithelium-lined sac; pressure plus inflammatory mediators (IL-1, IL-6, prostaglandin E2) drive osteoclastic bone remodeling, so the sac expands slowly and thins or erodes bone.",
+    "**Pyocele (standard teaching):** an infected mucocele; it behaves acutely and threatens the orbit.",
+    "**Anatomy at risk:** lamina papyracea, orbital walls and skull base erosion are typical of frontal and ethmoid mucoceles [7]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Common symptoms are vague:** headache (42.1%) and facial pressure (28.6%), even with large lesions [1].",
+    "**Orbit and skull base:** 44.9% had intraorbital or intracranial extension [1]; in a larger series 83.3% had orbital extension and 55.5% skull base erosion [2].",
+    "**Eye signs:** proptosis, diplopia, ptosis, epiphora and visual loss, more often with anterior sinus mucoceles [7]; periorbital swelling and pain were the commonest eye findings [6].",
+    "**Red flag:** optic neuropathy (reduced acuity, relative afferent pupillary defect) occurred in 18 of 96 patients with eye findings [6]. Sphenoid mucoceles can cause vision loss and cranial nerve palsies (standard teaching)."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Retention cyst (no expansion), allergic fungal rhinosinusitis, fibrous dysplasia, cholesterol granuloma, cephalocele, inverted papilloma and malignancy** (standard teaching).",
+    "**Orbital cellulitis or abscess** when a pyocele presents acutely (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**CT (standard teaching):** smooth, expansile, homogeneous non-enhancing opacity with thinned or remodeled bone; shows orbital and skull base defects.",
+    "**MRI (standard teaching):** separates mucocele from tumor or cephalocele; signal varies with protein content; only a thin peripheral rim enhances (tumor enhances solidly).",
+    "**Ophthalmology exam** with acuity, pupils, motility and fields when the orbit is involved [6][5]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm on CT and MRI; assess the eye [6]. Evidence: level 4.",
+    "**Step 2.** Plan endoscopic marsupialization as first-line treatment [2][3]. Evidence: level 4.",
+    "**Step 3.** Vision loss: operate promptly; emergency surgery is not required for recovery [5]. Evidence: level 4.",
+    "**Step 4.** Pyocele or infected mucocele with optic neuropathy: drain and treat infection [6]. Evidence: level 4.",
+    "**Step 5.** Long-term follow-up after any sinus surgery or trauma [1][4]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Endoscopic marsupialization:** recurrence 0.9% (1 of 108, frontal) [2]; no recurrences after purely endoscopic marsupialization in another series [3].",
+    "**Why marsupialize (standard teaching):** the lining is left in place and opened widely into the nose; removing the lining risks dura and periorbita and adds no benefit.",
+    "**Practice shift:** endoscopic surgery rose from 34% to over 90% of first operations for mucoceles [8].",
+    "**Safety:** 114 of 133 mucoceles treated endoscopically without complication [1].",
+    "**External or combined approaches** (trephine, osteoplastic flap, Caldwell-Luc, craniotomy) remain for lateral frontal or extensive disease [9].",
+    "**Vision:** improved in 71.5% after endoscopic surgery; surgery within 6 days of presentation correlated with better recovery [5].",
+    "**Infection control** was the only factor tied to visual outcome in mucocele optic neuropathy [6]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Ophthalmology:** baseline and follow-up eye exam [6].",
+    "**Neurosurgery:** skull base erosion with dural exposure or intracranial extension (standard practice).",
+    "**Radiology:** MRI to exclude tumor or cephalocele (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic MUCO** (Otobrain mnemonic, not from the literature): Mass that expands, Uneventful for years then Urgent for the eye, CT plus MRI, Open it wide (marsupialize).",
+    "**Pearl:** a new frontal headache years after sinus surgery or trauma can be a mucocele [1].",
+    "**Pearl:** vision loss from a mucocele is often reversible even when severe [5].",
+    "**Pitfall:** discharging patients after polyp surgery without long-term follow-up [4].",
+    "**Pitfall:** stripping the lining off the dura or periorbita (standard teaching)."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Risk prediction:** a preoperative Lund-Mackay score above 19 predicted mucocele after polyp surgery [4].",
+    "**Evidence gap:** all evidence is retrospective; vision data come mostly from case reports [5]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 60-year-old with ethmoidectomy 8 years ago has new left proptosis and diplopia; CT shows an expansile frontoethmoidal opacity eroding the lamina papyracea. Endoscopic marsupialization with ophthalmology follow-up [2][1]. (Composite case.)",
+    "**Atypical:** a 45-year-old has sudden vision loss in one eye, fever and headache; MRI shows an infected sphenoid mucocele. Urgent endoscopic drainage plus antibiotics; vision can recover [6][5]. (Composite case.)"
+   ]
+  }
+ ]
+}

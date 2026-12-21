@@ -1,0 +1,257 @@
+{
+ "slug": "allergic-and-nonallergic-rhinitis",
+ "name": "Allergic and non-allergic rhinitis",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J30.9, J31.0",
+ "board_yield": "high",
+ "definition": "Symptomatic inflammation of the nasal mucosa: allergic rhinitis is IgE-mediated; non-allergic rhinitis has no systemic sensitization and includes vasomotor (idiopathic), drug-induced, hormonal, gustatory, occupational and senile forms; local allergic rhinitis sits between them.",
+ "refs": [
+  {
+   "key": "seidman2015",
+   "pmid": "25644617",
+   "authors": "Seidman MD, Gurgel RK, Lin SY, et al",
+   "title": "Clinical practice guideline: Allergic rhinitis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2015,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1177/0194599814561600",
+   "key_article": true
+  },
+  {
+   "key": "wise2023",
+   "pmid": "36878860",
+   "authors": "Wise SK, Damask C, Roland LT, et al",
+   "title": "International consensus statement on allergy and rhinology: Allergic rhinitis - 2023",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2023,
+   "design": "International consensus statement (ICAR-Allergic Rhinitis 2023), graded evidence",
+   "level": "Guideline",
+   "doi": "10.1002/alr.23090",
+   "key_article": true
+  },
+  {
+   "key": "sousapinto2026",
+   "pmid": "41324154",
+   "authors": "Sousa-Pinto B, Bousquet J, Vieira RJ, et al",
+   "title": "Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal Treatments",
+   "journal": "Allergy",
+   "year": 2026,
+   "design": "ARIA-EAACI GRADE guideline, 2024-2025 revision",
+   "level": "Guideline",
+   "doi": "10.1111/all.70131",
+   "key_article": true
+  },
+  {
+   "key": "hellings2017",
+   "pmid": "28474799",
+   "authors": "Hellings PW, Klimek L, Cingi C, et al",
+   "title": "Non-allergic rhinitis: Position paper of the European Academy of Allergy and Clinical Immunology",
+   "journal": "Allergy",
+   "year": 2017,
+   "design": "EAACI position paper",
+   "level": "5",
+   "doi": "10.1111/all.13200",
+   "key_article": true
+  },
+  {
+   "key": "hamizan2017",
+   "pmid": "28727909",
+   "authors": "Hamizan AW, Rimmer J, Alvarado R, et al",
+   "title": "Positive allergen reaction in allergic and nonallergic rhinitis: a systematic review",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2017,
+   "design": "Systematic review, 46 studies",
+   "level": "3",
+   "doi": "10.1002/alr.21988",
+   "key_article": true
+  },
+  {
+   "key": "manole2024",
+   "pmid": "38375713",
+   "authors": "Manole F, Bayar Muluk N, Oğuz O, et al",
+   "title": "Local allergic rhinitis - a narrative review",
+   "journal": "Eur Rev Med Pharmacol Sci",
+   "year": 2024,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.26355/eurrev_202402_35344"
+  },
+  {
+   "key": "sousapinto2025",
+   "pmid": "39548801",
+   "authors": "Sousa-Pinto B, Vieira RJ, Bognanni A, et al",
+   "title": "Efficacy and safety of intranasal medications for allergic rhinitis: Network meta-analysis",
+   "journal": "Allergy",
+   "year": 2025,
+   "design": "Systematic review and network meta-analysis, 167 studies",
+   "level": "1",
+   "doi": "10.1111/all.16384",
+   "key_article": true
+  },
+  {
+   "key": "debbaneh2019",
+   "pmid": "30961435",
+   "authors": "Debbaneh PM, Bareiss AK, Wise SK, et al",
+   "title": "Intranasal Azelastine and Fluticasone as Combination Therapy for Allergic Rhinitis: Systematic Review and Meta-analysis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2019,
+   "design": "Systematic review and meta-analysis, 8 studies",
+   "level": "1",
+   "doi": "10.1177/0194599819841883",
+   "key_article": true
+  },
+  {
+   "key": "dhami2017",
+   "pmid": "28493631",
+   "authors": "Dhami S, Nurmatov U, Arasi S, et al",
+   "title": "Allergen immunotherapy for allergic rhinoconjunctivitis: A systematic review and meta-analysis",
+   "journal": "Allergy",
+   "year": 2017,
+   "design": "Systematic review and meta-analysis, 160 studies",
+   "level": "1",
+   "doi": "10.1111/all.13201",
+   "key_article": true
+  },
+  {
+   "key": "head2018",
+   "pmid": "29932206",
+   "authors": "Head K, Snidvongs K, Glew S, et al",
+   "title": "Saline irrigation for allergic rhinitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2018,
+   "design": "Cochrane systematic review, 14 RCTs (747 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD012597.pub2"
+  },
+  {
+   "key": "gevorgyan2015",
+   "pmid": "26171907",
+   "authors": "Gevorgyan A, Segboer C, Gorissen R, et al",
+   "title": "Capsaicin for non-allergic rhinitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2015,
+   "design": "Cochrane systematic review, 4 RCTs (302 patients)",
+   "level": "2",
+   "doi": "10.1002/14651858.CD010591.pub2",
+   "key_article": true
+  },
+  {
+   "key": "senanayake2022",
+   "pmid": "35695191",
+   "authors": "Senanayake P, Wong E, McBride K, et al",
+   "title": "Efficacy of Vidian Neurectomy and Posterior Nasal Neurectomy in the Management of Nonallergic Rhinitis: A Systematic Review",
+   "journal": "Am J Rhinol Allergy",
+   "year": 2022,
+   "design": "Systematic review, 9 studies (229 patients)",
+   "level": "3",
+   "doi": "10.1177/19458924221105933",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Allergic rhinitis (AR):** affects nearly 1 in 6 Americans, is the most common chronic disease of US children, and costs $2 to $5 billion a year in direct care [1].",
+    "**Non-allergic rhinitis (NAR):** a large share of patients with persistent rhinitis have no systemic sensitization [4].",
+    "**Mixed rhinitis (standard teaching):** many patients have both allergic and non-allergic triggers."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**AR, molecular (standard teaching):** IgE-mediated type 1 hypersensitivity. The early phase (minutes) is mast cell release of histamine and leukotrienes: sneezing, itch, watery rhinorrhea. The late phase (4 to 8 hours) is eosinophil and Th2 influx: congestion.",
+    "**Priming (standard teaching):** repeated exposure lowers the dose needed to provoke symptoms through the season.",
+    "**NAR subtypes:** drug-induced, occupational, hormonal (including pregnancy), gustatory, senile and idiopathic rhinitis; nasal hyperresponsiveness to nonspecific triggers occurs in both AR and NAR [4].",
+    "**Local allergic rhinitis (entopy):** type 2 nasal inflammation with local IgE but negative skin and blood tests [6][4]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**AR:** history consistent with an allergic cause plus 1 or more of congestion, rhinorrhea, nasal itch or sneezing; clear rhinorrhea, pale mucosa and red, watery eyes support it [1].",
+    "**Associated conditions to document:** asthma, atopic dermatitis, sleep-disordered breathing, conjunctivitis, rhinosinusitis and otitis media [1].",
+    "**NAR:** at least 2 of obstruction, rhinorrhea, sneezing or itch, with no infection and no systemic sensitization [4]; symptoms are often triggered by cold air, odors, alcohol or food (standard teaching).",
+    "**Red flags (standard teaching):** unilateral symptoms, epistaxis, clear unilateral drip that is positional (CSF leak; send beta-2 transferrin), smell loss with a mass."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Rhinitis medicamentosa (standard teaching):** rebound congestion after more than 3 to 5 days of topical decongestant.",
+    "**Drug-induced (standard teaching):** alpha-blockers, PDE5 inhibitors, ACE inhibitors, oral contraceptives, NSAIDs (AERD).",
+    "**Structural and other (standard teaching):** septal deviation, turbinate hypertrophy, adenoid hypertrophy, CRS with or without polyps, CSF rhinorrhea, granulomatous disease.",
+    "**Local allergic rhinitis** looks like NAR on standard tests; a nasal allergen challenge is needed to diagnose it [6]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Clinical diagnosis first;** skin or blood specific IgE testing when empiric therapy fails, the diagnosis is uncertain, or the allergen must be known to target therapy (such as immunotherapy) [1].",
+    "**No routine sinus imaging** for symptoms of AR [1].",
+    "**Nasal allergen challenge:** positive in 86.3% of AR and 24.7% of NAR patients, so about a quarter of 'non-allergic' patients react locally [5].",
+    "**Endoscopy (standard practice):** when symptoms are unilateral, refractory or obstructive, to exclude polyps, tumor or structural disease."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Allergen avoidance or environmental control for identified, relevant allergens is an option [1]. Evidence: guideline option.",
+    "**Step 2.** AR with quality-of-life impact: intranasal corticosteroid; sneezing and itch: second-generation oral antihistamine [1]. Evidence: guideline strong recommendation.",
+    "**Step 3.** Not controlled: intranasal antihistamine plus corticosteroid, preferred over either alone [3][7]. Evidence: level 1.",
+    "**Step 4.** Still inadequate: offer or refer for immunotherapy, sublingual or subcutaneous [1][9]. Evidence: level 1.",
+    "**Step 5.** NAR: intranasal steroid or antihistamine, ipratropium for watery rhinorrhea (standard practice); capsaicin [11] or posterior nasal nerve procedures [12] for refractory disease. Evidence: level 2 to 3."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Intranasal medications:** azelastine-fluticasone and fluticasone furoate ranked highest; the combination class ranked first for every outcome [7].",
+    "**Azelastine-fluticasone combination:** lowered the total nasal symptom score more than placebo (2.41), azelastine (1.40) or fluticasone (0.74) [8].",
+    "**Do not use** leukotriene receptor antagonists as primary therapy [1].",
+    "**Typical regimen (expert practice, not from the cited sources):** fluticasone 2 sprays per nostril daily; azelastine-fluticasone 1 spray per nostril twice daily; ipratropium 0.03% to 0.06% 2 sprays per nostril 2 to 3 times daily for rhinorrhea.",
+    "**Immunotherapy:** reduces symptom (SMD -0.53) and medication scores (SMD -0.37) while on treatment, with some benefit after stopping [9].",
+    "**Saline irrigation in AR:** may improve symptoms in adults and children up to 3 months (low certainty) [10].",
+    "**Capsaicin for idiopathic NAR:** improved overall nasal symptoms (VAS difference -3.34 at 2 weeks, -3.52 at 36 weeks) in one trial; evidence low to moderate [11].",
+    "**Neurectomy for refractory NAR:** vidian, selective and cryo posterior nasal neurectomy all improved symptoms; dry eye followed 30.8% of vidian versus 0% of selective posterior nasal neurectomies [12].",
+    "**Inferior turbinate reduction** for AR with obstruction and enlarged turbinates after failed medical care [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Allergy:** testing and immunotherapy [1].",
+    "**Pulmonology:** asthma [1].",
+    "**Primary care and pharmacy:** spray technique, decongestant overuse (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SNIFF** (Otobrain mnemonic, not from the literature): Steroid spray first, Need antihistamine for itch and sneeze, Immunotherapy when drugs fail, Find the trigger, Fix the turbinates last.",
+    "**Pearl:** negative skin tests do not exclude allergy in the nose; consider local allergic rhinitis [5][6].",
+    "**Pearl:** pick a posterior nasal nerve procedure over vidian neurectomy to avoid dry eye [12].",
+    "**Pitfall:** aiming the spray at the septum causes epistaxis; aim toward the ipsilateral eye (standard teaching).",
+    "**Pitfall:** ordering a sinus CT for typical allergic symptoms [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**ARIA 2024-2025:** GRADE recommendations now favor combined intranasal antihistamine plus steroid [3].",
+    "**ICAR-AR 2023** grades evidence across 144 topics [2].",
+    "**Office procedures (standard teaching):** cryoablation and radiofrequency neurolysis of the posterior nasal nerve are newer options for chronic rhinitis.",
+    "**Evidence gap:** prevalence, diagnosis and treatment of local allergic rhinitis need study [6]; NAR trials are small [11]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 22-year-old has spring sneezing, itchy eyes and clear rhinorrhea with pale mucosa. Intranasal steroid plus oral antihistamine; combination spray if uncontrolled [1][7]. (Composite case.)",
+    "**Atypical:** a 70-year-old has watery rhinorrhea with every meal and negative allergy tests. Gustatory rhinitis: ipratropium before meals; posterior nasal neurectomy if refractory [4][12]. (Composite case.)"
+   ]
+  }
+ ]
+}

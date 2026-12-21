@@ -1,0 +1,282 @@
+{
+ "slug": "chronic-rhinosinusitis-with-nasal-polyps",
+ "name": "Chronic rhinosinusitis with nasal polyps",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "J33.9",
+ "board_yield": "high",
+ "definition": "Chronic rhinosinusitis with bilateral inflammatory nasal polyps, usually type 2 (eosinophilic) disease, often with asthma and sometimes aspirin-exacerbated respiratory disease; treated with topical steroids, surgery and biologics.",
+ "refs": [
+  {
+   "key": "fokkens2020",
+   "pmid": "32077450",
+   "authors": "Fokkens WJ, Lund VJ, Hopkins C, et al",
+   "title": "European Position Paper on Rhinosinusitis and Nasal Polyps 2020",
+   "journal": "Rhinology",
+   "year": 2020,
+   "design": "European position paper (EPOS 2020)",
+   "level": "Guideline",
+   "doi": "10.4193/Rhin20.600",
+   "key_article": true
+  },
+  {
+   "key": "orlandi2021",
+   "pmid": "33236525",
+   "authors": "Orlandi RR, Kingdom TT, Smith TL, et al",
+   "title": "International consensus statement on allergy and rhinology: rhinosinusitis 2021",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2021,
+   "design": "International consensus statement (ICAR-RS-2021), graded evidence",
+   "level": "Guideline",
+   "doi": "10.1002/alr.22741",
+   "key_article": true
+  },
+  {
+   "key": "payne2025",
+   "pmid": "40741969",
+   "authors": "Payne SC, McKenna M, Buckley J, et al",
+   "title": "Executive Summary of the Clinical Practice Guideline on Adult Sinusitis Update",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "AAO-HNSF clinical practice guideline update (executive summary)",
+   "level": "Guideline",
+   "doi": "10.1002/ohn.1342",
+   "key_article": true
+  },
+  {
+   "key": "chen2020",
+   "pmid": "32847417",
+   "authors": "Chen S, Zhou A, Emmanuel B, et al",
+   "title": "Systematic literature review of the epidemiology and clinical burden of chronic rhinosinusitis with nasal polyposis",
+   "journal": "Curr Med Res Opin",
+   "year": 2020,
+   "design": "Systematic literature review (epidemiology and burden)",
+   "level": "3",
+   "doi": "10.1080/03007995.2020.1815682",
+   "key_article": true
+  },
+  {
+   "key": "chong2016incs",
+   "pmid": "27115217",
+   "authors": "Chong LY, Head K, Hopkins C, et al",
+   "title": "Intranasal steroids versus placebo or no intervention for chronic rhinosinusitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2016,
+   "design": "Cochrane systematic review and meta-analysis, 18 RCTs (2,738 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD011996.pub2"
+  },
+  {
+   "key": "bachert2019",
+   "pmid": "31543428",
+   "authors": "Bachert C, Han JK, Desrosiers M, et al",
+   "title": "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52): results from two multicentre, randomised, double-blind, placebo-controlled, parallel-group phase 3 trials",
+   "journal": "Lancet",
+   "year": 2019,
+   "design": "Two phase 3 RCTs (SINUS-24 and SINUS-52), 724 patients",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(19)31881-1",
+   "key_article": true
+  },
+  {
+   "key": "gevaert2020",
+   "pmid": "32524991",
+   "authors": "Gevaert P, Omachi TA, Corren J, et al",
+   "title": "Efficacy and safety of omalizumab in nasal polyposis: 2 randomized phase 3 trials",
+   "journal": "J Allergy Clin Immunol",
+   "year": 2020,
+   "design": "Two phase 3 RCTs (POLYP 1 and POLYP 2), 265 patients",
+   "level": "2",
+   "doi": "10.1016/j.jaci.2020.05.032",
+   "key_article": true
+  },
+  {
+   "key": "han2021",
+   "pmid": "33872587",
+   "authors": "Han JK, Bachert C, Fokkens W, et al",
+   "title": "Mepolizumab for chronic rhinosinusitis with nasal polyps (SYNAPSE): a randomised, double-blind, placebo-controlled, phase 3 trial",
+   "journal": "Lancet Respir Med",
+   "year": 2021,
+   "design": "Phase 3 RCT (SYNAPSE), 407 patients",
+   "level": "2",
+   "doi": "10.1016/S2213-2600(21)00097-7",
+   "key_article": true
+  },
+  {
+   "key": "fokkens2023",
+   "pmid": "35822924",
+   "authors": "Fokkens WJ, Mullol J, Kennedy D, et al",
+   "title": "Mepolizumab for chronic rhinosinusitis with nasal polyps (SYNAPSE): In-depth sinus surgery analysis",
+   "journal": "Allergy",
+   "year": 2023,
+   "design": "Secondary analysis of a phase 3 RCT (SYNAPSE)",
+   "level": "2",
+   "doi": "10.1111/all.15434"
+  },
+  {
+   "key": "lipworth2025",
+   "pmid": "40106374",
+   "authors": "Lipworth BJ, Han JK, Desrosiers M, et al",
+   "title": "Tezepelumab in Adults with Severe Chronic Rhinosinusitis with Nasal Polyps",
+   "journal": "N Engl J Med",
+   "year": 2025,
+   "design": "Phase 3 RCT (WAYPOINT), 408 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa2414482",
+   "key_article": true
+  },
+  {
+   "key": "chong2021",
+   "pmid": "33710614",
+   "authors": "Chong LY, Piromchai P, Sharp S, et al",
+   "title": "Biologics for chronic rhinosinusitis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2021,
+   "design": "Cochrane systematic review and meta-analysis, 10 RCTs (1,262 patients)",
+   "level": "1",
+   "doi": "10.1002/14651858.CD013513.pub3",
+   "key_article": true
+  },
+  {
+   "key": "decorso2025",
+   "pmid": "41033334",
+   "authors": "De Corso E, Canonica GW, Heffler E, et al",
+   "title": "Dupilumab versus omalizumab in patients with chronic rhinosinusitis with nasal polyps and coexisting asthma (EVEREST): a multicentre, randomised, double-blind, head-to-head phase 4 trial",
+   "journal": "Lancet Respir Med",
+   "year": 2025,
+   "design": "Head-to-head phase 4 RCT (EVEREST), 360 patients",
+   "level": "2",
+   "doi": "10.1016/S2213-2600(25)00287-5",
+   "key_article": true
+  },
+  {
+   "key": "ouranos2026",
+   "pmid": "42398863",
+   "authors": "Ouranos K, Michael M, Mylona EK, et al",
+   "title": "Comparative efficacy of biologic agents for severe chronic rhinosinusitis with nasal polyps: Systematic review and network meta-analysis",
+   "journal": "J Allergy Clin Immunol",
+   "year": 2026,
+   "design": "Systematic review and network meta-analysis, 15 RCTs (3,642 patients)",
+   "level": "1",
+   "doi": "10.1016/j.jaci.2026.06.016"
+  },
+  {
+   "key": "larivee2020",
+   "pmid": "31951112",
+   "authors": "Larivée N, Chin CJ",
+   "title": "Aspirin desensitization therapy in aspirin-exacerbated respiratory disease: a systematic review",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2020,
+   "design": "Systematic review, 24 studies",
+   "level": "3",
+   "doi": "10.1002/alr.22520",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Prevalence:** 1% to 2.6% of the general population, more common in men [4].",
+    "**Comorbidity:** asthma, allergy and allergic rhinitis are the most common associated conditions; asthma, age, eosinophilia and gene polymorphisms are reported risk factors [4].",
+    "**Burden:** uncontrolled symptoms, frequent polyp recurrence after surgery and the long-term harms of oral steroids drive unmet need [4].",
+    "**AERD (standard teaching):** the triad of nasal polyps, asthma and respiratory reactions to aspirin and other COX-1 inhibitors; found in roughly 1 in 10 patients with polyps and more in those with asthma."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular (standard teaching):** most Western CRSwNP is type 2: epithelial alarmins (TSLP, IL-33, IL-25) activate type 2 innate lymphoid cells and Th2 cells; IL-4 and IL-13 drive IgE, mucus and remodeling; IL-5 recruits and sustains eosinophils.",
+    "**Tissue (standard teaching):** edematous stroma, eosinophils and local polyclonal IgE (often to Staphylococcus aureus enterotoxins); the polyps arise mostly from the ethmoid and middle meatus.",
+    "**AERD (standard teaching):** COX-1 inhibition shifts arachidonic acid toward cysteinyl leukotrienes in a patient already overproducing them, causing reactions and aggressive polyp regrowth.",
+    "**Treatment targets follow the biology:** each biologic blocks a different node (IL-4 receptor alpha, IgE, IL-5, TSLP) [11][10]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Symptoms (standard teaching):** bilateral nasal obstruction and smell loss dominate; rhinorrhea and postnasal drip; facial pain is less prominent than in CRS without polyps.",
+    "**Severe disease in trials:** mean nasal polyp score above 6 (of 8) and SNOT-22 around 60 [7].",
+    "**Exam (standard teaching):** pale, grape-like bilateral masses from the middle meatus that are insensate to touch; they should not bleed.",
+    "**Red flags (standard teaching):** unilateral polyp, bleeding or friable mass, bone erosion, proptosis, a child with polyps (think cystic fibrosis)."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Unilateral 'polyp' (standard teaching):** inverted papilloma, malignancy, antrochoanal polyp, encephalocele (never biopsy before imaging a midline or high mass in a child), juvenile angiofibroma in an adolescent boy.",
+    "**Allergic fungal rhinosinusitis (standard teaching):** expansile, asymmetric disease with dense mucin on CT; see the AFRS entry.",
+    "**Child with polyps (standard teaching):** cystic fibrosis until proven otherwise; also primary ciliary dyskinesia.",
+    "**EGPA (standard teaching):** polyps with asthma, very high eosinophils, neuropathy or vasculitis."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Nasal endoscopy** to confirm and grade polyps (nasal polyp score 0 to 8) [3][6].",
+    "**CT sinus (standard practice):** extent (Lund-Mackay), anatomy for surgery, and asymmetry or erosion that suggests another diagnosis.",
+    "**Comorbidity screen:** asthma and AERD change management [3].",
+    "**Type 2 markers (standard practice):** blood eosinophils, total IgE and allergy testing help choose a biologic; omalizumab dosing needs IgE and weight.",
+    "**Smell testing (standard practice):** UPSIT or Sniffin' Sticks at baseline and follow-up.",
+    "**Biopsy (standard practice):** any unilateral or atypical polyp, and tissue eosinophil counts at surgery."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Saline irrigation plus intranasal corticosteroid for all [5][2]. Evidence: level 1.",
+    "**Step 2.** Short oral steroid course for severe symptoms, limited to 1 to 2 courses a year (standard practice). Evidence: expert consensus.",
+    "**Step 3.** Uncontrolled disease: endoscopic sinus surgery or a biologic, chosen with the patient; educate every patient with polyps about biologics [3][1]. Evidence: guideline recommendation.",
+    "**Step 4.** AERD: complete surgery, then aspirin desensitization [14], or a biologic. Evidence: level 3.",
+    "**Step 5.** On a biologic: reassess response (polyp size, smell, SNOT-22, steroid use) and switch if inadequate [13]. Evidence: level 1 indirect comparison."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Intranasal corticosteroids:** in a polyp study, raised the chance of improvement (RR 2.78) [5].",
+    "**Dupilumab (anti-IL-4 receptor alpha):** at 24 weeks, polyp score fell 2.06 (SINUS-24) and 1.80 (SINUS-52) more than placebo, with lower congestion and CT scores [6]; SNOT-22 improved 19.6 points (high certainty) [11].",
+    "**Omalizumab (anti-IgE):** SNOT-22 fell 24.7 versus 8.6 (POLYP 1) and 21.6 versus 6.6 (POLYP 2) [7].",
+    "**Mepolizumab (anti-IL-5):** improved polyp score and obstruction at 52 weeks [8]; patients on the surgery waiting list fell to 13.9% from 28.5% [9].",
+    "**Tezepelumab (anti-TSLP):** polyp score fell 2.07 more than placebo at 52 weeks; surgery was indicated in 0.5% versus 22.1%, and systemic steroids used by 5.2% versus 18.3% [10].",
+    "**Head to head:** in patients with asthma, dupilumab beat omalizumab for polyp score (difference 1.60) and smell (UPSIT 8.0) [12]; in a network meta-analysis, dupilumab and tezepelumab ranked above mepolizumab and other agents at 1 year [13].",
+    "**Label dosing (not from the cited abstracts):** dupilumab 300 mg every 2 weeks; mepolizumab 100 mg every 4 weeks; omalizumab by IgE and weight; tezepelumab 210 mg every 4 weeks. Check current labeling and coverage.",
+    "**Aspirin desensitization in AERD:** improves polyp size and recurrence, symptoms, smell and systemic steroid use; most studies recommend it [14]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Pulmonology or allergy:** asthma control, AERD, aspirin desensitization [3][14].",
+    "**Pharmacy and prior authorization teams:** biologic access and monitoring (standard practice).",
+    "**Rheumatology:** suspected EGPA (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic POLYPS** (Otobrain mnemonic, not from the literature): Pale bilateral grapes, Obstruction and Olfactory loss, Look for asthma and aspirin, Your steroid spray and saline first, Procedure or biologic, Survey for unilateral mimics.",
+    "**Pearl:** polyps plus asthma plus aspirin sensitivity is AERD, which modifies every step [3].",
+    "**Pearl:** tezepelumab almost eliminated the need for polyp surgery over 1 year [10].",
+    "**Pitfall:** a unilateral polyp is not CRSwNP until imaging and biopsy say so (standard teaching).",
+    "**Pitfall:** stopping intranasal steroid after surgery or when starting a biologic; all trial patients continued it (standard practice)."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**First head-to-head biologic RCT (EVEREST, 2025):** dupilumab over omalizumab [12].",
+    "**New agents:** tezepelumab (anti-TSLP) [10]; stapokibart and depemokimab appear in network comparisons [13].",
+    "**Evidence gap:** indirect comparisons cannot show superiority among the top biologics; direct trials are needed [13].",
+    "**Evidence gap:** when to choose surgery first versus a biologic first, and how long to continue biologics, remain open."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 48-year-old with asthma has 3 years of blocked nose and no smell; bilateral polyps fill the middle meatus. Irrigation and steroid spray, then ESS or a biologic after shared decision-making [1][3]. (Composite case.)",
+    "**Atypical:** a 38-year-old with two prior sinus surgeries, asthma and wheeze after ibuprofen has regrown polyps. AERD: revision surgery then aspirin desensitization, or a biologic [14][12]. (Composite case.)"
+   ]
+  }
+ ]
+}

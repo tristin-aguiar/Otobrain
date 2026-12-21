@@ -1,0 +1,251 @@
+{
+ "slug": "orbital-complications-of-sinusitis",
+ "name": "Orbital complications of sinusitis",
+ "subsite": 2,
+ "subspecialty": "Rhinology",
+ "icd10": "H05.01x, J01.x",
+ "board_yield": "high",
+ "definition": "Spread of sinus infection, usually from the ethmoid, into the eyelid and orbit, staged by Chandler from preseptal cellulitis to cavernous sinus thrombosis; vision and eye movement guide urgent surgery.",
+ "refs": [
+  {
+   "key": "chandler1970",
+   "pmid": "5470225",
+   "authors": "Chandler JR, Langenbrunner DJ, Stevens ER",
+   "title": "The pathogenesis of orbital complications in acute sinusitis",
+   "journal": "Laryngoscope",
+   "year": 1970,
+   "design": "Classification from a clinical series (abstract not available)",
+   "level": "4",
+   "doi": "10.1288/00005537-197009000-00007",
+   "key_article": true
+  },
+  {
+   "key": "adil2020",
+   "pmid": "32065412",
+   "authors": "Adil EA, Muir ME, Kawai K, et al",
+   "title": "Pediatric Subperiosteal Abscess Secondary to Acute Sinusitis: A Systematic Review and Meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 38 studies (1,167 children)",
+   "level": "3",
+   "doi": "10.1002/lary.28570",
+   "key_article": true
+  },
+  {
+   "key": "zhao2020",
+   "pmid": "32408012",
+   "authors": "Zhao EE, Koochakzadeh S, Nguyen SA, et al",
+   "title": "Orbital complications of acute bacterial rhinosinusitis in the pediatric population: A systematic review and meta-analysis",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 35 studies",
+   "level": "3",
+   "doi": "10.1016/j.ijporl.2020.110078",
+   "key_article": true
+  },
+  {
+   "key": "wong2018",
+   "pmid": "29859573",
+   "authors": "Wong SJ, Levi J",
+   "title": "Management of pediatric orbital cellulitis: A systematic review",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2018,
+   "design": "Systematic review with management algorithm",
+   "level": "3",
+   "doi": "10.1016/j.ijporl.2018.05.006",
+   "key_article": true
+  },
+  {
+   "key": "oxford2006",
+   "pmid": "16905200",
+   "authors": "Oxford LE, McClay J",
+   "title": "Medical and surgical management of subperiosteal orbital abscess secondary to acute sinusitis in children",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2006,
+   "design": "Retrospective cohort, 43 children",
+   "level": "4",
+   "doi": "10.1016/j.ijporl.2006.05.012",
+   "key_article": true
+  },
+  {
+   "key": "tabarino2015",
+   "pmid": "25529362",
+   "authors": "Tabarino F, Elmaleh-Bergès M, Quesnel S, et al",
+   "title": "Subperiosteal orbital abscess: volumetric criteria for surgical drainage",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2015,
+   "design": "Retrospective cohort, 83 children",
+   "level": "4",
+   "doi": "10.1016/j.ijporl.2014.11.021",
+   "key_article": true
+  },
+  {
+   "key": "saltagi2022",
+   "pmid": "35496892",
+   "authors": "Saltagi MZ, Rabbani CC, Patel KS, et al",
+   "title": "Orbital Complications of Acute Sinusitis in Pediatric Patients: Management of Chandler III Patients",
+   "journal": "Allergy Rhinol (Providence)",
+   "year": 2022,
+   "design": "Retrospective cohort, 42 children with Chandler III",
+   "level": "4",
+   "doi": "10.1177/21526575221097311"
+  },
+  {
+   "key": "cantone2022",
+   "pmid": "36143312",
+   "authors": "Cantone E, Piro E, De Corso E, et al",
+   "title": "Clinical Markers of Need for Surgery in Orbital Complication of Acute Rhinosinusitis in Children: Overview and Systematic Review",
+   "journal": "J Pers Med",
+   "year": 2022,
+   "design": "Systematic review, 31 studies",
+   "level": "3",
+   "doi": "10.3390/jpm12091527",
+   "key_article": true
+  },
+  {
+   "key": "schwartz2023",
+   "pmid": "36868145",
+   "authors": "Schwartz TR, Adams MD, Wertz A",
+   "title": "Systemic corticosteroids for orbital complications of pediatric rhinosinusitis: A systematic review",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2023,
+   "design": "Systematic review and meta-analysis, 8 studies (477 children)",
+   "level": "3",
+   "doi": "10.1016/j.ijporl.2022.111336",
+   "key_article": true
+  },
+  {
+   "key": "vinciguerra2026",
+   "pmid": "41388488",
+   "authors": "Vinciguerra A, Rampinelli V, Turri-Zanoni M, et al",
+   "title": "Orbital Complications of Acute Rhinosinusitis in Adulthood: Predictors of Outcome and Management",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Multicenter retrospective cohort, 213 adults",
+   "level": "4",
+   "doi": "10.1002/lary.70309",
+   "key_article": true
+  },
+  {
+   "key": "wald2013",
+   "pmid": "23796742",
+   "authors": "Wald ER, Applegate KE, Bordley C, et al",
+   "title": "Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years",
+   "journal": "Pediatrics",
+   "year": 2013,
+   "design": "AAP clinical practice guideline (children 1 to 18 years)",
+   "level": "Guideline",
+   "doi": "10.1542/peds.2013-1071",
+   "key_article": true
+  },
+  {
+   "key": "daloiso2024",
+   "pmid": "39518567",
+   "authors": "Daloiso A, Mondello T, Boaria F, et al",
+   "title": "Pott's Puffy Tumor in Young Age: A Systematic Review and Our Experience",
+   "journal": "J Clin Med",
+   "year": 2024,
+   "design": "Systematic review, 185 young patients (Pott puffy tumor)",
+   "level": "4",
+   "doi": "10.3390/jcm13216428"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Who (standard teaching):** mostly children, where ethmoid sinusitis is the usual source; adults are fewer but more often need surgery.",
+    "**Adults:** in 213 adults (median age 48), 68.2% needed surgery, mostly endoscopic [10].",
+    "**Trends in children:** orbital abscess fell from 6.8% to 2.9% of reported cases, and surgery for subperiosteal abscess fell from 90.0% to 47.9% in recent studies [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Route (standard teaching):** infection spreads from the ethmoid through the thin lamina papyracea and its dehiscences, and through valveless ethmoid veins, into the orbit.",
+    "**The septum is the barrier (standard teaching):** preseptal disease stays in the eyelid; postseptal disease involves orbital fat, muscles and the optic nerve.",
+    "**Chandler classification:** I preseptal cellulitis, II orbital cellulitis, III subperiosteal abscess, IV orbital abscess, V cavernous sinus thrombosis (classic stages, check against the source) [1].",
+    "**Microbiology:** Staphylococcus aureus is the most common isolate in subperiosteal abscess [2]; Streptococcus anginosus (milleri) group is common in drained pus [5]; S pneumoniae has declined [3]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Subperiosteal abscess in children:** restricted eye movement (45.9%), proptosis (44%) and fever (35.4%) are the commonest signs [2].",
+    "**Preseptal (standard teaching):** eyelid swelling and redness with normal vision, pupils and eye movements, and no proptosis.",
+    "**Postseptal (standard teaching):** pain with eye movement, ophthalmoplegia, proptosis, chemosis, reduced acuity or color vision, afferent pupillary defect.",
+    "**Red flags (standard teaching):** vision loss, afferent pupillary defect, bilateral signs or cranial nerve III, IV, VI palsies (cavernous sinus thrombosis), altered mental status or meningism (intracranial spread).",
+    "**Pott puffy tumor:** frontal bone osteomyelitis with subperiosteal abscess from frontal sinusitis; intracranial complications are common [12]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Dacryocystitis, conjunctivitis, insect bite or allergic eyelid swelling, trauma, orbital pseudotumor, thyroid eye disease, rhabdomyosarcoma or leukemia in a child, invasive fungal sinusitis in a diabetic or immunocompromised patient** (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Contrast CT of the orbits and sinuses** whenever an orbital or intracranial complication is suspected [11].",
+    "**MRI with contrast (standard practice):** suspected intracranial spread or cavernous sinus thrombosis.",
+    "**Ophthalmology exam (standard practice):** acuity, color, pupils, motility, intraocular pressure, proptosis; repeat every few hours at first.",
+    "**Abscess size:** abscess volume above study thresholds tripled the need for surgery (RR 3.61) [2]; all children with abscess volume over 500 mm³ underwent surgery [6]; width 1.2 cm or more was linked to intervention [7].",
+    "**Labs and cultures (standard practice):** blood count, CRP, blood cultures; culture any drained pus."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Preseptal or orbital cellulitis (Chandler I to II): IV antibiotics, usually without surgery [4]. Evidence: level 3.",
+    "**Step 2.** Small medial subperiosteal abscess may be treated medically if vision, pupils and retina are normal, there is no ophthalmoplegia, pressure is under 20 mm Hg, proptosis is 5 mm or less and abscess width 4 mm or less [5]. Evidence: level 4.",
+    "**Step 3.** Drain for impaired vision, ophthalmoplegia, proptosis, a large abscess, age over 9 years, raised inflammatory markers, systemic instability or no improvement after 48 to 72 hours [8]. Evidence: level 3.",
+    "**Step 4.** Orbital abscess and cavernous sinus thrombosis are managed surgically [4]. Evidence: level 3.",
+    "**Step 5.** Adults: the modified Chandler stage and other complications guide surgery more than imaging alone [10]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Medical management** succeeded in 42% of children with subperiosteal abscess in one series, with no lasting morbidity [5]; about half of children with subperiosteal abscess undergo drainage overall [2].",
+    "**Proptosis and gaze restriction** each predict surgery (RR 1.65 and 1.90) [2].",
+    "**Timing:** surgery more than 48 hours after admission was associated with a longer stay than early surgery or medical care (median 6.9 versus 3.6 versus 3.7 days) [7].",
+    "**Steroids:** systemic corticosteroids did not change rates of surgery or abscess but were associated with a shorter stay [9].",
+    "**Typical regimen (expert practice, not from the cited sources):** ceftriaxone plus vancomycin; add metronidazole or use ampicillin-sulbactam for anaerobic or intracranial concern; endoscopic ethmoidectomy and lamina papyracea removal to drain a medial abscess; external approach for superior or lateral collections.",
+    "**Outcomes in adults:** final vision and infection resolution were similar across Chandler categories despite different treatment [10]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Ophthalmology:** every postseptal case (standard practice).",
+    "**Infectious disease, pediatrics, neurosurgery** for intracranial spread; hematology for anticoagulation decisions in cavernous sinus thrombosis (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic for Chandler, POSOC** (Otobrain mnemonic, not from the literature): Preseptal, Orbital cellulitis, Subperiosteal abscess, Orbital abscess, Cavernous sinus thrombosis.",
+    "**Pearl:** the eye exam, not the CT alone, drives the decision to operate [7][8].",
+    "**Pearl:** small medial abscesses in children with a normal eye exam often settle on antibiotics [5][4].",
+    "**Pitfall:** calling eyelid swelling preseptal without checking eye movements and vision (standard teaching).",
+    "**Pitfall:** missing bilateral eye signs or cranial nerve palsies from cavernous sinus thrombosis (standard teaching)."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Volumetric CT criteria** for surgery [6][2].",
+    "**Adult disease:** the modified Chandler classification predicts treatment needs [10].",
+    "**Evidence gap:** almost all data are retrospective and thresholds differ between studies [8][2]; the role of steroids needs trials [9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 5-year-old has fever, left eyelid swelling and mild proptosis after a cold; vision and pupils are normal and CT shows a 3 mm medial subperiosteal abscess. IV antibiotics with eye checks every few hours; drain if not better in 48 hours [5][8]. (Composite case.)",
+    "**Atypical:** a 14-year-old has proptosis, painful ophthalmoplegia and reduced acuity with a large superolateral abscess. Urgent drainage, often combined endoscopic and external [8][4]. (Composite case.)"
+   ]
+  }
+ ]
+}
