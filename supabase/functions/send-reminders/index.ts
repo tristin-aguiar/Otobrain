@@ -3,12 +3,13 @@
 // it with the x-cron-secret header. A signed-in user can also call it with
 // { "test": true } to get a test notification on their own devices.
 //
-// Secrets (Supabase dashboard > Edge Functions > Secrets):
-//   CRON_SECRET          shared with the cron job (stored in Vault there)
+// In Vault, read through public.reminder_secret() (service role only):
+//   reminders_cron_secret    shared with the cron job
+//   reminders_vapid_private  phone notifications (public key is in src/lib/push.ts)
+// Edge Function secrets (Supabase dashboard > Edge Functions > Secrets):
 //   RESEND_API_KEY       email; reminders skip email until it is set
 //   REMINDER_FROM        e.g. "Otobrain <reminders@yourdomain.com>"
-//   VAPID_PRIVATE_KEY    phone notifications (public key is in src/lib/push.ts)
-//   SITE_URL             e.g. https://otobrain.vercel.app
+//   SITE_URL             optional, defaults to https://otobrain.vercel.app
 // SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase.
 
 import { createClient } from "jsr:@supabase/supabase-js@2";
@@ -18,8 +19,15 @@ const env = (k: string) => Deno.env.get(k) ?? "";
 const SITE = env("SITE_URL") || "https://otobrain.vercel.app";
 const VAPID_PUBLIC = "BHQjKvXvknMztZipedeE-zmD-T_s2vc9N3ofxEYDCrFgnj4qzwbGKhRdUHc0C78z-bCUe9UeP22iFCqXdE4S5fo";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
-const pushReady = !!env("VAPID_PRIVATE_KEY");
-if (pushReady) webpush.setVapidDetails(SITE, VAPID_PUBLIC, env("VAPID_PRIVATE_KEY"));
+// Vault secrets, loaded once per warm instance.
+let secrets: Promise<{ cron: string; vapid: string }> | null = null;
+const loadSecrets = () => (secrets ??= (async () => {
+  const get = async (name: string) => ((await db.rpc("reminder_secret", { secret_name: name })).data as string | null) ?? "";
+  const [cron, vapid] = await Promise.all([get("reminders_cron_secret"), get("reminders_vapid_private")]);
+  if (vapid) webpush.setVapidDetails(SITE, VAPID_PUBLIC, vapid);
+  if (!cron) secrets = null; // try again next call
+  return { cron, vapid };
+})());
 
 type Item = { id: number; user_id: string; kind: string; day: string; title: string; start_time: string | null; end_time: string | null };
 type Note = { title: string; body: string; url: string; tag: string };
@@ -63,7 +71,7 @@ async function sendEmail(to: string, n: Note) {
 }
 
 async function sendPush(userId: string, n: Note) {
-  if (!pushReady) return 0;
+  if (!(await loadSecrets()).vapid) return 0;
   const { data: subs } = await db.from("push_subscriptions").select("id, endpoint, p256dh, auth").eq("user_id", userId);
   let sent = 0;
   for (const s of subs ?? []) {
@@ -119,7 +127,7 @@ const CORS = {
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return new Response("Method not allowed", { status: 405, headers: CORS });
-  const cron = env("CRON_SECRET");
+  const { cron } = await loadSecrets();
   if (cron && req.headers.get("x-cron-secret") === cron) {
     return Response.json(await runDue());
   }
