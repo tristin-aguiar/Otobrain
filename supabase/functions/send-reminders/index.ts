@@ -109,8 +109,16 @@ async function runDue() {
   return { due: claimed?.length ?? 0, emails, pushes };
 }
 
+// The test button calls this from the browser, which needs CORS headers.
+const CORS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+
 Deno.serve(async (req) => {
-  if (req.method !== "POST") return new Response("Method not allowed", { status: 405 });
+  if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
+  if (req.method !== "POST") return new Response("Method not allowed", { status: 405, headers: CORS });
   const cron = env("CRON_SECRET");
   if (cron && req.headers.get("x-cron-secret") === cron) {
     return Response.json(await runDue());
@@ -120,9 +128,9 @@ Deno.serve(async (req) => {
   const body = await req.json().catch(() => ({}));
   if (jwt && body?.test) {
     const { data } = await db.auth.getUser(jwt);
-    if (!data.user) return new Response("Unauthorized", { status: 401 });
+    if (!data.user) return new Response("Unauthorized", { status: 401, headers: CORS });
     const pushes = await sendPush(data.user.id, { title: "Otobrain test", body: "Notifications are working on this device.", url: "/calendar/settings", tag: "test" });
-    return Response.json({ pushes });
+    return Response.json({ pushes }, { headers: CORS });
   }
-  return new Response("Unauthorized", { status: 401 });
+  return new Response("Unauthorized", { status: 401, headers: CORS });
 });
