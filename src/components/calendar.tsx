@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { addItem, toggleDone, updateItem } from "@/lib/calendar-actions";
 import { KINDS, KIND_LABEL, SIDES, type CalendarItem, type CalendarKind } from "@/lib/calendar";
+import { timeRange } from "@/lib/program-events";
 
 export function KindTag({ kind }: { kind: CalendarKind }) {
   return <span className={"cal-kind cal-kind-" + kind}>{KIND_LABEL[kind]}</span>;
@@ -22,6 +23,7 @@ export function ItemRow({ item, returnTo }: { item: CalendarItem; returnTo: stri
         <KindTag kind={item.kind} />
       )}
       <Link href={`/calendar/${item.id}`} className={"cal-item-title" + (item.done ? " done-text" : "")}>
+        {item.start_time && <span className="cal-time">{timeRange(item)}</span>}
         {item.title}
         {item.kind === "case" && (item.side || item.attending) && (
           <span className="muted small"> · {[item.side, item.attending].filter(Boolean).join(" · ")}</span>
@@ -50,6 +52,17 @@ export function ItemForm({ item, day, returnTo, compact }: { item?: CalendarItem
           <input type="date" name="day" defaultValue={item?.day ?? day} required />
         </label>
       </div>
+      <div className="cal-form-row">
+        <label className="field" style={{ flex: "1 1 120px" }}>
+          Starts (optional)
+          <input type="time" name="start_time" step={300} defaultValue={item?.start_time?.slice(0, 5) ?? ""} />
+        </label>
+        <label className="field" style={{ flex: "1 1 120px" }}>
+          Ends (optional)
+          <input type="time" name="end_time" step={300} defaultValue={item?.end_time?.slice(0, 5) ?? ""} />
+        </label>
+      </div>
+      <p className="small muted" style={{ margin: "-4px 0 0" }}>Leave the times empty for an all-day entry.</p>
       <label className="field">
         Title
         <input name="title" defaultValue={item?.title ?? ""} required maxLength={200} placeholder="Procedure, task or event, e.g. FESS (revision)" />

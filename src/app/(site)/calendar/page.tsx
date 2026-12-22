@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { ItemForm, ItemRow } from "@/components/calendar";
 import { WEEKDAYS, addDays, addMonths, fmt, isISODate, monthGrid, startOfWeek, todayISO } from "@/lib/dates";
-import type { CalendarItem } from "@/lib/calendar";
+import { byTime, shortTime, type CalendarItem } from "@/lib/calendar";
 import { EventForm, EventRow } from "@/components/program-events";
 import type { ProgramEvent } from "@/lib/program-events";
 
@@ -29,13 +29,13 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
   ]);
   const items = (data || []) as CalendarItem[];
   const events = (evData || []) as ProgramEvent[];
-  const on = (d: string) => items.filter((i) => i.day === d);
-  const evOn = (d: string) => events.filter((e) => e.day === d);
-  type Chip = { key: string; title: string; cls: string };
+  const on = (d: string) => items.filter((i) => i.day === d).sort(byTime);
+  const evOn = (d: string) => events.filter((e) => e.day === d).sort(byTime);
+  type Chip = { key: string; title: string; cls: string; start_time: string | null };
   const chipsOn = (d: string): Chip[] => [
-    ...evOn(d).map((e) => ({ key: "e" + e.id, title: e.title, cls: "cal-kind-program" })),
-    ...on(d).map((i) => ({ key: "i" + i.id, title: i.title, cls: "cal-kind-" + i.kind + (i.done ? " done-text" : "") })),
-  ];
+    ...evOn(d).map((e) => ({ key: "e" + e.id, title: e.title, cls: "cal-kind-program", start_time: e.start_time })),
+    ...on(d).map((i) => ({ key: "i" + i.id, title: i.title, cls: "cal-kind-" + i.kind + (i.done ? " done-text" : ""), start_time: i.start_time })),
+  ].sort(byTime);
 
   const q = (o: Partial<SP>) => {
     const p = new URLSearchParams();
@@ -92,7 +92,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
                       <span className="cal-num">{Number(d.slice(8))}</span>
                       <span className="cal-chips">
                         {list.slice(0, 3).map((c) => (
-                          <span key={c.key} className={"cal-chip " + c.cls}>{c.title}</span>
+                          <span key={c.key} className={"cal-chip " + c.cls}>{c.start_time && <b className="cal-chip-time">{shortTime(c.start_time)}</b>}{c.title}</span>
                         ))}
                         {list.length > 3 && <span className="cal-more">+{list.length - 3} more</span>}
                       </span>
@@ -125,8 +125,10 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
                   </div>
                   {list.length || evs.length ? (
                     <ul className="cal-items">
-                      {evs.map((e) => <EventRow key={"e" + e.id} event={e} />)}
-                      {list.map((i) => <ItemRow key={i.id} item={i} returnTo={q({ day: day ?? undefined })} />)}
+                      {[
+                        ...evs.map((e) => ({ start_time: e.start_time, node: <EventRow key={"e" + e.id} event={e} /> })),
+                        ...list.map((i) => ({ start_time: i.start_time, node: <ItemRow key={i.id} item={i} returnTo={q({ day: day ?? undefined })} /> })),
+                      ].sort(byTime).map((x) => x.node)}
                     </ul>
                   ) : (
                     <span className="small muted">Nothing planned</span>

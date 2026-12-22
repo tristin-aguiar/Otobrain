@@ -13,8 +13,9 @@ export function EventRow({ event }: { event: ProgramEvent }) {
     <li className="cal-item">
       <EventTag kind={event.kind} />
       <Link href={`/calendar/event/${event.id}`} className="cal-item-title">
+        {when && <span className="cal-time">{when}</span>}
         {event.title}
-        {(when || event.location) && <span className="muted small"> · {[when, event.location].filter(Boolean).join(" · ")}</span>}
+        {event.location && <span className="muted small"> · {event.location}</span>}
       </Link>
       <Link href={`/calendar/event/${event.id}#materials`} className="small cal-prep">Materials ›</Link>
     </li>

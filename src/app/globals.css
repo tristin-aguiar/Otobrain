@@ -403,3 +403,5 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
   .mini-big-grid .cal-cell{min-height:64px}
   .mini-big-grid .cal-dots{display:flex}
 }
+.cal-time{display:inline-block;min-width:0;margin-right:8px;font-size:13px;font-weight:600;color:var(--muted2);font-variant-numeric:tabular-nums}
+.cal-chip-time{font-weight:600;margin-right:4px}

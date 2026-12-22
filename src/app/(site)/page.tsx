@@ -6,7 +6,7 @@ import MiniCalendar, { type MiniChip } from "@/components/MiniCalendar";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { addDays, addMonths, fmt, monthGrid, startOfWeek, todayISO } from "@/lib/dates";
 import { ItemRow } from "@/components/calendar";
-import type { CalendarItem } from "@/lib/calendar";
+import { byTime, type CalendarItem } from "@/lib/calendar";
 import { EventRow } from "@/components/program-events";
 import type { ProgramEvent } from "@/lib/program-events";
 import { CAT_CLASS, NAME } from "@/components/posts";
@@ -40,7 +40,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<SP>
     supabase.from("consult_guides").select("id, slug, title, urgency").eq("urgency", "Emergent").eq("published", true).order("title"),
     supabase.from("chapter_progress").select("chapter_id, status, scheduled_for").eq("user_id", user!.id).in("status", ["Reading", "Scheduled"]).order("scheduled_for"),
     supabase.from("posts").select("slug, title, category, publish_at, pinned, body, takeaways, source, author_name").eq("status", "published").or(`publish_at.is.null,publish_at.lte.${new Date().toISOString()}`).order("publish_at", { ascending: false, nullsFirst: false }).limit(30),
-    supabase.from("calendar_items").select("*").eq("user_id", user!.id).eq("day", today).order("kind").order("id"),
+    supabase.from("calendar_items").select("*").eq("user_id", user!.id).eq("day", today).order("start_time", { nullsFirst: true }).order("kind").order("id"),
     supabase.from("program_events").select("*").eq("day", today).order("start_time", { nullsFirst: true }),
     supabase.from("calendar_items").select("id, kind, day, title, done").eq("user_id", user!.id).gte("day", gridFrom).lte("day", gridTo).order("day").order("kind").order("id"),
     supabase.from("program_events").select("id, day, title, start_time").gte("day", gridFrom).lte("day", gridTo).order("day").order("start_time", { nullsFirst: true }),
@@ -104,8 +104,10 @@ export default async function Home({ searchParams }: { searchParams: Promise<SP>
             {(todayItems?.length || todayEvents?.length) ? (
               <div className="card" style={{ padding: "6px 16px" }}>
                 <ul className="cal-items">
-                  {((todayEvents || []) as ProgramEvent[]).map((e) => <EventRow key={"e" + e.id} event={e} />)}
-                  {((todayItems || []) as CalendarItem[]).map((i) => <ItemRow key={i.id} item={i} returnTo="/" />)}
+                  {[
+                    ...((todayEvents || []) as ProgramEvent[]).map((e) => ({ start_time: e.start_time, node: <EventRow key={"e" + e.id} event={e} /> })),
+                    ...((todayItems || []) as CalendarItem[]).map((i) => ({ start_time: i.start_time, node: <ItemRow key={i.id} item={i} returnTo="/" /> })),
+                  ].sort(byTime).map((x) => x.node)}
                 </ul>
               </div>
             ) : (
