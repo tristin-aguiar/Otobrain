@@ -441,3 +441,5 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 .log-row summary::-webkit-details-marker{display:none}
 .log-day{flex:none;width:52px;font-size:13px;color:var(--muted)}
 .log-title{flex:1 1 140px;font-weight:500}
+.recap-words{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5}
+.recap-words li{display:flex;gap:4px}

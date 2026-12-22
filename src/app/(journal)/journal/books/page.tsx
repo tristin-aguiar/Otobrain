@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { DeleteForm, Meter } from "@/components/journal";
 import { GOALS, TARGETS } from "@/lib/bootcamp";
 import { fmt, startOfWeek, todayISO } from "@/lib/dates";
@@ -97,6 +98,7 @@ export default async function BooksPage() {
                 <span className="small muted">{[b.author, b.finished_on && `finished ${fmt(b.finished_on, { month: "long", day: "numeric" })}`, b.medical && "medical"].filter(Boolean).join(" · ")}</span>
                 {b.takeaway && <p style={{ margin: 0, fontWeight: 500 }}>{b.takeaway}</p>}
                 {b.review && <p style={{ margin: 0, whiteSpace: "pre-line", fontSize: 15 }}>{b.review}</p>}
+                {b.status !== "want" && (b.review || b.post) && <Link className="btn btn-sm" style={{ alignSelf: "flex-start" }} href={`/journal/post?book=${b.id}`}>{b.post ? "Open my post draft" : "Turn into a post"}</Link>}
                 <details>
                   <summary className="res-summary small">{b.review ? "Edit" : "Update or review"}</summary>
                   <form key={JSON.stringify(b)} action={updateBook.bind(null, b.id)} className="stack" style={{ margin: "8px 0 12px" }}>

@@ -24,6 +24,7 @@ create table public.journal_entries (
   day            date not null,
   prompt         text check (char_length(prompt) <= 300),
   body           text not null default '' check (char_length(body) <= 20000),
+  transcript     text not null default '' check (char_length(transcript) <= 40000),   -- the recording as text
   audio_path     text unique,                       -- in journal-audio: {user_id}/...
   audio_seconds  integer check (audio_seconds between 0 and 36000),
   created_at     timestamptz not null default now(),
@@ -63,6 +64,7 @@ create table public.journal_workouts (
   miles       numeric(5,2) check (miles between 0 and 500),
   effort      smallint check (effort between 1 and 5),
   notes       text not null default '' check (char_length(notes) <= 5000),
+  post        text not null default '' check (char_length(post) <= 10000),   -- saved draft for social media
   created_at  timestamptz not null default now()
 );
 create index journal_workouts_user_day on public.journal_workouts (user_id, day desc);
@@ -88,6 +90,7 @@ create table public.journal_books (
   rating       smallint check (rating between 1 and 5),
   takeaway     text not null default '' check (char_length(takeaway) <= 1000),
   review       text not null default '' check (char_length(review) <= 20000),
+  post         text not null default '' check (char_length(post) <= 10000),
   created_at   timestamptz not null default now(),
   updated_at   timestamptz not null default now()
 );
@@ -103,6 +106,14 @@ create table public.journal_reading (
 create index journal_reading_user_day on public.journal_reading (user_id, day desc);
 create index journal_reading_book on public.journal_reading (book_id);
 
+-- One evening notification, at a Chicago time the person picks.
+create table public.journal_settings (
+  user_id    uuid primary key default auth.uid() references public.profiles (id) on delete cascade,
+  remind     boolean not null default false,
+  remind_at  time not null default '20:30' check (remind_at between '12:00' and '22:30'),
+  last_sent  date
+);
+
 create trigger journal_entries_touch before update on public.journal_entries for each row execute function public.touch_updated_at();
 create trigger journal_weeks_touch   before update on public.journal_weeks   for each row execute function public.touch_updated_at();
 create trigger journal_books_touch   before update on public.journal_books   for each row execute function public.touch_updated_at();
@@ -110,7 +121,7 @@ create trigger journal_books_touch   before update on public.journal_books   for
 do $$
 declare t text;
 begin
-  foreach t in array array['journal_entries','journal_weeks','journal_checks','journal_workouts','journal_fitness_tests','journal_books','journal_reading'] loop
+  foreach t in array array['journal_entries','journal_weeks','journal_checks','journal_workouts','journal_fitness_tests','journal_books','journal_reading','journal_settings'] loop
     execute format('alter table public.%I enable row level security', t);
     execute format('create policy "journal: owner only" on public.%I for all to authenticated using (public.journal_owner(user_id)) with check (public.journal_owner(user_id))', t);
     execute format('revoke all on public.%I from anon', t);
@@ -130,3 +141,31 @@ create policy "journal audio: owner insert" on storage.objects for insert to aut
   with check (bucket_id = 'journal-audio' and (storage.foldername(name))[1] = (select auth.uid())::text and (select public.is_admin()));
 create policy "journal audio: owner delete" on storage.objects for delete to authenticated
   using (bucket_id = 'journal-audio' and (storage.foldername(name))[1] = (select auth.uid())::text and (select public.is_admin()));
+
+-- The send-reminders Edge Function calls this every minute. It returns who to
+-- nudge now and marks them, so nobody is nudged twice in a day. It stays quiet
+-- once that day's reflection (on Sundays, the week's check-in) is written.
+create function public.claim_journal_reminders()
+returns table (user_id uuid, sunday boolean)
+language sql
+security definer
+set search_path = ''
+as $$
+  with clock as (
+    select (now() at time zone 'America/Chicago')::date as today, (now() at time zone 'America/Chicago')::time as t
+  )
+  update public.journal_settings s
+  set last_sent = c.today
+  from clock c
+  where s.remind
+    and s.last_sent is distinct from c.today
+    and c.t >= s.remind_at and c.t < s.remind_at + interval '1 hour'
+    and exists (select 1 from public.profiles p where p.id = s.user_id and p.role = 'admin')
+    and case when extract(isodow from c.today) = 7
+      then not exists (select 1 from public.journal_weeks w where w.user_id = s.user_id and w.week = c.today - 6)
+      else not exists (select 1 from public.journal_entries e where e.user_id = s.user_id and e.day = c.today)
+    end
+  returning s.user_id, extract(isodow from c.today) = 7;
+$$;
+revoke all on function public.claim_journal_reminders() from public, anon, authenticated;
+grant execute on function public.claim_journal_reminders() to service_role;

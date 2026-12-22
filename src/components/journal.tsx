@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import TranscribeButton from "@/components/TranscribeButton";
 import { AUDIO_BUCKET, clock, type Entry } from "@/lib/journal";
 import { deleteReflection, toggleCheck, updateReflection } from "@/lib/journal-actions";
 import { fmt, todayISO } from "@/lib/dates";
@@ -54,11 +55,21 @@ export function EntryCard({ entry, audio, editable }: { entry: Entry; audio?: st
       {entry.audio_path && (audio
         ? <audio controls preload="none" src={audio} style={{ width: "100%" }} aria-label={`Recording from ${entry.day}`} />
         : <div className="warn">The recording couldn&apos;t be loaded. Reload the page to try again.</div>)}
+      {entry.audio_path && (entry.transcript
+        ? <p style={{ margin: 0, whiteSpace: "pre-line", fontSize: 15, lineHeight: 1.6 }}>{entry.transcript}</p>
+        : audio && <TranscribeButton id={entry.id} audio={audio} />)}
+      {entry.audio_path && entry.body && <span className="small muted">Notes</span>}
       {entry.body && <p style={{ margin: 0, whiteSpace: "pre-line", fontSize: 15, lineHeight: 1.6 }}>{entry.body}</p>}
       {editable && (
         <details>
           <summary className="res-summary small">Edit or delete</summary>
-          <form action={updateReflection.bind(null, entry.id)} className="stack" style={{ margin: "8px 0 12px" }}>
+          <form key={entry.transcript} action={updateReflection.bind(null, entry.id)} className="stack" style={{ margin: "8px 0 12px" }}>
+            {entry.audio_path && (
+              <label className="field">
+                What you said
+                <textarea name="transcript" rows={6} defaultValue={entry.transcript} maxLength={40000} />
+              </label>
+            )}
             <label className="field">
               {entry.audio_path ? "Notes on this recording" : "Reflection"}
               <textarea name="body" rows={5} defaultValue={entry.body} maxLength={20000} required={!entry.audio_path} />

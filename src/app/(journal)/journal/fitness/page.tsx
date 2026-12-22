@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { DeleteForm, Meter } from "@/components/journal";
 import { TARGETS, TEST_WEEKS } from "@/lib/bootcamp";
 import { fmt, startOfWeek, todayISO } from "@/lib/dates";
@@ -62,6 +63,7 @@ export default async function FitnessPage() {
                 </summary>
                 {w.effort && <p className="small muted" style={{ margin: "0 0 6px" }}>Effort {w.effort} of 5</p>}
                 {w.notes && <p style={{ margin: "0 0 10px", whiteSpace: "pre-line", fontSize: 14 }}>{w.notes}</p>}
+                <p style={{ margin: "0 0 10px" }}><Link className="btn btn-sm" href={`/journal/post?workout=${w.id}`}>{w.post ? "Open my post draft" : "Turn into a post"}</Link></p>
                 <DeleteForm action={deleteWorkout.bind(null, w.id)} what="workout" />
               </details>
             ))}

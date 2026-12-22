@@ -30,7 +30,7 @@ const ok = (error: unknown) => {
 
 // ---------- Reflections ----------
 
-export type ReflectionInput = { day: string; body: string; prompt: string; audioPath: string | null; audioSeconds: number | null };
+export type ReflectionInput = { day: string; body: string; transcript: string; prompt: string; audioPath: string | null; audioSeconds: number | null };
 
 // Returns an error instead of throwing, so the page keeps what was typed or recorded.
 export async function saveReflection(input: ReflectionInput): Promise<{ error?: string }> {
@@ -44,6 +44,7 @@ export async function saveReflection(input: ReflectionInput): Promise<{ error?: 
     day: isISODate(input.day) ? input.day : todayISO(),
     prompt: String(input.prompt || "").slice(0, 300) || null,
     body,
+    transcript: audio_path ? String(input.transcript || "").trim().slice(0, 40000) : "",
     audio_path,
     audio_seconds: audio_path && Number.isFinite(input.audioSeconds) ? Math.min(36000, Math.max(0, Math.round(input.audioSeconds!))) : null,
   });
@@ -54,9 +55,21 @@ export async function saveReflection(input: ReflectionInput): Promise<{ error?: 
 
 export async function updateReflection(id: number, formData: FormData) {
   const { supabase, userId } = await requireJournal();
-  const { error } = await supabase.from("journal_entries").update({ body: clip(formData.get("body"), 20000), day: dayOf(formData.get("day")) }).eq("id", id).eq("user_id", userId);
+  const { error } = await supabase.from("journal_entries").update({
+    body: clip(formData.get("body"), 20000),
+    day: dayOf(formData.get("day")),
+    ...(formData.has("transcript") ? { transcript: clip(formData.get("transcript"), 40000) } : {}),
+  }).eq("id", id).eq("user_id", userId);
   ok(error);
   redirect(`/journal/reflections#e${id}`);
+}
+
+export async function saveTranscript(id: number, text: string): Promise<{ error?: string }> {
+  const { supabase, userId } = await requireJournal();
+  const { data, error } = await supabase.from("journal_entries").update({ transcript: String(text).trim().slice(0, 40000) }).eq("id", id).eq("user_id", userId).not("audio_path", "is", null).select("id");
+  if (error || !data?.length) return { error: "Couldn't save the text. Try again." };
+  revalidatePath("/journal", "layout");
+  return {};
 }
 
 export async function deleteReflection(id: number) {
@@ -70,6 +83,27 @@ export async function deleteReflection(id: number) {
   const { error } = await supabase.from("journal_entries").delete().eq("id", id).eq("user_id", userId);
   ok(error);
   redirect("/journal/reflections");
+}
+
+// ---------- Evening reminder ----------
+
+export async function saveReminder(formData: FormData) {
+  const { supabase, userId } = await requireJournal();
+  const at = String(formData.get("remind_at") || "");
+  if (!/^\d{2}:\d{2}$/.test(at) || at < "12:00" || at > "22:30") throw new Error("Pick a time between noon and 10:30 PM.");
+  const { error } = await supabase.from("journal_settings").upsert({ user_id: userId, remind: formData.get("remind") === "on", remind_at: at });
+  ok(error);
+  redirect("/journal?reminder=saved#reminder");
+}
+
+// ---------- Posts ----------
+
+export async function savePost(kind: "book" | "workout", id: number, text: string): Promise<{ error?: string }> {
+  const { supabase, userId } = await requireJournal();
+  const { data, error } = await supabase.from(kind === "book" ? "journal_books" : "journal_workouts").update({ post: String(text).slice(0, 10000) }).eq("id", id).eq("user_id", userId).select("id");
+  if (error || !data?.length) return { error: "Couldn't save the draft. Your words are still here, so try again." };
+  revalidatePath("/journal", "layout");
+  return {};
 }
 
 // ---------- Plan and weekly check-in ----------

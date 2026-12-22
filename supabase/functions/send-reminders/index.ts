@@ -1,5 +1,5 @@
 // send-reminders: emails and phone notifications for calendar entries whose
-// reminder is due. Run every minute by pg_cron (migration 0017), which calls
+// reminder is due, and My Journal's evening nudge. Run every minute by pg_cron (migration 0017), which calls
 // it with the x-cron-secret header. A signed-in user can also call it with
 // { "test": true } to get a test notification on their own devices.
 //
@@ -117,6 +117,18 @@ async function runDue() {
   return { due: claimed?.length ?? 0, emails, pushes };
 }
 
+// My Journal's evening nudge. The database decides who is due and marks them.
+async function runJournal() {
+  const { data } = await db.rpc("claim_journal_reminders");
+  let pushes = 0;
+  for (const r of (data ?? []) as { user_id: string; sunday: boolean }[]) {
+    pushes += await sendPush(r.user_id, r.sunday
+      ? { title: "Your week in review is ready", body: "Take five minutes for your Sunday check-in.", url: "/journal#check-in", tag: "journal" }
+      : { title: "How was today?", body: "Talk for a minute, or write one line.", url: "/journal", tag: "journal" });
+  }
+  return { due: data?.length ?? 0, pushes };
+}
+
 // The test button calls this from the browser, which needs CORS headers.
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -129,7 +141,10 @@ Deno.serve(async (req) => {
   if (req.method !== "POST") return new Response("Method not allowed", { status: 405, headers: CORS });
   const { cron } = await loadSecrets();
   if (cron && req.headers.get("x-cron-secret") === cron) {
-    return Response.json(await runDue());
+    // One failing must not stop the other.
+    const [calendar, journal] = await Promise.allSettled([runDue(), runJournal()]);
+    for (const r of [calendar, journal]) if (r.status === "rejected") console.error(r.reason);
+    return Response.json({ calendar, journal }, { status: calendar.status === "rejected" || journal.status === "rejected" ? 500 : 200 });
   }
   // Test from Calendar settings: the signed-in user's own devices only.
   const jwt = (req.headers.get("Authorization") ?? "").replace(/^Bearer\s+/i, "");
