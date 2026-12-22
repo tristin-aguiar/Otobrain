@@ -1,6 +1,6 @@
 // send-reminders: emails and phone notifications for calendar entries whose
-// reminder is due, and My Journal's evening nudge. Run every minute by pg_cron (migration 0017), which calls
-// it with the x-cron-secret header. A signed-in user can also call it with
+// reminder is due, and My Journal's evening nudge. Run every minute by pg_cron
+// (migration 0017), which calls it with the x-cron-secret header. A signed-in user can also call it with
 // { "test": true } to get a test notification on their own devices.
 //
 // In Vault, read through public.reminder_secret() (service role only):
@@ -119,7 +119,8 @@ async function runDue() {
 
 // My Journal's evening nudge. The database decides who is due and marks them.
 async function runJournal() {
-  const { data } = await db.rpc("claim_journal_reminders");
+  const { data, error } = await db.rpc("claim_journal_reminders");
+  if (error) throw error;
   let pushes = 0;
   for (const r of (data ?? []) as { user_id: string; sunday: boolean }[]) {
     pushes += await sendPush(r.user_id, r.sunday
