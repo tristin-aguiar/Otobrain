@@ -22,7 +22,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         hiddenSections={hidden}
       />
       <main className="main" id="main">{children}</main>
-      <TabBar />
+      <TabBar isAdmin={isAdmin} />
     </div>
   );
 }
