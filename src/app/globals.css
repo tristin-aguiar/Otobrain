@@ -90,7 +90,7 @@ details.site[open] summary .chev{transform:rotate(90deg)}
 .btn-danger{background:var(--danger-bg);border-color:var(--danger-border);color:var(--danger)}
 .btn-sm{min-height:34px;padding:0 12px;font-size:13px}
 .field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
-.field input,.field select,.field textarea,.input{min-height:42px;padding:8px 12px;border:1px solid var(--input);border-radius:8px;background:var(--surface);color:var(--ink);font-size:14px}
+.field input,.field select,.field textarea,.input,.cal-quick input:not([type=hidden]),.cal-quick select,.cal-remind select{min-height:42px;padding:8px 12px;border:1px solid var(--input);border-radius:8px;background:var(--surface);color:var(--ink);font-size:14px}
 .field textarea{line-height:1.5;resize:vertical}
 .field .hint{font-size:12px;color:var(--muted)}
 .check{display:flex;align-items:flex-start;gap:10px;min-height:32px;font-size:14px;line-height:1.4;cursor:pointer;color:var(--ink)}
@@ -405,3 +405,11 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 }
 .cal-time{display:inline-block;min-width:0;margin-right:8px;font-size:13px;font-weight:600;color:var(--muted2);font-variant-numeric:tabular-nums}
 .cal-chip-time{font-weight:600;margin-right:4px}
+.cal-remind{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg)}
+.cal-remind select{flex:1 1 180px;min-width:0}
+.cal-bell{flex:none;display:inline-flex;color:var(--muted)}
+.cal-quick{display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+.cal-quick-row{display:flex;gap:8px;align-items:center}
+.cal-quick-row input[name=title]{flex:1;min-width:0}
+.cal-quick-row select{flex:1 1 auto;min-width:0}
+.cal-quick-row input[type=time]{flex:0 1 130px;min-width:0}

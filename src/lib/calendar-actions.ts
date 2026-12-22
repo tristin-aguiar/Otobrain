@@ -4,7 +4,9 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { isISODate } from "@/lib/dates";
-import { SIDES, type CalendarKind, type CalendarResource } from "@/lib/calendar";
+import { SIDES, type CalendarKind, type CalendarResource, type RemindChoice } from "@/lib/calendar";
+
+const REMIND: RemindChoice[] = ["15m", "1h", "night", "morning"];
 
 // Every query also filters on user_id; the database's row-level security
 // enforces the same rule, so one person can never touch another's calendar.
@@ -31,6 +33,7 @@ function readItem(formData: FormData) {
     attending: kind === "case" ? clip(formData.get("attending"), 10).toUpperCase() || null : null,
     start_time,
     end_time,
+    remind: formData.get("remind_on") && REMIND.includes(String(formData.get("remind")) as RemindChoice) ? (String(formData.get("remind")) as RemindChoice) : null,
   };
 }
 
