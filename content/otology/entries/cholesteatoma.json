@@ -1,0 +1,241 @@
+{
+ "slug": "cholesteatoma",
+ "name": "Cholesteatoma",
+ "subspecialty": "Otology",
+ "icd10": "H71.90",
+ "board_yield": "high",
+ "definition": "Keratinizing squamous epithelium trapped in the middle ear or mastoid that grows, erodes bone and becomes infected; benign but destructive, and treated surgically.",
+ "refs": [
+  {
+   "key": "kuo2015",
+   "pmid": "25866816",
+   "doi": "10.1155/2015/854024",
+   "authors": "Kuo CL, Shiao AS, Yung M, et al",
+   "title": "Updates and knowledge gaps in cholesteatoma research",
+   "journal": "Biomed Res Int",
+   "year": 2015,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "yung2017",
+   "pmid": "28059056",
+   "doi": "10.5152/iao.2017.3363",
+   "authors": "Yung M, Tono T, Olszewska E, et al",
+   "title": "EAONO/JOS Joint Consensus Statements on the Definitions, Classification and Staging of Middle Ear Cholesteatoma",
+   "journal": "J Int Adv Otol",
+   "year": 2017,
+   "design": "International consensus",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "kemppainen1999",
+   "pmid": "10478597",
+   "doi": "10.1080/00016489950180801",
+   "authors": "Kemppainen HO, Puhakka HJ, Laippala PJ, et al",
+   "title": "Epidemiology and aetiology of middle ear cholesteatoma",
+   "journal": "Acta Otolaryngol",
+   "year": 1999,
+   "design": "Retrospective population cohort, 500 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "xing2026",
+   "pmid": "40396314",
+   "doi": "10.2174/0109298673404489250515074316",
+   "authors": "Xing B, Dang Y, Xi K",
+   "title": "Cholesteatoma: An Updated Review of Molecular Pathogenesis and Potential Therapeutic Directions",
+   "journal": "Curr Med Chem",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "lingam2017",
+   "pmid": "28195998",
+   "doi": "10.1097/MAO.0000000000001353",
+   "authors": "Lingam RK, Bassett P",
+   "title": "A Meta-Analysis on the Diagnostic Performance of Non-Echoplanar Diffusion-Weighted Imaging in Detecting Middle Ear Cholesteatoma: 10 Years On",
+   "journal": "Otol Neurotol",
+   "year": 2017,
+   "design": "Diagnostic meta-analysis, 26 studies (1,152 episodes)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "massoud2025",
+   "pmid": "41153787",
+   "doi": "10.3390/biomedicines13102506",
+   "authors": "Massoud S, Farhat R, Abd Elhadi U, et al",
+   "title": "Incidence Rate and Determinants of Recurrent Cholesteatoma Following Surgical Management: A Systematic Review, Subgroup, and Meta-Regression Analysis",
+   "journal": "Biomedicines",
+   "year": 2025,
+   "design": "Meta-analysis, 84 studies (12,819 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "solis2023",
+   "pmid": "37666040",
+   "doi": "10.1016/j.ijporl.2023.111658",
+   "authors": "Solis-Pazmino P, Siepmann T, Scheffler P, et al",
+   "title": "Canal wall up versus canal wall down mastoidectomy techniques in the pediatric population with cholesteatoma: A systematic review and meta-analysis of comparative studies",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2023,
+   "design": "Meta-analysis, 17 cohort studies (1,333 children)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "salem2023",
+   "pmid": "36586321",
+   "doi": "10.1016/j.amjoto.2022.103751",
+   "authors": "Salem J, Bakundukize J, Milinis K, et al",
+   "title": "Mastoid obliteration versus canal wall down or canal wall up mastoidectomy for cholesteatoma: Systematic review and meta-analysis",
+   "journal": "Am J Otolaryngol",
+   "year": 2023,
+   "design": "Meta-analysis, 12 studies (2,379 patients)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "giffoni2025",
+   "pmid": "40077841",
+   "doi": "10.1097/MAO.0000000000004447",
+   "authors": "Giffoni RB, Dos Santos G, Aguiar RS, et al",
+   "title": "Endoscopic-Guided Resection of Middle Ear Cholesteatoma: A Systematic Review and Meta-Analysis",
+   "journal": "Otol Neurotol",
+   "year": 2025,
+   "design": "Meta-analysis, 13 studies (1,134 cases)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "siddapur2023",
+   "pmid": "37637549",
+   "doi": "10.7759/cureus.42413",
+   "authors": "Kishan Siddapur G, Gangwar N, Coimbatore Balakrishnan M, et al",
+   "title": "Clinical Study of Labyrinthine Fistula in Cholesteatomatous Chronic Otitis Media",
+   "journal": "Cureus",
+   "year": 2023,
+   "design": "Retrospective cohort, 324 patients",
+   "level": "4"
+  },
+  {
+   "key": "samara2026",
+   "pmid": "41767763",
+   "doi": "10.37349/etat.2026.1002359",
+   "authors": "Samara P, Athanasopoulos M, Athanasopoulos I",
+   "title": "Benign, persistent, and invasive: mechanistic and translational approaches to middle-ear cholesteatoma",
+   "journal": "Explor Target Antitumor Ther",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Incidence:** acquired cholesteatoma 9 to 12.6 per 100,000 adults and 3 to 15 per 100,000 children a year; male to female 1.4:1; incidence is falling [1]. A Finnish series found 9.2 per 100,000 a year [3].",
+    "**Origins:** 72.4% had prior otitis media; 13.2% had prior ear trauma or surgery [3]. 70% to 96% of cholesteatomas are acquired [1].",
+    "**Children:** mean age 9.7 years; 7% to 10% have or develop disease in the other ear; cleft palate raises risk 100 to 200 times [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Theories:** retraction pocket (negative pressure pulls in the pars flaccida), migration through a perforation, squamous metaplasia and basal cell hyperplasia; probably a hybrid [1].",
+    "**Molecular:** TNF-alpha, IL-1 beta and IL-6 drive NF-kB, JAK/STAT and MAPK signaling, keratinocyte hyperproliferation, MMP matrix breakdown and RANKL-driven osteoclast bone erosion [4].",
+    "**Tissue:** keratin cyst content, a hyperproliferative squamous matrix and an inflamed perimatrix; pediatric disease has more cellular perimatrix and behaves more aggressively [1].",
+    "**Organ:** bone erosion destroys ossicles, the lateral semicircular canal, the facial canal and the tegmen; infection spreads to the brain [1].",
+    "**Types:** congenital (intact drum, no otitis history) and acquired, primary (pars flaccida retraction) or secondary (through a perforation) [1][2]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** scant, foul, recurrent otorrhea and progressive hearing loss; often silent for years; children rarely complain [1].",
+    "**Exam:** attic or posterosuperior retraction or perforation with keratin debris; a white mass behind an intact drum suggests congenital disease [1].",
+    "**Red flags:** vertigo (labyrinthine fistula), facial weakness, otalgia, headache, vomiting or fever (impending intracranial spread) [1]. Fistula occurred in 6.48% of one surgical series, most often in the lateral canal [10].",
+    "**Warning sign:** otorrhea for 2 weeks or more despite treatment [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Non-cholesteatomatous CSOM:** central perforation without keratin [1].",
+    "**Otitis externa:** can hide an underlying cholesteatoma; recheck if it persists [1].",
+    "**Retraction pocket:** the precursor; watch for keratin building up in it [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Otomicroscopy after full cleaning:** inspect the attic and posterosuperior drum; exam under anesthesia for children who cannot cooperate [1].",
+    "**Audiometry:** conductive, sometimes sensorineural loss [1].",
+    "**HRCT temporal bone:** maps bone erosion, tegmen, facial canal and fistula for surgical planning; a well-aerated, clear middle ear has high negative predictive value, but CT cannot separate cholesteatoma from fluid or granulation [1].",
+    "**Non-EPI DWI MRI:** pooled sensitivity 91% and specificity 92% for cholesteatoma [5].",
+    "**Staging (EAONO/JOS):** stage I one site, II two or more sites, III extracranial complications, IV intracranial complications [2]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Suspect it in any persistent otorrhea or attic defect; clean and inspect the whole drum [1]. Evidence: level 5.",
+    "**Step 2.** Confirm and stage with CT; add non-EPI DWI when the diagnosis is uncertain [1][5]. Evidence: level 2.",
+    "**Step 3.** Surgery is the only treatment; no medical cure exists [1]. Evidence: level 5.",
+    "**Step 4.** Choose approach (canal wall up, canal wall down, obliteration, endoscopic) by extent, hearing and follow-up reliability [6][8]. Evidence: level 2 to 3.",
+    "**Step 5.** Follow for residual or recurrent disease with second look or non-EPI DWI; check the other ear in children [6][1]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Medical care:** drops and cleaning only to dry the ear before surgery; they do not cure cholesteatoma [1].",
+    "**Recurrence overall:** canal wall down 7% vs canal wall up 16%; children 13% vs adults 10%; cumulative recurrence 39% at 15 years [6].",
+    "**Children:** canal wall up and down had similar recurrence and residual rates, with better hearing after canal wall up (air-bone gap 7.6 dB lower) [7].",
+    "**Obliteration:** canal wall down with obliteration had lower recurrence than canal wall up (OR 0.33) and less otorrhea than an open cavity (OR 0.41) [8].",
+    "**Endoscopic assistance:** lower residual disease (RR 0.65) with no extra complications [9].",
+    "**Adjuncts:** staged second-look surgery and ossicular reconstruction lowered recurrence [6]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otology:** surgery and long-term surveillance [1].",
+    "**Radiology:** CT and non-EPI DWI [5].",
+    "**Audiology:** hearing rehabilitation; **neurosurgery and infectious disease** for intracranial complications [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic PEARL** (Otobrain mnemonic, not from the literature): Pars flaccida pocket, Erodes bone, Attic must be seen, Remove surgically, Look again for years.",
+    "**Pearl:** a scab or crust over the attic can hide cholesteatoma; clean it off [1].",
+    "**Pearl:** vertigo in a cholesteatoma ear suggests a labyrinthine fistula, usually of the lateral canal [1][10].",
+    "**Pitfall:** discharging follow-up too early; recurrence keeps rising for 15 years [6].",
+    "**Pitfall:** forgetting the other ear in a child [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Imaging instead of second look:** non-EPI DWI is accurate enough to replace some second-look operations, pending trials [5].",
+    "**Molecular targets:** NF-kB, MMP and RANKL blockade are studied as adjuncts to surgery [4][11].",
+    "**Endoscopic ear surgery:** fewer residual lesions [9].",
+    "**Evidence gap:** almost all surgical comparisons are retrospective and outcome definitions vary; no RCT compares techniques [8][6]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 35-year-old has years of scant, foul left otorrhea and worsening hearing. Cleaning shows an attic defect full of keratin; CT shows scutum and incus erosion. She has canal wall up tympanomastoidectomy with planned DWI follow-up [1][5]. (Composite case.)",
+    "**Atypical:** a 4-year-old with no ear infections has a white pearl behind an intact anterosuperior drum found at a well-child visit (congenital cholesteatoma); it is removed through the canal [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

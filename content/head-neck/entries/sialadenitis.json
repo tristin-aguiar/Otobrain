@@ -1,0 +1,271 @@
+{
+ "slug": "inflammatory-salivary-gland-disorders",
+ "name": "Inflammatory disorders of the salivary glands",
+ "subsite": 7,
+ "subspecialty": "Head & neck",
+ "icd10": "K11.20",
+ "board_yield": "high",
+ "definition": "Infectious, obstructive and autoimmune inflammation of the parotid, submandibular and sublingual glands, including suppurative sialadenitis, sialolithiasis, juvenile recurrent parotitis, Sjögren disease and IgG4-related sialadenitis.",
+ "refs": [
+  {
+   "key": "kim2024",
+   "pmid": "38905553",
+   "authors": "Kim MJ, Milliren A, Gerold DJ",
+   "title": "Salivary Gland Disorders: Rapid Evidence Review",
+   "journal": "Am Fam Physician",
+   "year": 2024,
+   "design": "Rapid evidence review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "moore2023",
+   "pmid": "37582587",
+   "authors": "Moore J, Simpson MTW, Cohen N, et al",
+   "title": "Approach to sialadenitis",
+   "journal": "Can Fam Physician",
+   "year": 2023,
+   "design": "Narrative evidence-based review",
+   "level": "5",
+   "doi": "10.46747/cfp.6908531",
+   "key_article": true
+  },
+  {
+   "key": "brook2003",
+   "pmid": "12544218",
+   "authors": "Brook I",
+   "title": "Acute bacterial suppurative parotitis: microbiology and management",
+   "journal": "J Craniofac Surg",
+   "year": 2003,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1097/00001665-200301000-00006",
+   "key_article": true
+  },
+  {
+   "key": "kim2022",
+   "pmid": "35043982",
+   "authors": "Kim DH, Kang JM, Kim SW, et al",
+   "title": "Utility of Ultrasonography for Diagnosis of Salivary Gland Sialolithiasis: A Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2022,
+   "design": "Diagnostic meta-analysis, 10 studies (1,393 patients)",
+   "level": "2",
+   "doi": "10.1002/lary.30020",
+   "key_article": true
+  },
+  {
+   "key": "beumer2024",
+   "pmid": "37486613",
+   "authors": "Beumer LJ, Vissink A, Gareb B, et al",
+   "title": "Success rate of sialendoscopy. A systematic review and meta-analysis",
+   "journal": "Oral Dis",
+   "year": 2024,
+   "design": "Systematic review and meta-analysis, 91 studies (8,218 patients)",
+   "level": "3",
+   "doi": "10.1111/odi.14662",
+   "key_article": true
+  },
+  {
+   "key": "galdermans2020",
+   "pmid": "32162129",
+   "authors": "Galdermans M, Gemels B",
+   "title": "Success rate and complications of sialendoscopy and sialolithotripsy in patients with parotid sialolithiasis: a systematic review",
+   "journal": "Oral Maxillofac Surg",
+   "year": 2020,
+   "design": "Systematic review, 13 studies (1,285 patients)",
+   "level": "4",
+   "doi": "10.1007/s10006-020-00834-x"
+  },
+  {
+   "key": "ramakrishna2015",
+   "pmid": "25393103",
+   "authors": "Ramakrishna J, Strychowsky J, Gupta M, et al",
+   "title": "Sialendoscopy for the management of juvenile recurrent parotitis: a systematic review and meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2015,
+   "design": "Systematic review and meta-analysis, 7 studies",
+   "level": "3",
+   "doi": "10.1002/lary.25029",
+   "key_article": true
+  },
+  {
+   "key": "garavello2018",
+   "pmid": "30055724",
+   "authors": "Garavello W, Redaelli M, Galluzzi F, et al",
+   "title": "Juvenile recurrent parotitis: A systematic review of treatment studies",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2018,
+   "design": "Systematic review, 24 studies",
+   "level": "3",
+   "doi": "10.1016/j.ijporl.2018.07.002"
+  },
+  {
+   "key": "wood2021",
+   "pmid": "33421670",
+   "authors": "Wood J, Toll EC, Hall F, et al",
+   "title": "Juvenile recurrent parotitis: Review and proposed management algorithm",
+   "journal": "Int J Pediatr Otorhinolaryngol",
+   "year": 2021,
+   "design": "Narrative review with algorithm",
+   "level": "5",
+   "doi": "10.1016/j.ijporl.2021.110617"
+  },
+  {
+   "key": "shiboski2017",
+   "pmid": "27785888",
+   "authors": "Shiboski CH, Shiboski SC, Seror R, et al",
+   "title": "2016 American College of Rheumatology/European League Against Rheumatism Classification Criteria for Primary Sjögren's Syndrome",
+   "journal": "Arthritis Rheumatol",
+   "year": 2017,
+   "design": "ACR/EULAR classification criteria, validated in 3 cohorts",
+   "level": "Guideline",
+   "doi": "10.1002/art.39859",
+   "key_article": true
+  },
+  {
+   "key": "ramsubeik2020",
+   "pmid": "33281953",
+   "authors": "Ramsubeik K, Motilal S, Sanchez-Ramos L, et al",
+   "title": "Diagnostic accuracy of salivary gland ultrasound in Sjögren's syndrome: A systematic review and meta-analysis",
+   "journal": "Ther Adv Musculoskelet Dis",
+   "year": 2020,
+   "design": "Diagnostic meta-analysis, 54 studies (6,087 patients)",
+   "level": "2",
+   "doi": "10.1177/1759720X20973560",
+   "key_article": true
+  },
+  {
+   "key": "wallace2020",
+   "pmid": "31793250",
+   "authors": "Wallace ZS, Naden RP, Chari S, et al",
+   "title": "The 2019 American College of Rheumatology/European League Against Rheumatism Classification Criteria for IgG4-Related Disease",
+   "journal": "Arthritis Rheumatol",
+   "year": 2020,
+   "design": "ACR/EULAR classification criteria, 1,879 subjects",
+   "level": "Guideline",
+   "doi": "10.1002/art.41120",
+   "key_article": true
+  },
+  {
+   "key": "skillington2021",
+   "pmid": "34024478",
+   "authors": "Skillington SA, Ogden MA",
+   "title": "IgG4-Related Disease and the Salivary Glands: A Review of Pathophysiology, Diagnosis, and Management",
+   "journal": "Otolaryngol Clin North Am",
+   "year": 2021,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1016/j.otc.2021.02.002",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Stones:** sialolithiasis causes up to 50% of salivary gland disorders, and more than 80% of salivary stones form in the submandibular gland [1].",
+    "**Bacterial sialadenitis:** the parotid is the gland most often infected [3]; risk rises with dehydration, malnutrition, medications and chronic illness [1].",
+    "**Children:** mumps is the leading viral cause worldwide and juvenile recurrent parotitis (JRP) the leading cause in vaccinated populations [1]; JRP is the second most common salivary disease of childhood [9].",
+    "**Autoimmune:** IgG4-related disease involves the salivary glands among its most common sites [13]; Sjögren disease is the main autoimmune cause of chronic gland swelling and dryness [10]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular and cellular:** IgG4-related disease is an immune-mediated lymphoplasmacytic infiltrate that ends in fibrosis [13]; Sjögren disease is defined histologically by focal lymphocytic sialadenitis (focus score of at least 1 per 4 mm²) [10].",
+    "**Gland level:** parotid saliva is serous and less protective, so the parotid is prone to infection; submandibular saliva is mucinous and rich in calcium and phosphate, and its long duct drains uphill, so stones form there [1].",
+    "**Stasis:** reduced flow (dehydration, anticholinergic drugs, illness) lets oral bacteria ascend the duct, causing acute suppurative sialadenitis; obstruction by stone, stricture or mucus plug causes recurrent painful swelling [1][3].",
+    "**Microbiology:** Staphylococcus aureus and anaerobes (Prevotella, Porphyromonas, Fusobacterium, Peptostreptococcus) dominate; gram-negative bacilli are common in hospitalized patients [3]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Acute suppurative:** rapid painful swelling, tenderness and pus at Stensen or Wharton duct on gland massage [1][2].",
+    "**Obstructive:** meal-related (prandial) swelling and pain that settles over hours [1].",
+    "**JRP:** recurrent unilateral or bilateral parotid swelling with pain and fever, up to 30 episodes a year, usually resolving by puberty [9].",
+    "**Autoimmune:** subacute firm submandibular or parotid enlargement (IgG4) [13]; dry eyes and mouth with anti-SSA/Ro antibodies (Sjögren) [10].",
+    "**Red flags (urgent referral):** abscess, airway compromise, facial weakness, or a mass fixed to deep tissue [2]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Neoplasm:** a firm persistent mass, especially with facial weakness, is a tumor until proven otherwise [2][1].",
+    "**Sialadenosis:** painless, chronic, bilateral enlargement from systemic disease, not inflammation [1].",
+    "**Mimics of IgG4 disease:** lymphoma, Sjögren disease, sarcoidosis and infection; IgG4-related disease is frequently misdiagnosed [13][12].",
+    "**Children with recurrent parotitis:** exclude immunodeficiency and other disease before labeling JRP [9]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Ultrasound first:** detects salivary stones with pooled sensitivity 0.90 and specificity 0.97 [4]; negative predictive value is lower in the submandibular gland (0.67) than the parotid (0.94), so a negative scan does not exclude a submandibular stone [4].",
+    "**CT with contrast:** for suspected abscess, deep extension, or a toxic patient [2]; CT or MR sialography when ultrasound is unclear [1].",
+    "**Pus culture** from the duct orifice or abscess guides antibiotics [3].",
+    "**Sjögren:** ACR/EULAR 2016 criteria score anti-SSA/Ro and focal lymphocytic sialadenitis 3 points each; ocular staining, Schirmer of 5 mm or less in 5 minutes, and unstimulated flow of 0.1 mL/min or less 1 point each; a score of 4 or more classifies (sensitivity 96%, specificity 95%) [10].",
+    "**Salivary ultrasound in Sjögren:** pooled sensitivity 80% and specificity 90% [11].",
+    "**IgG4-related disease:** ACR/EULAR 2019 criteria (organ involvement, 32 exclusions, weighted inclusion; threshold 20 points) had specificity 97.8% to 99.2% and sensitivity 82.0% to 85.5% [12]; serum IgG4 and tissue biopsy support the diagnosis [13]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Red flags (abscess, airway, facial palsy, fixed mass): same-day ENT or emergency care [2]. Evidence: expert review.",
+    "**Step 2.** Acute suppurative sialadenitis: hydration, antibiotics, massage and sialagogues; drain any abscess [1][3]. Evidence: level 5.",
+    "**Step 3.** Recurrent prandial swelling: ultrasound for stone or stricture, then sialendoscopy if conservative care fails [4][5]. Evidence: level 2 to 3.",
+    "**Step 4.** Child with recurrent parotitis: exclude other disease, then consider sialendoscopy for frequent episodes [9][7]. Evidence: level 3 to 4.",
+    "**Step 5.** Bilateral chronic enlargement or dryness: test for Sjögren and IgG4-related disease and refer to rheumatology [10][12]. Evidence: classification criteria."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Conservative care for all:** hydration, warm compresses, gland massage, sialagogues, oral hygiene and review of drying medications [1].",
+    "**Antibiotics:** parenteral therapy covering S aureus and oral anaerobes for suppurative parotitis, tailored to culture; surgical drainage once an abscess forms [3].",
+    "**Typical regimen (expert practice, not from the cited sources):** ampicillin-sulbactam 3 g IV every 6 hours or amoxicillin-clavulanate 875/125 mg orally twice daily; add vancomycin if MRSA is suspected; clindamycin for penicillin allergy.",
+    "**Sialendoscopy:** pooled success 80.9% overall; 89.6% for stones, 56.3% for stenoses, 67.0% for JRP and 45.8% for radioiodine sialadenitis; gland removal was needed in 0% to 14% [5].",
+    "**Parotid stones:** sialendoscopy with or without lithotripsy succeeded in a mean 88.7% of 1,285 patients with no major complications [6].",
+    "**JRP:** sialendoscopy gave no further episodes in 73% of patients [7]; however, in the only two controlled studies, controls improved similarly [8].",
+    "**IgG4-related sialadenitis:** most cases respond quickly to systemic glucocorticoids [13].",
+    "**Sialadenectomy:** reserved for failed gland-sparing treatment [5][1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Rheumatology:** Sjögren and IgG4-related disease [10][13].",
+    "**Radiology:** ultrasound, CT and sialography [4][1].",
+    "**Pediatrics or immunology:** recurrent parotitis in children [9].",
+    "**Primary care:** hydration, medication review and early referral [2]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SALIVA** (Otobrain mnemonic, not from the literature): Stasis and Stones, Ascending bacteria, Look for pus at the duct, Imaging with ultrasound first, Very young (JRP) or Very dry (Sjögren), Autoimmune IgG4.",
+    "**Pearl:** submandibular for stones, parotid for infection [1].",
+    "**Pearl:** a negative ultrasound does not rule out a submandibular stone [4].",
+    "**Pitfall:** calling a firm, persistent, bilateral submandibular swelling chronic sialadenitis without testing for IgG4-related disease [13].",
+    "**Pitfall:** treating a parotid mass with facial weakness as infection [2]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Sialendoscopy outcomes:** success rates have stayed stable over the last 9 years; most studies carry medium or high risk of bias [5].",
+    "**Salivary ultrasound** may become a formal criterion for Sjögren disease [11].",
+    "**Evidence gap:** no adequately powered trial supports any JRP treatment; definitions of JRP vary between studies [8].",
+    "**Evidence gap:** antibiotic choice and duration for acute suppurative sialadenitis rest on case series and expert opinion."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 78-year-old dehydrated after hip surgery has a hot, tender left parotid with pus at Stensen duct. Culture, IV fluids, antibiotics, massage and sialagogues; ultrasound to exclude abscess [3][1]. (Composite case.)",
+    "**Atypical:** a 60-year-old man has 6 months of painless, firm, bilateral submandibular swelling and a history of pancreatitis. Raised serum IgG4 and a biopsy confirm IgG4-related sialadenitis, which settles on prednisone [13][12]. (Composite case.)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "slug": "tympanic-membrane-perforation",
+ "name": "Tympanic membrane perforation",
+ "subspecialty": "Otology",
+ "icd10": "H72.90",
+ "board_yield": "high",
+ "definition": "A hole in the eardrum from infection, trauma or surgery; most acute traumatic perforations heal on their own, while chronic ones may need tympanoplasty.",
+ "refs": [
+  {
+   "key": "sp_tmp",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557887/",
+   "authors": "Sutton AE, Weimer AD",
+   "title": "Tympanic Membrane Perforation",
+   "journal": "StatPearls",
+   "year": 2025,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "tan2016",
+   "pmid": "27273405",
+   "doi": "10.1097/MAO.0000000000001099",
+   "authors": "Tan HE, Santa Maria PL, Eikelboom RH, et al",
+   "title": "Type I Tympanoplasty Meta-Analysis: A Single Variable Analysis",
+   "journal": "Otol Neurotol",
+   "year": 2016,
+   "design": "Meta-analysis, 214 studies (26,097 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "hardman2015",
+   "pmid": "25899552",
+   "doi": "10.1097/MAO.0000000000000767",
+   "authors": "Hardman J, Muzaffar J, Nankivell P, et al",
+   "title": "Tympanoplasty for Chronic Tympanic Membrane Perforation in Children: Systematic Review and Meta-analysis",
+   "journal": "Otol Neurotol",
+   "year": 2015,
+   "design": "Systematic review and meta-analysis, 45 studies (2,609 cases)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "jalali2017",
+   "pmid": "27933630",
+   "doi": "10.1002/lary.26451",
+   "authors": "Jalali MM, Motasaddi M, Kouhi A, et al",
+   "title": "Comparison of cartilage with temporalis fascia tympanoplasty: A meta-analysis of comparative studies",
+   "journal": "Laryngoscope",
+   "year": 2017,
+   "design": "Meta-analysis, 37 studies (3,606 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "gkrinia2024",
+   "pmid": "38415937",
+   "doi": "10.1002/lary.31365",
+   "authors": "Gkrinia E, Ntziovara AM, Brotis AG, et al",
+   "title": "Endoscopic Versus Microscopic Tympanoplasty: A Systematic Review and Metanalysis",
+   "journal": "Laryngoscope",
+   "year": 2024,
+   "design": "Meta-analysis, 33 studies (2,646 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "kutbi2024",
+   "pmid": "38907707",
+   "doi": "10.1177/01455613241264479",
+   "authors": "Kutbi AH, Malas M, Al-Talhi AA, et al",
+   "title": "The Effect of Using Ofloxacin Ear Drops in Traumatic Tympanic Membrane Healing: A Systematic Review and Meta-Analysis",
+   "journal": "Ear Nose Throat J",
+   "year": 2024,
+   "design": "Meta-analysis, 6 RCTs (502 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "duek2022",
+   "pmid": "34817658",
+   "doi": "10.1007/s00405-021-07185-7",
+   "authors": "Duek I, Oron Y, Handzel O, et al",
+   "title": "To patch or not to patch acute isolated traumatic tympanic membrane perforations: a case series and systematic literature review",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2022,
+   "design": "Case series and systematic review (2,796 ears)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "cai2026",
+   "pmid": "42179078",
+   "doi": "10.1111/coa.70121",
+   "authors": "Cai Y, Lai R, Zhu T, et al",
+   "title": "Efficacy of Multiple Interventions for Moderate to Large Traumatic Tympanic Membrane Perforations: A Systematic Review and Network Meta-Analysis",
+   "journal": "Clin Otolaryngol",
+   "year": 2026,
+   "design": "Network meta-analysis, 13 studies (1,285 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "kanemaru2021",
+   "pmid": "33773851",
+   "doi": "10.1016/j.anl.2021.02.007",
+   "authors": "Kanemaru SI, Kanai R, Omori K, et al",
+   "title": "Multicenter phase III trial of regenerative treatment for chronic tympanic membrane perforation",
+   "journal": "Auris Nasus Larynx",
+   "year": 2021,
+   "design": "Single-arm phase III trial, 20 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "kay2001",
+   "pmid": "11283489",
+   "doi": "10.1067/mhn.2001.113941",
+   "authors": "Kay DJ, Nelson M, Rosenfeld RM",
+   "title": "Meta-analysis of tympanostomy tube sequelae",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2001,
+   "design": "Meta-analysis, 134 articles",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "huang2023",
+   "pmid": "34056940",
+   "doi": "10.1177/01455613211015439",
+   "authors": "Huang J, Teh BM, Shen Y",
+   "title": "Butterfly Cartilage Tympanoplasty as an Alternative to Conventional Surgery for Tympanic Membrane Perforations: A Systematic Review and Meta-Analysis",
+   "journal": "Ear Nose Throat J",
+   "year": 2023,
+   "design": "Systematic review and meta-analysis, 15 studies",
+   "level": "2"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Causes:** infection (AOM, CSOM) is the leading cause, then trauma (slap, water-ski fall, blast, diving, cotton swabs) and iatrogenic causes (tubes, ear surgery) [1].",
+    "**Who:** traumatic perforations are more common in men (1.49:1 in a US series); mean age in one series 26.7 years, a quarter children [1].",
+    "**After tubes:** persistent perforation in 2.2% after short-term tubes and 16.6% after long-term tubes (RR 3.5) [10].",
+    "**Natural history:** about 80% heal on their own [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Structure:** the pars tensa (outer epithelium, fibrous middle layer, inner mucosa) is thin and tears easily; the anteroinferior quadrant is most vulnerable [1].",
+    "**Healing (molecular to tissue):** epithelial migration from the edges forms a neomembrane, which can lack the fibrous layer, retract and seed cholesteatoma; growth factors (EGF, FGF) speed closure [1].",
+    "**Poor healing:** large or total, marginal, burn or slag injuries, tympanosclerosis, malleus injury and ongoing infection [1].",
+    "**Organ:** hearing loss tracks perforation size; loss beyond what the hole explains suggests ossicular damage [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Acute:** sudden pain, bloody or watery otorrhea, hearing loss, tinnitus, sometimes vertigo [1].",
+    "**Chronic:** often silent or mild hearing loss, found on routine exam; recurrent otorrhea with water exposure [1].",
+    "**Document:** size, quadrant, central vs marginal, discharge, squamous debris and retraction pockets [1].",
+    "**Red flags:** vertigo, nystagmus, sensorineural loss or facial weakness after trauma (inner ear or temporal bone injury); marginal perforation or keratin debris (cholesteatoma) [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Retraction pocket or atelectatic neomembrane** that looks like a hole [1].",
+    "**CSOM:** perforation with persistent discharge [1].",
+    "**Cholesteatoma:** marginal or attic defect with keratin [1].",
+    "**Otitis externa:** canal discharge with an intact drum [1].",
+    "**Ossicular discontinuity:** conductive loss larger than the perforation predicts [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Otomicroscopy:** confirms the perforation; large volume on tympanometry still needs visual confirmation [1].",
+    "**Audiometry:** pure-tone air and bone conduction before and after repair; tuning forks at bedside [1].",
+    "**CT temporal bone:** only for suspected ossicular injury, cholesteatoma or fracture [1].",
+    "**Test accuracy:** no diagnostic accuracy studies were found for these tests in perforation; otomicroscopy is the reference standard (evidence gap)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Acute traumatic perforation: keep the ear dry, avoid oral steroids, no routine oral antibiotics; check for inner ear injury [1]. Evidence: level 5.",
+    "**Step 2.** Small acute perforation: watchful waiting or office paper patch; both heal most ears [7]. Evidence: level 3.",
+    "**Step 3.** Moderate to large acute perforation: consider ofloxacin drops or FGF-2 with gelfoam [6][8]. Evidence: level 1 to 2.",
+    "**Step 4.** Perforation persists after watchful waiting, or is chronic: hearing aid or surgical repair based on size, symptoms and ear status [1]. Evidence: level 5.",
+    "**Step 5.** Choose technique: patch, fat plug or butterfly cartilage for small holes; underlay or cartilage tympanoplasty for large ones [1][11]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Ofloxacin drops (traumatic):** higher closure (RR 1.18) and healing about 18 days faster than observation, with no hearing harm [6].",
+    "**Patching small acute holes:** healed 92% to 93% with a patch vs 67% to 97% with watchful waiting [7].",
+    "**Moderate to large traumatic holes:** FGF-2 with gelfoam ranked highest in a network meta-analysis; evidence is exploratory [8].",
+    "**Chronic perforation, regenerative:** gelatin sponge with bFGF and fibrin glue closed 75% at 16 weeks [9].",
+    "**Type I tympanoplasty:** weighted closure 86.6%; better with perforations under 50% and cartilage grafts; children fail 5.8% more often [2].",
+    "**Children:** pooled closure 83.4%; age did not matter, but large perforations and an abnormal opposite ear predicted failure [3].",
+    "**Graft:** cartilage 92% vs fascia 82% take, similar hearing [4]. Endoscopic and microscopic repair have similar success; endoscopic has fewer wound infections [5].",
+    "**Small perforations:** butterfly cartilage take is similar to conventional surgery and better than fat plug (OR 3.02), with shorter surgery [11]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology:** nonhealing, large, marginal or infected perforations; trauma with vertigo or nerve signs [1].",
+    "**Audiology:** pre- and postrepair audiograms, hearing aids [1].",
+    "**Primary and emergency care:** dry ear precautions, recognize red flags [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic DRY** (Otobrain mnemonic, not from the literature): Don't irrigate or give oral steroids, Recheck until healed, Yes to quinolone drops if dirty or large.",
+    "**Pearl:** most traumatic perforations heal; watch for inner ear injury, not just the hole [1].",
+    "**Pearl:** conductive loss larger than expected for the hole suggests ossicular injury [1].",
+    "**Pitfall:** aminoglycoside or alcohol drops through a perforation [1].",
+    "**Pitfall:** operating on a child while the other ear has active effusion [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Growth factors:** FGF-2 regimens close chronic and traumatic perforations in the office [9][8].",
+    "**Endoscopic and cartilage techniques:** shorter, less morbid surgery with similar take [5][11].",
+    "**Evidence gap:** traumatic trials come mostly from one region, are small and use different endpoints; long-term durability of regenerative closure is unknown [8][9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 24-year-old is slapped on the left ear; he has pain, a small bloody discharge and a 2 mm anteroinferior perforation with a mild conductive loss and no vertigo. Dry ear precautions; healed at 6 weeks [1][7]. (Composite case.)",
+    "**Atypical:** a 10-year-old has a 40% central perforation 2 years after long-term tubes, with recurrent swimming-related otorrhea. Once the other ear is dry, she has cartilage tympanoplasty [10][3][4]. (Composite case.)"
+   ]
+  }
+ ]
+}

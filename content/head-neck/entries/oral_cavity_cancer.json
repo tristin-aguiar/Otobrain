@@ -1,0 +1,266 @@
+{
+ "slug": "oral-cavity-cancer",
+ "name": "Malignant neoplasms of the oral cavity",
+ "subsite": 3,
+ "subspecialty": "Head & neck",
+ "icd10": "C06.9",
+ "board_yield": "high",
+ "definition": "Squamous cell carcinoma and other cancers of the lip, oral tongue, floor of mouth, gingiva, buccal mucosa, retromolar trigone and hard palate, staged by size and depth of invasion (AJCC 8th edition) and treated primarily with surgery.",
+ "refs": [
+  {
+   "key": "johnson2020",
+   "pmid": "33243986",
+   "authors": "Johnson DE, Burtness B, Leemans CR, et al",
+   "title": "Head and neck squamous cell carcinoma",
+   "journal": "Nat Rev Dis Primers",
+   "year": 2020,
+   "design": "Narrative review (Nat Rev Dis Primers)",
+   "level": "5",
+   "doi": "10.1038/s41572-020-00224-3",
+   "key_article": true
+  },
+  {
+   "key": "ellington2020",
+   "pmid": "32298244",
+   "authors": "Ellington TD, Henley SJ, Senkomago V, et al",
+   "title": "Trends in Incidence of Cancers of the Oral Cavity and Pharynx - United States 2007-2016",
+   "journal": "MMWR Morb Mortal Wkly Rep",
+   "year": 2020,
+   "design": "US Cancer Statistics registry analysis, 2007 to 2016",
+   "level": "3",
+   "doi": "10.15585/mmwr.mm6915a1"
+  },
+  {
+   "key": "tcga2015",
+   "pmid": "25631445",
+   "doi": "10.1038/nature14129",
+   "authors": "Cancer Genome Atlas Network",
+   "title": "Comprehensive genomic characterization of head and neck squamous cell carcinomas",
+   "journal": "Nature",
+   "year": 2015,
+   "design": "Genomic cohort, 279 tumors",
+   "level": "3"
+  },
+  {
+   "key": "iocca2020",
+   "pmid": "31803979",
+   "authors": "Iocca O, Sollecito TP, Alawi F, et al",
+   "title": "Potentially malignant disorders of the oral cavity and oral dysplasia: A systematic review and meta-analysis of malignant transformation rate by subtype",
+   "journal": "Head Neck",
+   "year": 2020,
+   "design": "Meta-analysis, 92 studies",
+   "level": "3",
+   "doi": "10.1002/hed.26006",
+   "key_article": true
+  },
+  {
+   "key": "lydiatt2017",
+   "pmid": "28128848",
+   "authors": "Lydiatt WM, Patel SG, O'Sullivan B, et al",
+   "title": "Head and Neck cancers-major changes in the American Joint Committee on cancer eighth edition cancer staging manual",
+   "journal": "CA Cancer J Clin",
+   "year": 2017,
+   "design": "AJCC 8th edition staging summary",
+   "level": "5",
+   "doi": "10.3322/caac.21389",
+   "key_article": true
+  },
+  {
+   "key": "dcruz2021",
+   "pmid": "33814237",
+   "authors": "D'Cruz AK, Dhar H, Vaish R, et al",
+   "title": "Depth of invasion in early oral cancers- is it an independent prognostic factor?",
+   "journal": "Eur J Surg Oncol",
+   "year": 2021,
+   "design": "Secondary analysis of RCT, 570 patients",
+   "level": "2",
+   "doi": "10.1016/j.ejso.2021.03.243",
+   "key_article": true
+  },
+  {
+   "key": "dcruz2015",
+   "pmid": "26027881",
+   "authors": "D'Cruz AK, Vaish R, Kapre N, et al",
+   "title": "Elective versus Therapeutic Neck Dissection in Node-Negative Oral Cancer",
+   "journal": "N Engl J Med",
+   "year": 2015,
+   "design": "RCT, 596 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1506007",
+   "key_article": true
+  },
+  {
+   "key": "worthington2023",
+   "pmid": "37650478",
+   "authors": "Worthington HV, Bulsara VM, Glenny AM, et al",
+   "title": "Interventions for the treatment of oral cavity and oropharyngeal cancers: surgical treatment",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2023,
+   "design": "Cochrane systematic review, 15 RCTs",
+   "level": "1",
+   "doi": "10.1002/14651858.CD006205.pub5",
+   "key_article": true
+  },
+  {
+   "key": "hasegawa2021",
+   "pmid": "33877855",
+   "authors": "Hasegawa Y, Tsukahara K, Yoshimoto S, et al",
+   "title": "Neck Dissections Based on Sentinel Lymph Node Navigation Versus Elective Neck Dissections in Early Oral Cancers: A Randomized, Multicenter, and Noninferiority Trial",
+   "journal": "J Clin Oncol",
+   "year": 2021,
+   "design": "Noninferiority RCT, 271 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.20.03637",
+   "key_article": true
+  },
+  {
+   "key": "gupta2022",
+   "pmid": "34861565",
+   "authors": "Gupta T, Maheshwari G, Kannan S, et al",
+   "title": "Systematic review and meta-analysis of randomized controlled trials comparing elective neck dissection versus sentinel lymph node biopsy in early-stage clinically node-negative oral and/or oropharyngeal squamous cell carcinoma: Evidence-base for practice and implications for research",
+   "journal": "Oral Oncol",
+   "year": 2022,
+   "design": "Meta-analysis of 3 RCTs (608 patients)",
+   "level": "1",
+   "doi": "10.1016/j.oraloncology.2021.105642",
+   "key_article": true
+  },
+  {
+   "key": "young2023",
+   "pmid": "36891759",
+   "authors": "Young K, Bulosan H, Kida CC, et al",
+   "title": "Stratification of surgical margin distances by the millimeter on local recurrence in oral cavity cancer: A systematic review and meta-analysis",
+   "journal": "Head Neck",
+   "year": 2023,
+   "design": "Meta-analysis, 7 studies (2,215 patients)",
+   "level": "3",
+   "doi": "10.1002/hed.27339",
+   "key_article": true
+  },
+  {
+   "key": "bernier2005",
+   "pmid": "16161069",
+   "authors": "Bernier J, Cooper JS, Pajak TF, et al",
+   "title": "Defining risk levels in locally advanced head and neck cancers: a comparative analysis of concurrent postoperative radiation plus chemotherapy trials of the EORTC (#22931) and RTOG (# 9501)",
+   "journal": "Head Neck",
+   "year": 2005,
+   "design": "Pooled analysis of 2 RCTs (EORTC 22931, RTOG 9501)",
+   "level": "2",
+   "doi": "10.1002/hed.20279",
+   "key_article": true
+  },
+  {
+   "key": "uppaluri2025",
+   "pmid": "40532178",
+   "doi": "10.1056/NEJMoa2415434",
+   "authors": "Uppaluri R, Haddad RI, Tao Y, et al",
+   "title": "Neoadjuvant and Adjuvant Pembrolizumab in Locally Advanced Head and Neck Cancer",
+   "journal": "N Engl J Med",
+   "year": 2025,
+   "design": "Phase 3 RCT (KEYNOTE-689), 714 patients",
+   "level": "2"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**US trends 2007 to 2016:** incidence rose for anterior tongue and gum cancers and fell for lip, floor of mouth and hard palate [2].",
+    "**Risk factors:** tobacco and alcohol drive most oral cavity SCC, unlike HPV-driven oropharyngeal cancer [1]; betel quid and areca nut add risk in South Asia (standard teaching, not from the cited abstracts).",
+    "**Precursors:** most patients present without a known premalignant lesion, despite stepwise progression through dysplasia [1]; leukoplakia transforms in 9.5%, erythroplakia in 33.1% and proliferative verrucous leukoplakia in 49.5% [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** smoking-related HPV-negative HNSCC shows near-universal TP53 loss, CDKN2A inactivation, and frequent PIK3CA, NOTCH1 and FAT1 changes; 11q13 (CCND1) amplification is common [3].",
+    "**Field cancerization:** dysplasia grade predicts risk; moderate or severe dysplasia has 2.4 times the odds of transformation of mild dysplasia [4].",
+    "**Depth of invasion (DOI):** deeper tumors carry more occult nodes, lymphovascular and perineural invasion; DOI over 10 mm marks a biologically aggressive tumor [6].",
+    "**Spread:** oral tongue and floor of mouth drain to levels I to III; tongue tumors can skip to level IV (standard teaching, not from the cited abstracts)."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Typical (standard teaching):** nonhealing ulcer or mass over 3 weeks, often with pain, referred otalgia, bleeding, loose teeth or ill-fitting denture.",
+    "**Red flags:** induration, fixation, tongue tethering or deviation, trismus (masticator space), lip or chin numbness (inferior alveolar nerve), neck mass.",
+    "**Late presentation is the norm:** most patients are diagnosed at advanced stage [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Potentially malignant disorders:** leukoplakia, erythroplakia, lichen planus (1.4%), submucous fibrosis (5.2%) [4].",
+    "**Others (standard teaching):** traumatic ulcer (resolves within 2 weeks of removing the cause), aphthous ulcer, necrotizing sialometaplasia, TB, syphilis, minor salivary gland carcinoma, lymphoma, melanoma."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Biopsy** at the edge of the lesion; examine the whole upper aerodigestive tract for a second primary (standard teaching).",
+    "**Imaging:** contrast CT or MRI of primary and neck (MRI better for tongue DOI and perineural spread, CT for bone); chest CT or PET/CT for advanced disease; orthopantomogram for mandible and dentition (standard practice, not from the cited abstracts).",
+    "**Staging (AJCC 8th) T:** T1 2 cm or less and DOI 5 mm or less; T2 2 cm or less with DOI over 5 mm, or over 2 to 4 cm with DOI 10 mm or less; T3 over 4 cm or DOI over 10 mm [5].",
+    "**T4:** T4a invades cortical bone of mandible or maxilla, maxillary sinus or facial skin (superficial erosion of a tooth socket alone is not T4); T4b masticator space, pterygoid plates, skull base or encased carotid. DOI replaced tumor thickness, and extrinsic tongue muscle invasion no longer defines T4 [5].",
+    "**Note on the 2018 AJCC update (check against the manual):** later printings of the 8th edition move tumors over 4 cm with DOI over 10 mm into T4a and define T3 as over 2 to 4 cm with DOI over 10 mm, or over 4 cm with DOI 10 mm or less.",
+    "**N (AJCC 8th, clinical):** N1 single ipsilateral 3 cm or less, ENE-negative; N2a over 3 to 6 cm; N2b multiple ipsilateral; N2c bilateral or contralateral (all 6 cm or less, ENE-negative); N3a over 6 cm; N3b clinical ENE. Pathologic N adds pN2a for a node 3 cm or less with ENE, and pN3b for larger or multiple nodes with ENE [5].",
+    "**Stage groups:** I T1N0; II T2N0; III T3N0 or T1-3N1; IVA T4a or N2; IVB T4b or N3; IVC M1 [5]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Resectable oral cavity SCC: primary surgery is the standard, with adjuvant therapy by risk [1]. Evidence: level 5 consensus.",
+    "**Step 2.** cN0 T1 to T2: elective neck dissection beats watchful waiting [7][8]; sentinel node biopsy is an alternative where expertise exists [9][10]. Evidence: level 1.",
+    "**Step 3.** Clinically positive neck: therapeutic neck dissection [1]. Evidence: level 5.",
+    "**Step 4.** Positive margins or extranodal extension: postoperative chemoradiation with cisplatin [12]. Evidence: level 2.",
+    "**Step 5.** Other adverse features (pT3 to T4, multiple nodes, perineural or lymphovascular invasion, close margins): postoperative radiotherapy alone [12][1]. Evidence: level 2 to 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Elective vs therapeutic neck dissection (RCT):** 3-year overall survival 80.0% vs 67.5% (HR 0.64), disease-free 69.5% vs 45.9% [7]; Cochrane pooled HR 0.64 for overall survival, moderate certainty [8].",
+    "**Sentinel node-navigated neck surgery:** 3-year survival 87.9% vs 86.6% with elective dissection, noninferior, with better neck function [9]; pooled HR for death 1.18 (not significant), low certainty [10].",
+    "**Margins:** margins under 5 mm double local recurrence (RR 2.09); 4.0 to 4.9 mm behaved like 5 mm or more [11].",
+    "**DOI and the neck:** elective neck dissection removed the survival penalty of DOI up to 10 mm, while tumors over 10 mm did worse despite it [6].",
+    "**Adjuvant chemoradiation:** cisplatin on days 1, 22 and 43 with postoperative radiotherapy helped patients with positive margins or extracapsular spread; two or more nodes alone did not benefit [12].",
+    "**Typical doses (trial practice, not from the cited abstracts):** postoperative radiotherapy 60 to 66 Gy in 2 Gy fractions; cisplatin 100 mg/m² every 3 weeks.",
+    "**Perioperative pembrolizumab:** neoadjuvant and adjuvant pembrolizumab 200 mg every 3 weeks raised 36-month event-free survival to 59.8% from 45.9% (HR 0.66) in CPS 10 or more [13].",
+    "**Reconstruction:** local flaps or free flaps (radial forearm for tongue, fibula for segmental mandibulectomy) (standard practice)."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Tumor board:** head and neck surgery, reconstructive surgery, radiation and medical oncology, pathology, radiology [1].",
+    "**Dental and oral surgery:** extractions before radiotherapy to lower osteoradionecrosis risk (standard practice).",
+    "**Speech and swallowing therapy, nutrition (feeding tube planning), smoking and alcohol cessation, social work** (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic DEPTH** (Otobrain mnemonic, not from the literature): DOI upstages, Elective neck for early tumors, Positive margin or ENE means cisplatin, Tongue skips to level IV, Hunt for a second primary.",
+    "**Pearl:** 44% of early oral cancers changed T stage when restaged with DOI [6].",
+    "**Pearl:** aim for a 5 mm histologic margin; under 4 mm raises local recurrence [11].",
+    "**Pitfall:** treating a nonhealing ulcer with repeated courses of antifungals or antibiotics instead of biopsy.",
+    "**Pitfall:** watching the N0 neck in a T1 to T2 tumor without a sentinel node program [7]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Neoadjuvant immunotherapy** (KEYNOTE-689) is the first new perioperative standard in two decades for resectable disease [13].",
+    "**Sentinel node biopsy** is moving toward a standard option for cT1 to T2 N0 disease [10].",
+    "**Evidence gap:** no RCT compares surgical approaches for the primary tumor; margin cutoffs rest on observational data [8][11]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 62-year-old smoker has a 2.5 cm indurated ulcer of the lateral tongue with 7 mm DOI on MRI (cT2N0). Partial glossectomy with 5 mm margins and ipsilateral levels I to III neck dissection; one node positive without ENE; postoperative radiotherapy [5][7][11]. (Composite case.)",
+    "**Atypical:** a 34-year-old nonsmoking woman has a 1.5 cm tongue ulcer that did not heal after a dental adjustment. Biopsy: SCC, DOI 6 mm (pT2). Sentinel node biopsy is negative; she is followed closely [9][10]. (Composite case.)"
+   ]
+  }
+ ]
+}

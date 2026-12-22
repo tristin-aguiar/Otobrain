@@ -1,0 +1,267 @@
+{
+ "slug": "oral-mucosal-lesions",
+ "name": "Oral mucosal lesions",
+ "subsite": 3,
+ "subspecialty": "Head & neck",
+ "icd10": "K13.70",
+ "board_yield": "high",
+ "definition": "White, red and ulcerative lesions of the oral mucosa, including oral potentially malignant disorders (leukoplakia, erythroplakia, proliferative verrucous leukoplakia, lichen planus), candidiasis and aphthous ulcers.",
+ "refs": [
+  {
+   "key": "warnakulasuriya2021",
+   "pmid": "33128420",
+   "authors": "Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al",
+   "title": "Oral potentially malignant disorders: A consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer",
+   "journal": "Oral Dis",
+   "year": 2021,
+   "design": "WHO Collaborating Centre consensus report",
+   "level": "Guideline",
+   "doi": "10.1111/odi.13704",
+   "key_article": true
+  },
+  {
+   "key": "iocca2020",
+   "pmid": "31803979",
+   "authors": "Iocca O, Sollecito TP, Alawi F, et al",
+   "title": "Potentially malignant disorders of the oral cavity and oral dysplasia: A systematic review and meta-analysis of malignant transformation rate by subtype",
+   "journal": "Head Neck",
+   "year": 2020,
+   "design": "Meta-analysis, 92 studies",
+   "level": "3",
+   "doi": "10.1002/hed.26006",
+   "key_article": true
+  },
+  {
+   "key": "lorenzopouso2022",
+   "pmid": "35488780",
+   "authors": "Lorenzo-Pouso AI, Lafuente-Ibáñez de Mendoza I, Pérez-Sayáns M, et al",
+   "title": "Critical update, systematic review, and meta-analysis of oral erythroplakia as an oral potentially malignant disorder",
+   "journal": "J Oral Pathol Med",
+   "year": 2022,
+   "design": "Meta-analysis, 10 studies (441 patients)",
+   "level": "3",
+   "doi": "10.1111/jop.13304",
+   "key_article": true
+  },
+  {
+   "key": "gonzalezmoles2021",
+   "pmid": "34638327",
+   "authors": "González-Moles MÁ, Warnakulasuriya S, Ramos-García P",
+   "title": "Prognosis Parameters of Oral Carcinomas Developed in Proliferative Verrucous Leukoplakia: A Systematic Review and Meta-Analysis",
+   "journal": "Cancers (Basel)",
+   "year": 2021,
+   "design": "Meta-analysis, 23 studies (505 PVL patients)",
+   "level": "3",
+   "doi": "10.3390/cancers13194843",
+   "key_article": true
+  },
+  {
+   "key": "li2020",
+   "pmid": "31895418",
+   "authors": "Li C, Tang X, Zheng X, et al",
+   "title": "Global Prevalence and Incidence Estimates of Oral Lichen Planus: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Dermatol",
+   "year": 2020,
+   "design": "Meta-analysis, 46 studies",
+   "level": "3",
+   "doi": "10.1001/jamadermatol.2019.3797",
+   "key_article": true
+  },
+  {
+   "key": "walsh2021",
+   "pmid": "34282854",
+   "authors": "Walsh T, Macey R, Kerr AR, et al",
+   "title": "Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2021,
+   "design": "Cochrane diagnostic review, 63 studies",
+   "level": "1",
+   "doi": "10.1002/14651858.CD010276.pub3",
+   "key_article": true
+  },
+  {
+   "key": "lodi2016",
+   "pmid": "27471845",
+   "authors": "Lodi G, Franchini R, Warnakulasuriya S, et al",
+   "title": "Interventions for treating oral leukoplakia to prevent oral cancer",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2016,
+   "design": "Cochrane review, 14 RCTs",
+   "level": "1",
+   "doi": "10.1002/14651858.CD001829.pub4",
+   "key_article": true
+  },
+  {
+   "key": "dong2019",
+   "pmid": "30443884",
+   "authors": "Dong Y, Chen Y, Tao Y, et al",
+   "title": "Malignant transformation of oral leukoplakia treated with carbon dioxide laser: a meta-analysis",
+   "journal": "Lasers Med Sci",
+   "year": 2019,
+   "design": "Meta-analysis of observational studies",
+   "level": "3",
+   "doi": "10.1007/s10103-018-2674-7"
+  },
+  {
+   "key": "lodi2020",
+   "pmid": "32108333",
+   "authors": "Lodi G, Manfredi M, Mercadante V, et al",
+   "title": "Interventions for treating oral lichen planus: corticosteroid therapies",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2020,
+   "design": "Cochrane review, 35 RCTs",
+   "level": "1",
+   "doi": "10.1002/14651858.CD001168.pub3",
+   "key_article": true
+  },
+  {
+   "key": "sankaranarayanan2005",
+   "pmid": "15936419",
+   "authors": "Sankaranarayanan R, Ramadas K, Thomas G, et al",
+   "title": "Effect of screening on oral cancer mortality in Kerala, India: a cluster-randomised controlled trial",
+   "journal": "Lancet",
+   "year": 2005,
+   "design": "Cluster-randomized trial, 191,873 participants",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(05)66658-5",
+   "key_article": true
+  },
+  {
+   "key": "cheung2021",
+   "pmid": "33449824",
+   "authors": "Cheung LC, Ramadas K, Muwonge R, et al",
+   "title": "Risk-Based Selection of Individuals for Oral Cancer Screening",
+   "journal": "J Clin Oncol",
+   "year": 2021,
+   "design": "Reanalysis of cluster-randomized trial",
+   "level": "2",
+   "doi": "10.1200/JCO.20.02855",
+   "key_article": true
+  },
+  {
+   "key": "skucas2023",
+   "pmid": "37436177",
+   "authors": "Skučas K, Balčiūnaitė A, Basevičienė N",
+   "title": "Systemic and topical treatment methods of recurrent aphthous stomatitis: A systematic review",
+   "journal": "Stomatologija",
+   "year": 2023,
+   "design": "Systematic review of 34 RCTs",
+   "level": "2"
+  },
+  {
+   "key": "rai2022",
+   "pmid": "36362833",
+   "authors": "Rai A, Misra SR, Panda S, et al",
+   "title": "Nystatin Effectiveness in Oral Candidiasis Treatment: A Systematic Review & Meta-Analysis of Clinical Trials",
+   "journal": "Life (Basel)",
+   "year": 2022,
+   "design": "Systematic review and meta-analysis of RCTs",
+   "level": "2",
+   "doi": "10.3390/life12111677"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Lichen planus:** pooled prevalence 0.89% in the general population; higher in women (1.55% vs 1.11%) and after age 40 (1.90% vs 0.62%) [5].",
+    "**Transformation risk by lesion:** lichen planus 1.4%, oral lichenoid lesions 3.8%, submucous fibrosis 5.2%, leukoplakia 9.5%, erythroplakia 33.1%, proliferative verrucous leukoplakia (PVL) 49.5% [2].",
+    "**Aphthous ulcers** are the most common oral mucosal disease; **candidiasis** is the most common oral fungal infection (standard teaching)."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Oral potentially malignant disorders (OPMD, WHO 2020):** leukoplakia, erythroplakia, PVL, lichen planus, oral lichenoid lesions, chronic graft-versus-host disease, submucous fibrosis, reverse-smoker palatal lesions, lupus and dyskeratosis congenita [1].",
+    "**Dysplasia drives risk:** moderate or severe dysplasia has 2.4 times the odds of transformation of mild; annual risk 1.7% for mild and 3.57% for severe [2].",
+    "**Lichen planus:** chronic T cell-mediated disease; erosive forms cause pain [9].",
+    "**Aphthous ulcers:** immune-mediated, triggered by trauma, stress, nutritional deficiency (iron, B12, folate), celiac or inflammatory bowel disease, Behçet disease, HIV (standard teaching).",
+    "**Candidiasis:** overgrowth of commensal Candida with dentures, inhaled steroids, antibiotics, diabetes, xerostomia or immunosuppression (standard teaching)."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Leukoplakia:** white patch that cannot be wiped off and is not another defined condition; homogeneous (flat, uniform) or non-homogeneous (speckled, nodular, verrucous) (standard teaching).",
+    "**Erythroplakia:** red velvety patch; 42.8% were already carcinoma at first biopsy [3].",
+    "**PVL:** multifocal, slowly spreading verrucous white plaques, often gingival, in older women [4].",
+    "**Lichen planus:** bilateral lacy white striae (Wickham striae) on buccal mucosa; erosive form with painful erythema; check skin, nails, genitals (standard teaching).",
+    "**Candidiasis:** wipeable white plaques (pseudomembranous), red atrophic patches under dentures, angular cheilitis (standard teaching).",
+    "**Aphthae:** round shallow ulcers with a yellow base and red halo on non-keratinized mucosa; minor (under 1 cm, heal in 1 to 2 weeks), major, herpetiform (standard teaching).",
+    "**Red flags for cancer:** a lesion over 3 weeks, induration, red or speckled areas, fixation, nodes, unexplained numbness."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**White:** frictional keratosis, linea alba, leukoedema, candidiasis, hairy leukoplakia (EBV, HIV), lichen planus, leukoplakia, SCC (standard teaching).",
+    "**Red:** erythroplakia, atrophic candidiasis, erosive lichen planus, geographic tongue, vitamin deficiency (standard teaching).",
+    "**Ulcers:** aphthae, trauma, herpes, pemphigus and pemphigoid, Behçet, drug reaction, TB, syphilis, SCC (standard teaching).",
+    "**Lichenoid lesions:** reactions to dental amalgam or drugs and graft-versus-host disease are now OPMDs [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Biopsy is the reference standard:** no adjunct replaces it; cytology sensitivity 0.90 and specificity 0.94; vital staining 0.86 and 0.68; light-based tools 0.87 and 0.50 [6].",
+    "**Where to biopsy:** the reddest, most nodular or most indurated area; map large or multifocal lesions; direct immunofluorescence for suspected pemphigus or pemphigoid (standard practice).",
+    "**Aphthae:** blood count, iron studies, B12, folate, celiac serology if severe or new in adulthood (standard practice).",
+    "**Candidiasis:** usually clinical; smear or culture if refractory; check glucose and HIV when no cause is obvious (standard practice)."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Remove irritants and treat candidiasis, then re-examine in 2 to 3 weeks; biopsy anything persistent [6]. Evidence: level 1 (diagnostic).",
+    "**Step 2.** Leukoplakia: biopsy, stop tobacco and alcohol, and excise if dysplastic or non-homogeneous [2][7]. Evidence: level 3.",
+    "**Step 3.** Erythroplakia: biopsy and excise; treat as high risk [3]. Evidence: level 3.",
+    "**Step 4.** Lichen planus: topical corticosteroids for symptoms; follow up for transformation [9][2]. Evidence: level 1 to 3.",
+    "**Step 5.** PVL: close lifelong surveillance with repeated biopsies [4]. Evidence: level 3."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Leukoplakia:** no treatment has been shown to prevent cancer; vitamin A and beta carotene may heal lesions but relapse is common; surgery has never been tested against no treatment [7].",
+    "**CO2 laser:** transformation after laser was 4.50%, similar to untreated series, so surveillance continues after treatment [8].",
+    "**Lichen planus:** topical corticosteroids in adhesive base may resolve pain more than placebo (RR 1.91, low certainty); tacrolimus may be more effective for pain (very low certainty) [9].",
+    "**Typical regimens (standard practice, not from the cited abstracts):** clobetasol 0.05% gel 2 to 3 times daily for lichen planus or major aphthae; dexamethasone 0.5 mg/5 mL swish and spit; nystatin suspension 100,000 units/mL, 5 mL four times daily, or clotrimazole troches 10 mg five times daily for 14 days; fluconazole 100 to 200 mg daily for 7 to 14 days for moderate disease.",
+    "**Candidiasis:** nystatin was as effective as photodynamic therapy for denture stomatitis [13].",
+    "**Aphthae:** topical agents speed healing and ease pain but rarely reduce recurrence; consider systemic therapy for continuous disease [12]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Oral medicine and oral pathology** for OPMD surveillance [1].",
+    "**Dermatology** (skin or genital lichen planus, pemphigus), **gastroenterology** (celiac, IBD), **rheumatology** (Behçet), **dentistry** (dentures, amalgam) (standard practice).",
+    "**Tobacco and alcohol cessation** for every OPMD patient [7]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic RED WHITE** (Otobrain mnemonic, not from the literature): Red is worse than white, Erythroplakia is often already cancer, Dysplasia grade drives risk; Wipe off means candida, Habits must stop, Inspect at 2 to 3 weeks, Take a biopsy, Ever after surveillance.",
+    "**Pearl:** erythroplakia carries the highest risk among single lesions (33.1%), PVL the highest overall (49.5%) [2].",
+    "**Pearl:** screening by visual inspection cut oral cancer deaths in tobacco or alcohol users (rate ratio 0.66) [10].",
+    "**Pitfall:** trusting a brush cytology or light-based test instead of a biopsy [6].",
+    "**Pitfall:** discharging a patient after laser removal of leukoplakia [8]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Risk-based screening:** limiting screening to tobacco or alcohol users kept most of the 27% mortality reduction while halving the number needed to screen (1,029 vs 2,043) [11].",
+    "**New OPMDs:** oral lichenoid lesions and chronic graft-versus-host disease added in 2020 [1].",
+    "**Evidence gap:** no RCT shows that excising leukoplakia prevents cancer [7]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 64-year-old smoker has a 2 cm white plaque on the lateral tongue that does not wipe off. Biopsy: moderate dysplasia. Smoking cessation, excision, and surveillance every 3 to 6 months [2][7]. (Composite case.)",
+    "**Atypical:** a 70-year-old nonsmoking woman has slowly spreading verrucous white plaques on the gingiva over 8 years despite repeated excisions. Diagnosis: PVL; lifelong surveillance because of about 50% transformation [4][2]. (Composite case.)"
+   ]
+  }
+ ]
+}

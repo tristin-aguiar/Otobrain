@@ -1,0 +1,228 @@
+{
+ "slug": "otosclerosis",
+ "name": "Otosclerosis",
+ "subspecialty": "Otology",
+ "icd10": "H80.90",
+ "board_yield": "high",
+ "definition": "Abnormal remodeling of otic capsule bone that fixes the stapes footplate, causing progressive conductive (later mixed) hearing loss with a normal eardrum.",
+ "refs": [
+  {
+   "key": "sp_stapes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK562205/",
+   "authors": "Toscano ML, Matz O, Hohman MH, et al",
+   "title": "Stapes Surgery for Otosclerosis",
+   "journal": "StatPearls",
+   "year": 2025,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "chau2026",
+   "pmid": "41696966",
+   "doi": "10.1002/ohn.70161",
+   "authors": "Chau IJ, McCray LR, Nguyen SA, et al",
+   "title": "Interventions for the Diagnosis and Management of Otosclerosis: An Umbrella Review",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2026,
+   "design": "Umbrella review, 11 systematic reviews (6,235 patients)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "wegner2016",
+   "pmid": "26649602",
+   "doi": "10.1097/MAO.0000000000000924",
+   "authors": "Wegner I, van Waes AM, Bittermann AJ, et al",
+   "title": "A Systematic Review of the Diagnostic Value of CT Imaging in Diagnosing Otosclerosis",
+   "journal": "Otol Neurotol",
+   "year": 2016,
+   "design": "Diagnostic systematic review, 7 studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "albazee2025",
+   "pmid": "39749405",
+   "doi": "10.1002/ohn.1109",
+   "authors": "Albazee E, Alajmi H, Aldoukhi A, et al",
+   "title": "Endoscopic Versus Microscopic Stapedotomy: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "Meta-analysis, 11 RCTs (515 patients)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "jamileh2025",
+   "pmid": "40403711",
+   "doi": "10.1159/000546504",
+   "authors": "Jamileh E, Akhtar Z, Gire N, et al",
+   "title": "Comparing CO2 Laser and Microdrill in Primary Stapedotomy: A Systematic Review and Meta-Analysis of Post-Operative Hearing Outcomes and Complications",
+   "journal": "ORL J Otorhinolaryngol Relat Spec",
+   "year": 2025,
+   "design": "Meta-analysis, 4 studies (1,540 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "patel2022",
+   "pmid": "35213475",
+   "doi": "10.1097/MAO.0000000000003510",
+   "authors": "Patel S, Walters B, Eastwood M, et al",
+   "title": "A Systematic Review of the Effectiveness of Bisphosphonates for Otosclerosis",
+   "journal": "Otol Neurotol",
+   "year": 2022,
+   "design": "Systematic review, 3 studies (2 RCTs)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "gogoulos2023",
+   "pmid": "36923175",
+   "doi": "10.7759/cureus.34850",
+   "authors": "Gogoulos PP, Sideris G, Nikolopoulos T, et al",
+   "title": "Conservative Otosclerosis Treatment With Sodium Fluoride and Other Modern Formulations: A Systematic Review",
+   "journal": "Cureus",
+   "year": 2023,
+   "design": "Systematic review",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "kondo2023",
+   "pmid": "36082830",
+   "doi": "10.1002/lary.30386",
+   "authors": "Kondo M, Vasan K, Jufas NE, et al",
+   "title": "Cochlear Implantation in Far Advanced Otosclerosis: A Systematic Review and Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2023,
+   "design": "Meta-analysis, 27 studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "capobianco2025",
+   "pmid": "40534438",
+   "doi": "10.14639/0392-100X-suppl.1_3-45-2025-A1334",
+   "authors": "Capobianco S, Lazzerini F, Bruschini L, et al",
+   "title": "Exploring the genetic landscape of otosclerosis: current understanding and future perspectives",
+   "journal": "Acta Otorhinolaryngol Ital",
+   "year": 2025,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "penido2018",
+   "pmid": "29502728",
+   "doi": "10.1016/j.otc.2017.11.006",
+   "authors": "de Oliveira Penido N, de Oliveira Vicente A",
+   "title": "Medical Management of Otosclerosis",
+   "journal": "Otolaryngol Clin North Am",
+   "year": 2018,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Prevalence:** histologic foci in up to 12% of White people, but only 0.3% to 0.4% develop symptoms; the most common cause of acquired conductive loss from stapes fixation [1].",
+    "**Sex and hormones:** female to male 1.5:1 to 2:1; pregnancy may speed progression [1].",
+    "**Inheritance:** autosomal dominant with incomplete penetrance; 9 loci (OTSC1 to OTSC8 and COL1A1) [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Genetic:** multifactorial; GWAS point to RELN, and sequencing to SERPINF1, ACAN and MEPE, genes of bone remodeling and matrix [9].",
+    "**Cellular and tissue:** compact otic capsule bone is resorbed and replaced by spongy bone (otospongiosis, active phase) that later scleroses [1][10].",
+    "**Organ:** disease starts at the fissula ante fenestram and fixes the stapes footplate (conductive loss); cochlear foci add sensorineural loss (mixed or far advanced disease) [1][8]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** slow, progressive, often bilateral conductive loss; family history; hears better in noise (paracusis of Willis); trouble hearing while chewing [1].",
+    "**Exam:** normal drum; Schwartze sign (red promontory blush) in about 10%; Rinne negative at 512 Hz [1].",
+    "**Audiogram:** air-bone gap with a Carhart notch at 2 kHz in bone conduction; type As tympanogram; absent stapedial reflexes [1].",
+    "**Red flags:** vertigo or a conductive gap with intact reflexes or autophony suggests another diagnosis (superior canal dehiscence) [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Superior semicircular canal dehiscence and enlarged vestibular aqueduct:** inner ear \"third window\" gaps; exclude before surgery [1].",
+    "**Ossicular discontinuity or fixation (malleus, incus), tympanosclerosis:** found at surgery or on CT [1].",
+    "**Congenital stapes fixation:** risk of perilymph gusher [1].",
+    "**Otitis media with effusion:** flat tympanogram, abnormal drum [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Audiometry:** air and bone conduction, speech scores, stapedial reflexes and tympanometry [1].",
+    "**Tuning forks:** 512 Hz Rinne negative at a gap of about 20 to 30 dB; negative at 1,024 Hz means a larger gap [1].",
+    "**CT temporal bone:** sensitivity 60% to 95%; adds little when the clinical picture is typical; use it for atypical cases, revision or suspected dehiscence [3][2]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm conductive loss with a normal drum and exclude third window disease [1]. Evidence: level 5.",
+    "**Step 2.** Offer hearing aid or surgery; surgery is considered at an air-bone gap of 20 to 30 dB or more [1]. Evidence: level 5 (no RCT compares them).",
+    "**Step 3.** Stapedotomy (small fenestra) is most common; operate first on the ear the patient feels is worse, never the only hearing ear [1]. Evidence: level 2 to 5.",
+    "**Step 4.** Progressive sensorineural loss from active disease: consider fluoride or bisphosphonates (evidence weak) [6][7]. Evidence: level 2 to 3.",
+    "**Step 5.** Far advanced disease: cochlear implant [8]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Stapes surgery results:** air-bone gap closure in 90% of primary and 70% of revision cases; sensorineural loss in 1.8% of primary and 4% of revision stapedectomies (Shea series) [1].",
+    "**Stapedectomy vs stapedotomy:** no clear difference in gap closure; surgeon experience matters most [1].",
+    "**Endoscopic vs microscopic:** same hearing gain; less dysgeusia (RR 0.33), less chorda manipulation and pain [4].",
+    "**Laser vs microdrill:** similar hearing and sensorineural loss; more vertigo with the microdrill (OR 2.54) [5].",
+    "**Contraindications:** only hearing ear, active infection, Ménière disease, occupations needing intact balance (commercial aviation) [1].",
+    "**Bisphosphonates:** insufficient evidence for routine use; may stabilize progressive sensorineural loss [6]. Sodium fluoride for at least 6 months may stabilize thresholds [7]; no standard dose is established (evidence gap) [2].",
+    "**Cochlear implant (far advanced):** speech gains, but facial nerve stimulation in 18% and partial insertion in 10% [8].",
+    "**Hearing aids:** a valid alternative at any stage [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otology:** stapes surgery by an experienced surgeon [1].",
+    "**Audiology:** testing, hearing aids, implant candidacy [1][8].",
+    "**Genetics counseling:** family history [9]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic STAPES** (Otobrain mnemonic, not from the literature): Schwartze sign, Two kHz Carhart notch, As tympanogram, Paracusis of Willis, Exclude dehiscence, Stapedotomy or aid.",
+    "**Pearl:** the Carhart notch reflects lost ossicular resonance, not true sensorineural loss [1].",
+    "**Pearl:** a conductive gap with present stapedial reflexes is not otosclerosis until proven otherwise [1].",
+    "**Pitfall:** operating on the only hearing ear [1].",
+    "**Pitfall:** ordering CT to \"confirm\" typical otosclerosis; a negative scan does not exclude it [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Endoscopic stapedotomy:** RCT evidence of less taste disturbance and pain [4].",
+    "**Genetics:** candidate genes SERPINF1, ACAN and MEPE [9].",
+    "**Umbrella review (2026):** medical therapy and specific prosthesis or laser choices remain equivocal [2].",
+    "**Evidence gap:** no RCT compares surgery with hearing aids, and drug trials are small and short [2][6]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 32-year-old woman notices hearing worse after pregnancy; her mother wore aids. Drums are normal, Rinne is negative at 512 Hz, the audiogram shows a 30 dB gap with a Carhart notch and absent reflexes. She chooses stapedotomy [1]. (Composite case.)",
+    "**Atypical:** a 60-year-old with long-standing bilateral otosclerosis now has profound mixed loss and no benefit from aids. CT shows cochlear foci; he gets a cochlear implant and is warned about facial nerve stimulation [8]. (Composite case.)"
+   ]
+  }
+ ]
+}

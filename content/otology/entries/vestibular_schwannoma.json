@@ -1,0 +1,264 @@
+{
+ "slug": "vestibular-schwannoma",
+ "name": "Vestibular schwannoma",
+ "subspecialty": "Otology",
+ "icd10": "D33.3",
+ "board_yield": "high",
+ "definition": "Benign Schwann cell tumor of the vestibular nerve in the internal auditory canal or cerebellopontine angle, presenting with asymmetric hearing loss, tinnitus and imbalance.",
+ "refs": [
+  {
+   "key": "carlson2021",
+   "pmid": "33826821",
+   "doi": "10.1056/NEJMra2020394",
+   "authors": "Carlson ML, Link MJ",
+   "title": "Vestibular Schwannomas",
+   "journal": "N Engl J Med",
+   "year": 2021,
+   "design": "Narrative review",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "goldbrunner2020",
+   "pmid": "31504802",
+   "doi": "10.1093/neuonc/noz153",
+   "authors": "Goldbrunner R, Weller M, Regis J, et al",
+   "title": "EANO guideline on the diagnosis and treatment of vestibular schwannoma",
+   "journal": "Neuro Oncol",
+   "year": 2020,
+   "design": "EANO clinical guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "marinelli2018",
+   "pmid": "29712512",
+   "doi": "10.1177/0194599818770629",
+   "authors": "Marinelli JP, Lohse CM, Carlson ML",
+   "title": "Incidence of Vestibular Schwannoma over the Past Half-Century: A Population-Based Study of Olmsted County, Minnesota",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "Population-based cohort, 153 cases",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "marinelli2019",
+   "pmid": "30688755",
+   "doi": "10.1097/MAO.0000000000002110",
+   "authors": "Marinelli JP, Grossardt BR, Lohse CM, et al",
+   "title": "Prevalence of Sporadic Vestibular Schwannoma: Reconciling Temporal Bone, Radiologic, and Population-based Studies",
+   "journal": "Otol Neurotol",
+   "year": 2019,
+   "design": "Population-based prevalence study",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "marinelli2020",
+   "pmid": "32150020",
+   "doi": "10.1097/MAO.0000000000002626",
+   "authors": "Marinelli JP, Lohse CM, Grossardt BR, et al",
+   "title": "Rising Incidence of Sporadic Vestibular Schwannoma: True Biological Shift Versus Simply Greater Detection",
+   "journal": "Otol Neurotol",
+   "year": 2020,
+   "design": "Population-based cohort",
+   "level": "3"
+  },
+  {
+   "key": "marinelli2021",
+   "pmid": "34121081",
+   "doi": "10.1097/MAO.0000000000003224",
+   "authors": "Marinelli JP, Carlson ML, Hunter JB, et al",
+   "title": "Natural History of Growing Sporadic Vestibular Schwannomas During Observation: An International Multi-Institutional Study",
+   "journal": "Otol Neurotol",
+   "year": 2021,
+   "design": "Multicenter cohort, 592 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "strickland2026",
+   "pmid": "40470968",
+   "doi": "10.1227/neu.0000000000003426",
+   "authors": "Strickland BA, Honaker JA, Olson JJ",
+   "title": "Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for the Role of Audiologic Screening in the Diagnosis and Management of Patients With Vestibular Schwannomas",
+   "journal": "Neurosurgery",
+   "year": 2026,
+   "design": "CNS evidence-based guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "koors2013",
+   "pmid": "23332407",
+   "doi": "10.1016/j.amjoto.2012.11.011",
+   "authors": "Koors PD, Thacker LR, Coelho DH",
+   "title": "ABR in the diagnosis of vestibular schwannomas: a meta-analysis",
+   "journal": "Am J Otolaryngol",
+   "year": 2013,
+   "design": "Diagnostic meta-analysis, 43 studies (3,314 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "germano2026",
+   "pmid": "40470956",
+   "doi": "10.1227/neu.0000000000003416",
+   "authors": "Germano IM, Green S, Lehrer EJ, et al",
+   "title": "Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Role of Radiosurgery (Stereotactic Radiosurgery) and Radiation Therapy in the Management of Patients With Vestibular Schwannomas: Updates",
+   "journal": "Neurosurgery",
+   "year": 2026,
+   "design": "CNS evidence-based guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "vangompel2026",
+   "pmid": "40470965",
+   "doi": "10.1227/neu.0000000000003473",
+   "authors": "Van Gompel JJ, Carlstrom LP, Hadjipanayis CG, et al",
+   "title": "Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical Resection for the Treatment of Patients With Vestibular Schwannomas: Update",
+   "journal": "Neurosurgery",
+   "year": 2026,
+   "design": "CNS evidence-based guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "daloiso2024",
+   "pmid": "39045727",
+   "doi": "10.1002/ohn.910",
+   "authors": "Daloiso A, Cazzador D, Concheri S, et al",
+   "title": "Long-Term Hearing Outcome For Vestibular Schwannomas After Microsurgery And Radiotherapy: A Systematic Review and Meta-Analysis",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2024,
+   "design": "Meta-analysis, 9 studies (356 patients)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "zhang2026",
+   "pmid": "42660352",
+   "doi": "10.1016/j.wneu.2026.125276",
+   "authors": "Zhang H, Sun C, Gao S, et al",
+   "title": "Asymmetric Hearing Loss as a Population Screening Signal for Vestibular Schwannoma: A Number-Needed-To-Scan Analysis Using NHANES and SEER",
+   "journal": "World Neurosurg",
+   "year": 2026,
+   "design": "Population modeling study (NHANES, SEER)",
+   "level": "3"
+  },
+  {
+   "key": "khoshsirat2026",
+   "pmid": "42837724",
+   "doi": "10.1016/j.biopha.2026.119975",
+   "authors": "Khoshsirat S, Naderi N, Karimi F, et al",
+   "title": "Mechanism-targeted therapies for vestibular schwannoma: Emerging molecular pathways and translational horizons",
+   "journal": "Biomed Pharmacother",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Incidence:** rose from 1.5 to 4.2 per 100,000 person-years over 50 years in Olmsted County; 18.3 per 100,000 at age 70 or older; median age at diagnosis 62; almost 1 in 4 found incidentally [3].",
+    "**Prevalence:** about 1 in 2,000 adults and 1 in 500 people aged 70 or older [4].",
+    "**National data:** age-adjusted incidence 1.4 to 1.8 per 100,000 person-years (SEER) [12].",
+    "**NF2-related schwannomatosis:** bilateral tumors in younger patients; most tumors are sporadic and unilateral [1][2]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** loss of NF2 and its protein merlin deregulates ErbB, PI3K-Akt-mTOR, MAPK and Hippo-YAP signaling, driving Schwann cell growth [13].",
+    "**Tissue:** benign Schwann cell tumor of the vestibular nerve, usually starting in the internal auditory canal [1].",
+    "**Organ:** growth compresses the cochlear nerve and its blood supply (hearing loss), then the facial and trigeminal nerves, cerebellum and brainstem, and can block CSF flow (hydrocephalus) [1].",
+    "**Growth:** variable; after first growth on observation, growth-free rates at 5 years were 32% (intracanalicular) and 22% (cerebellopontine angle), so many tumors stop growing [6]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Common:** asymmetric or unilateral sensorineural hearing loss with poor word recognition, unilateral tinnitus, imbalance [1].",
+    "**Other:** sudden hearing loss; facial numbness or weakness, headache with larger tumors [1][7].",
+    "**Red flags:** headache, nausea, gait ataxia or papilledema (brainstem compression, hydrocephalus) [1][2]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Meningioma, facial schwannoma, epidermoid** of the cerebellopontine angle [1].",
+    "**Ménière disease and idiopathic sudden hearing loss:** most patients with asymmetric loss have no structural lesion [7].",
+    "**NF2-related schwannomatosis:** bilateral tumors, young age [2]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**MRI with gadolinium (or high-resolution T2):** the diagnostic standard; histology is not always needed [2].",
+    "**Yield of MRI:** a vestibular schwannoma is found in 1.68% of scans for sensorineural loss, 1.56% for unilateral tinnitus and 3.66% for sudden hearing loss [7].",
+    "**ABR:** pooled sensitivity 93.4% and specificity 82%; only 85.8% for tumors under 1 cm, so it is a fallback when MRI is unavailable [8].",
+    "**Audiometry:** pure-tone thresholds and word recognition to define serviceable hearing [1].",
+    "**Population screening:** about 1,260 MRIs per tumor even in the best age group; screen only symptomatic patients [12]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Asymmetric loss, unilateral tinnitus or sudden loss: MRI internal auditory canals [7]. Evidence: guideline.",
+    "**Step 2.** Small tumor: observation with serial MRI vs radiosurgery [2]. Evidence: guideline, level 3.",
+    "**Step 3.** Growth on observation: treat or keep watching; growth does not always continue [6]. Evidence: level 3.",
+    "**Step 4.** Large tumor with brainstem compression: surgical decompression, then radiosurgery or radiotherapy for residual tumor [2]. Evidence: guideline.",
+    "**Step 5.** NF2-related disease with progressive tumors: consider bevacizumab [2]. Evidence: guideline."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Observation (wait and scan):** reasonable for small tumors; radiosurgery is not superior to observation for hearing preservation in tumors under 2 cm [9].",
+    "**Stereotactic radiosurgery:** single fraction preferred over hypofractionated (fewer cranial nerve problems); limit cochlear dose; no increase in secondary cancer [9].",
+    "**Microsurgery:** translabyrinthine (no hearing), retrosigmoid or middle fossa (hearing preservation) approaches; hearing preservation surgery may be considered with good hearing [10][1].",
+    "**Long-term hearing:** serviceable hearing at 10 years in 18.1% after radiosurgery vs 74.5% after hearing preservation microsurgery (selected patients) [11].",
+    "**Surgery after radiosurgery:** more subtotal resections and worse facial function [10].",
+    "**Drugs:** only bevacizumab in NF2-related disease [2][13]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Neurotology and neurosurgery:** joint skull base team [2].",
+    "**Radiation oncology:** radiosurgery planning [9].",
+    "**Audiology:** CROS aids, bone conduction devices or cochlear implants; **genetics** for NF2-related disease [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic ACOUSTIC** (Otobrain mnemonic, not from the literature): Asymmetric loss, Can't understand words, One-sided tinnitus, Unsteady, Scan with MRI, Try watching small ones, Irradiate or operate when growing, Check for NF2 if bilateral.",
+    "**Pearl:** word recognition worse than the pure-tone loss suggests a retrocochlear lesion [1].",
+    "**Pearl:** one growth episode does not mean steady growth; many tumors pause [6].",
+    "**Pitfall:** relying on ABR to exclude small tumors [8].",
+    "**Pitfall:** promising hearing preservation with radiosurgery; serviceable hearing often declines over a decade [11]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Rising incidence:** incidental tumors kept increasing while head MRI use plateaued, so greater detection may not be the only cause [5].",
+    "**CNS guideline updates (2026):** radiosurgery dose and fractionation and the low MRI yield in audiologic screening [9][7].",
+    "**Targeted therapy:** ErbB, mTOR and RNA-based agents are early-stage; bevacizumab responses vary [13].",
+    "**Evidence gap:** almost all comparisons are observational with selection bias; no completed RCT compares observation, radiosurgery and surgery [2][11]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 61-year-old has 2 years of right-sided hearing loss with poor word recognition and right tinnitus. MRI shows an 8 mm intracanalicular tumor. He chooses observation with MRI at 6 months, then yearly [1][2]. (Composite case.)",
+    "**Atypical:** a 22-year-old with a juvenile cataract has bilateral tinnitus and hearing loss; MRI shows bilateral vestibular schwannomas and a meningioma. She is referred for NF2 genetic testing and bevacizumab is discussed [2][13]. (Composite case.)"
+   ]
+  }
+ ]
+}

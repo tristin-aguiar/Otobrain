@@ -1,0 +1,276 @@
+{
+ "slug": "benign-salivary-gland-neoplasms",
+ "name": "Benign neoplasms of the salivary glands",
+ "subsite": 7,
+ "subspecialty": "Head & neck",
+ "icd10": "D11.0",
+ "board_yield": "high",
+ "definition": "Benign epithelial tumors of the major and minor salivary glands, led by pleomorphic adenoma and Warthin tumor, managed by accurate needle diagnosis and complete excision or, for selected Warthin tumors, observation.",
+ "refs": [
+  {
+   "key": "rourk2025",
+   "pmid": "40323181",
+   "authors": "Rourk KS, Daher GS, Schwartz JR, et al",
+   "title": "Tracking Pleomorphic Adenoma Incidence Trends Over 47 Years: A Population-Based Study",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2025,
+   "design": "Population-based cohort, 251 patients",
+   "level": "3",
+   "doi": "10.1002/ohn.1292",
+   "key_article": true
+  },
+  {
+   "key": "skalova2022",
+   "pmid": "35312980",
+   "authors": "Skálová A, Hyrcza MD, Leivo I",
+   "title": "Update from the 5th Edition of the World Health Organization Classification of Head and Neck Tumors: Salivary Glands",
+   "journal": "Head Neck Pathol",
+   "year": 2022,
+   "design": "WHO 5th edition classification summary",
+   "level": "5",
+   "doi": "10.1007/s12105-022-01420-1",
+   "key_article": true
+  },
+  {
+   "key": "hellquist2019",
+   "pmid": "31209701",
+   "authors": "Hellquist H, Paiva-Correia A, Vander Poorten V, et al",
+   "title": "Analysis of the Clinical Relevance of Histological Classification of Benign Epithelial Salivary Gland Tumours",
+   "journal": "Adv Ther",
+   "year": 2019,
+   "design": "Systematic literature review",
+   "level": "4",
+   "doi": "10.1007/s12325-019-01007-3",
+   "key_article": true
+  },
+  {
+   "key": "schmidt2011",
+   "pmid": "21685031",
+   "authors": "Schmidt RL, Hall BJ, Wilson AR, et al",
+   "title": "A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions",
+   "journal": "Am J Clin Pathol",
+   "year": 2011,
+   "design": "Diagnostic meta-analysis, 71 studies",
+   "level": "2",
+   "doi": "10.1309/AJCPOIE0CZNAT6SQ"
+  },
+  {
+   "key": "wang2022",
+   "pmid": "35637572",
+   "authors": "Wang Z, Zhao H, Guo H, et al",
+   "title": "Application of the Milan System for Reporting Salivary Gland Cytopathology: A systematic review and meta-analysis",
+   "journal": "Cancer Cytopathol",
+   "year": 2022,
+   "design": "Diagnostic meta-analysis, 35 studies (10,706 FNAs)",
+   "level": "2",
+   "doi": "10.1002/cncy.22604",
+   "key_article": true
+  },
+  {
+   "key": "kassem2026",
+   "pmid": "41264980",
+   "authors": "Kassem K, Safia A, Elhadi UA, et al",
+   "title": "Fine-needle aspiration or core needle biopsy? A meta-analysis of diagnostic accuracy and procedural outcomes in salivary gland tumors",
+   "journal": "Eur J Radiol",
+   "year": 2026,
+   "design": "Diagnostic meta-analysis, 15 studies (3,669 patients)",
+   "level": "2",
+   "doi": "10.1016/j.ejrad.2025.112532",
+   "key_article": true
+  },
+  {
+   "key": "albergotti2012",
+   "pmid": "22753318",
+   "authors": "Albergotti WG, Nguyen SA, Zenk J, et al",
+   "title": "Extracapsular dissection for benign parotid tumors: a meta-analysis",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Meta-analysis, 9 studies (1,882 patients)",
+   "level": "3",
+   "doi": "10.1002/lary.23396",
+   "key_article": true
+  },
+  {
+   "key": "kostares2026",
+   "pmid": "43082324",
+   "authors": "Kostares E, Kostares M, Kostare G, et al",
+   "title": "Extracapsular Dissection Versus Superficial or Partial Superficial Parotidectomy for Pleomorphic Adenoma of the Parotid Gland: A Systematic Review and Meta-Analysis",
+   "journal": "Clin Pract",
+   "year": 2026,
+   "design": "Meta-analysis, 15 studies (2,392 patients)",
+   "level": "3",
+   "doi": "10.3390/clinpract16110208",
+   "key_article": true
+  },
+  {
+   "key": "salzano2025",
+   "pmid": "40843726",
+   "authors": "Salzano G, Scocca V, Troise S, et al",
+   "title": "Pleomorphic Adenoma: Extracapsular Dissection vs. Superficial Parotidectomy-An Updated Systematic Review and Meta-Analysis",
+   "journal": "Med Sci (Basel)",
+   "year": 2025,
+   "design": "Meta-analysis, 21 studies (2,507 patients)",
+   "level": "3",
+   "doi": "10.3390/medsci13030104"
+  },
+  {
+   "key": "vasudevan2026",
+   "pmid": "43113383",
+   "authors": "Vasudevan SS, Gutiérrez Pérez ML, Mackay R, et al",
+   "title": "Malignant Transformation Rates in Primary and Recurrent Salivary Gland Pleomorphic Adenoma and Associated Risk Factors: A Systematic Review and Meta-Analysis",
+   "journal": "Head Neck",
+   "year": 2026,
+   "design": "Meta-analysis, 14 studies (11,787 patients)",
+   "level": "3",
+   "doi": "10.1002/hed.70570",
+   "key_article": true
+  },
+  {
+   "key": "knight2015",
+   "pmid": "25958295",
+   "authors": "Knight J, Ratnasingham K",
+   "title": "Metastasising pleomorphic adenoma: Systematic review",
+   "journal": "Int J Surg",
+   "year": 2015,
+   "design": "Systematic review of 81 cases",
+   "level": "4",
+   "doi": "10.1016/j.ijsu.2015.04.084"
+  },
+  {
+   "key": "bradley2018",
+   "pmid": "29278551",
+   "authors": "Bradley PJ",
+   "title": "The recurrent pleomorphic adenoma conundrum",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2018,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1097/MOO.0000000000000435",
+   "key_article": true
+  },
+  {
+   "key": "nishimura2024",
+   "pmid": "35393868",
+   "authors": "Nishimura H, Kawata R, Kinoshita I, et al",
+   "title": "Management for Warthin Tumor of the Parotid Gland: Surgery or Observation. A 21-Year Retrospective Study of 387 Cases",
+   "journal": "Ear Nose Throat J",
+   "year": 2024,
+   "design": "Retrospective cohort, 387 Warthin tumors",
+   "level": "4",
+   "doi": "10.1177/01455613221080927",
+   "key_article": true
+  },
+  {
+   "key": "mashrah2018",
+   "pmid": "30339679",
+   "authors": "Mashrah MA, Al-Dhohrah TA, Al-Zubeiry FA, et al",
+   "title": "Antegrade versus retrograde facial nerve dissection in benign parotid surgery: Is there a difference in postoperative outcomes? A meta-analysis",
+   "journal": "PLoS One",
+   "year": 2018,
+   "design": "Meta-analysis, 10 studies (570 patients)",
+   "level": "3",
+   "doi": "10.1371/journal.pone.0206028"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Pleomorphic adenoma (PA):** age- and sex-adjusted incidence 4.79 per 100,000 person-years, rising from 2.50 (1976 to 1979) to 5.73 (2020 to 2022); median age 50, slight female excess (1.24:1) [1].",
+    "**Incidental finding:** more PAs are now found on imaging done for other reasons [1].",
+    "**Warthin tumor:** the second most common benign parotid tumor; in one series of 1,167 benign parotid tumors, 387 were Warthin and 668 were PA [13].",
+    "**Other types (WHO 2022):** basal cell adenoma, myoepithelioma, oncocytoma, canalicular adenoma, and the new entities sclerosing polycystic adenoma, keratocystoma, intercalated duct adenoma and striated duct adenoma [2]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** PA typically carries PLAG1 or HMGA2 gene rearrangements (stated from WHO pathology teaching; not in the cited abstracts).",
+    "**Tissue:** PA mixes epithelial, myoepithelial and chondromyxoid stroma behind an incomplete capsule; satellite nodules and capsule rupture explain recurrence [12].",
+    "**Recurrence biology:** no biomarker separates PA from recurrent PA, so recurrence is thought to be largely surgical (spillage, enucleation) [12][3].",
+    "**Malignant potential by type:** PA carries a real risk of transformation; basal cell adenoma and Warthin tumor rarely transform; the others virtually never do [3].",
+    "**Metastasizing PA:** histologically benign PA can metastasize (bone 37%, lung 34%, neck nodes 20%), a mean 14.9 years after the primary, usually after local recurrences (72.8%) [11]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Typical:** a slow-growing, painless, mobile parotid mass, often in the tail; Warthin tumors may be bilateral or multiple in older smokers [13].",
+    "**Red flags for malignancy:** rapid growth, pain, facial nerve weakness, skin fixation or neck nodes; a long-standing PA that suddenly grows suggests carcinoma ex PA [10][12].",
+    "**Recurrent PA:** often multinodular and scattered in the surgical bed [12]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Malignant salivary tumors:** mucoepidermoid, adenoid cystic, acinic cell and secretory carcinoma; cytology and core biopsy help separate them [5][6].",
+    "**Carcinoma ex PA:** present at first surgery in 4.1% of PAs [10].",
+    "**Others (not from the cited sources):** intraparotid lymph node or metastatic skin cancer, lymphoma, first branchial cleft cyst, lymphoepithelial cyst (HIV), lipoma, hemangioma in infants, and masseter hypertrophy."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Ultrasound** is the first test for a parotid lump and guides needle sampling; MRI defines deep lobe extension and surgical planning (standard practice; not from the cited abstracts).",
+    "**FNA:** accuracy is higher for neoplasia (summary AUC 0.99) than for malignancy (0.96), with wide variation between centers [4].",
+    "**Milan System risk of malignancy:** nondiagnostic 11.4%, nonneoplastic 10.9%, atypia 30.5%, benign neoplasm 2.8%, neoplasm of uncertain malignant potential (SUMP) 37.7%, suspicious 83.8%, malignant 97.7% [5].",
+    "**Core needle biopsy:** sensitivity about 99% vs 68% for FNA with similar specificity, fewer nondiagnostic and repeat procedures, rare hematoma [6].",
+    "**Warthin tumor:** FNA plus technetium-99m pertechnetate scintigraphy (positive in 75.4%) and clinical findings identify most cases [13]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Parotid mass: ultrasound with FNA or core biopsy [5][6]. Evidence: level 2.",
+    "**Step 2.** Milan benign neoplasm (PA): excise, because of recurrence and transformation risk [3][10]. Evidence: level 3 to 4.",
+    "**Step 3.** Small, mobile, superficial PA: extracapsular dissection or partial superficial parotidectomy [9][8]. Evidence: level 3.",
+    "**Step 4.** Confident Warthin diagnosis in an older or high-risk patient: observation is reasonable [13]. Evidence: level 4.",
+    "**Step 5.** SUMP, atypia or red flags: treat as possible malignancy (see malignant salivary neoplasms) [5]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Extracapsular dissection vs superficial parotidectomy:** no difference in recurrence (OR 0.56); transient facial weakness 8.0% vs 20.4%; Frey syndrome 4.5% vs 26.1%; no difference in permanent palsy [7].",
+    "**Updated meta-analysis:** recurrence 40 of 1,363 after extracapsular dissection vs 43 of 1,029 after superficial or partial superficial parotidectomy (OR 0.80, not significant); equivalence is not proven [8].",
+    "**Selection:** extracapsular dissection fits PAs up to 3 cm, mobile and in the superficial lobe [9].",
+    "**Nerve dissection:** antegrade and retrograde facial nerve dissection give similar facial nerve outcomes; retrograde is about 19 minutes shorter [14].",
+    "**Recurrent PA:** revision surgery is often not curative; postoperative radiotherapy controls high-risk and recurrent disease [12].",
+    "**Facial nerve monitoring** is widely used in parotid surgery (practice standard; not from the cited abstracts)."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Cytopathology:** report with the Milan System [5].",
+    "**Radiation oncology:** multinodular recurrent PA [12].",
+    "**Head and neck radiology:** ultrasound-guided core biopsy [6]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic SPARE** (Otobrain mnemonic, not from the literature): Superficial, small and mobile PA suits extracapsular dissection; Pleomorphic adenomas get removed; Avoid capsule rupture; Recurrence raises cancer risk; Elderly smoker with Warthin can be watched.",
+    "**Pearl:** about 1 in 11 recurrent PAs harbors carcinoma; recurrence raises the odds of malignancy about 6-fold [10].",
+    "**Pearl:** a Milan benign neoplasm still carries a 2.8% risk of malignancy [5].",
+    "**Pitfall:** enucleating a PA or rupturing the capsule; recurrence is mainly surgical [12].",
+    "**Pitfall:** assuming a recurrent PA is benign; metastasizing PA follows repeated recurrences [11]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Core biopsy over FNA:** 2026 meta-analysis favors ultrasound-guided core biopsy when histology matters [6].",
+    "**Less surgery:** partial and superficial parotidectomies rose while total parotidectomy fell from 1976 to 2022 [1].",
+    "**Evidence gap:** comparisons of extracapsular dissection and parotidectomy are observational, with selection bias and variable follow-up [8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 45-year-old woman has a 2 cm painless mobile mass in the right parotid tail. Ultrasound-guided core biopsy shows PA. Partial superficial parotidectomy with nerve monitoring [6][9]. (Composite case.)",
+    "**Atypical:** a 68-year-old man, 30 years after parotid surgery, has multiple firm nodules in the scar and new facial twitching. Biopsy shows carcinoma ex PA arising in recurrent PA [10][12]. (Composite case.)"
+   ]
+  }
+ ]
+}
