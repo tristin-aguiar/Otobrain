@@ -413,3 +413,33 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 .cal-quick-row input[name=title]{flex:1;min-width:0}
 .cal-quick-row select{flex:1 1 auto;min-width:0}
 .cal-quick-row input[type=time]{flex:0 1 130px;min-width:0}
+
+/* My Journal (private) */
+.journal-tabs{overflow-x:auto;scrollbar-width:none}
+.journal-tabs::-webkit-scrollbar{display:none}
+.journal-tabs .tab{flex:none;white-space:nowrap;margin-bottom:0}
+@media (max-width:899px){.journal-tabs{margin:0 -16px;padding:0 8px}}
+.rec-box{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--border);border-radius:10px;background:var(--bg)}
+.rec-start{border-color:var(--accent);color:var(--accent-ink)}
+.rec-file{position:relative;display:inline-flex;align-items:center;min-height:44px;color:var(--link);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rec-file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.rec-file:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.rec-dot{width:12px;height:12px;border-radius:6px;background:var(--muted)}
+.rec-dot.on{background:var(--emergent);animation:rec 1.4s ease-in-out infinite}
+@keyframes rec{50%{opacity:.35}}
+.rec-time{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.tick{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;background:none;border:0;color:var(--ink);font-size:14px;text-align:left;cursor:pointer;line-height:1.5}
+.tick-list{display:flex;flex-direction:column;margin-top:8px}
+.plan-weeks{list-style:none!important;padding:0!important;margin:12px 0 0!important;gap:0!important}
+.plan-weeks>li{display:flex;flex-direction:column;gap:3px;padding:12px 0 4px;border-top:1px solid var(--line);color:var(--ink)}
+.plan-weeks>li.now{background:var(--selected);margin:0 -12px;padding:12px 12px 4px;border-radius:8px}
+.plan-title{font-size:16px;font-weight:600}
+.log-row{border-top:1px solid var(--line);padding:2px 0}
+.log-row:first-child{border-top:0}
+.log-row[open]{padding-bottom:12px}
+.log-row summary{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:46px;cursor:pointer;list-style:none}
+.log-row summary::-webkit-details-marker{display:none}
+.log-day{flex:none;width:52px;font-size:13px;color:var(--muted)}
+.log-title{flex:1 1 140px;font-weight:500}
+.recap-words{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5}
+.recap-words li{display:flex;gap:4px}

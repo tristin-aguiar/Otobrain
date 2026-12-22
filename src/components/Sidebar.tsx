@@ -78,7 +78,7 @@ export default function Sidebar({
       <nav className="sidebar" aria-label="Main">
         <Brand />
         <SearchBox compact />
-        <div className="nav-group">{main.map(link)}</div>
+        <div className="nav-group">{(isAdmin ? [...main.slice(0, 2), { href: "/journal", label: "My Journal" }, ...main.slice(2)] : main).map(link)}</div>
         {library.length > 0 && (
           <div className="nav-group">
             <span className="nav-label">Shared library</span>
