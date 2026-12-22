@@ -12,7 +12,17 @@ export type CalendarItem = {
   start_time: string | null; // "07:30:00"; null = all day
   end_time: string | null;
   resources: CalendarResource[];
+  remind: RemindChoice | null;
+  remind_at: string | null;
 };
+
+export type RemindChoice = "15m" | "1h" | "night" | "morning";
+export const REMIND_CHOICES: { value: RemindChoice; label: string }[] = [
+  { value: "15m", label: "15 minutes before" },
+  { value: "1h", label: "1 hour before" },
+  { value: "night", label: "The night before (8 PM)" },
+  { value: "morning", label: "The morning of (6 AM)" },
+];
 
 export const KINDS: { value: CalendarKind; label: string; hint: string }[] = [
   { value: "case", label: "Case", hint: "e.g. FESS, revision, right" },

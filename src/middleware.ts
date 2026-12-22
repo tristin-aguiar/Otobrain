@@ -27,7 +27,9 @@ export async function middleware(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   const path = request.nextUrl.pathname;
-  const isPublic = path.startsWith("/login") || path.startsWith("/auth");
+  // The calendar link is opened by calendar apps, which can't sign in; it is
+  // protected by its own long random token instead.
+  const isPublic = path.startsWith("/login") || path.startsWith("/auth") || path.startsWith("/api/calendar/");
   if (!user && !isPublic) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
