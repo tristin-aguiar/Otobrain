@@ -18,6 +18,10 @@ function readItem(formData: FormData) {
   const title = clip(formData.get("title"), 200);
   if (!KINDS.includes(kind) || !isISODate(day) || !title) throw new Error("Each entry needs a type, a date and a title.");
   const side = String(formData.get("side") || "");
+  const t = (k: string) => (/^\d{2}:\d{2}$/.test(String(formData.get(k))) ? String(formData.get(k)) : null);
+  const start_time = t("start_time");
+  let end_time = start_time ? t("end_time") : null;
+  if (start_time && end_time && end_time < start_time) end_time = null;
   return {
     kind,
     day,
@@ -25,6 +29,8 @@ function readItem(formData: FormData) {
     details: clip(formData.get("details"), 5000),
     side: kind === "case" && SIDES.includes(side) ? side : null,
     attending: kind === "case" ? clip(formData.get("attending"), 10).toUpperCase() || null : null,
+    start_time,
+    end_time,
   };
 }
 

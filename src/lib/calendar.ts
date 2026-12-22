@@ -9,6 +9,8 @@ export type CalendarItem = {
   side: string | null;
   attending: string | null;
   done: boolean;
+  start_time: string | null; // "07:30:00"; null = all day
+  end_time: string | null;
   resources: CalendarResource[];
 };
 
@@ -19,4 +21,15 @@ export const KINDS: { value: CalendarKind; label: string; hint: string }[] = [
   { value: "date", label: "Important date", hint: "e.g. In-service exam" },
 ];
 export const KIND_LABEL: Record<CalendarKind, string> = { case: "Case", todo: "To-do", note: "Note", date: "Date" };
+// All-day entries first, then by start time.
+export const byTime = <T extends { start_time: string | null }>(a: T, b: T) =>
+  (a.start_time ?? "") < (b.start_time ?? "") ? -1 : (a.start_time ?? "") > (b.start_time ?? "") ? 1 : 0;
+
+// "07:30:00" -> "7:30a", for month-grid chips.
+export const shortTime = (t: string | null) => {
+  if (!t) return "";
+  const [h, m] = t.split(":").map(Number);
+  return `${((h + 11) % 12) + 1}${m ? ":" + String(m).padStart(2, "0") : ""}${h < 12 ? "a" : "p"}`;
+};
+
 export const SIDES = ["Left", "Right", "Bilateral", "Midline"];

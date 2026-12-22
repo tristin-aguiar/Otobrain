@@ -6,7 +6,7 @@ import { UrgencyDotClient as UrgencyDot } from "@/components/UrgencyDotClient";
 import { addResource, deleteItem, removeResource } from "@/lib/calendar-actions";
 import { fmt } from "@/lib/dates";
 import type { CalendarItem } from "@/lib/calendar";
-import { EVENT_LABEL, type ProgramEvent } from "@/lib/program-events";
+import { EVENT_LABEL, timeRange, type ProgramEvent } from "@/lib/program-events";
 
 export const metadata = { title: "Calendar entry" };
 
@@ -87,6 +87,7 @@ export default async function CalendarItemPage({ params, searchParams }: { param
           <KindTag kind={item.kind} />
           {item.side && <span className="tag tag-plain">{item.side}</span>}
           {item.attending && <span className="tag tag-plain">Attending {item.attending}</span>}
+          {item.start_time && <span className="tag tag-plain">{timeRange(item)}</span>}
           <span className="tag tag-private">Only you can see this</span>
         </div>
         <h1 className={"page-title" + (item.done ? " done-text" : "")} style={{ fontSize: 30 }}>{item.title}</h1>
