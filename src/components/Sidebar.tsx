@@ -18,7 +18,6 @@ const main: Item[] = [
 const libraryAll: Item[] = [
   { href: "/curriculum", label: "Curriculum" },
   { href: "/pathology", label: "Pathology" },
-  { href: "/radiology", label: "Radiology" },
   { href: "/basic-science", label: "Basic science" },
 ];
 
