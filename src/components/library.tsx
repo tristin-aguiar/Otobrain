@@ -8,7 +8,7 @@ import CardList from "@/components/CardList";
 import { EntryCardsDropdown, ReferencesDropdown } from "@/components/EntryDropdowns";
 import { SourcesCard, SourceCheck, type Source, type Verification } from "@/components/EntrySources";
 import type { Flashcard } from "@/lib/flashcards";
-import { markEntryReviewed, publishEntryCards } from "@/lib/study-actions";
+import { publishEntryCards } from "@/lib/study-actions";
 import { ConsultGuideEntry } from "@/components/consult-guide";
 import { SectionJumpBar } from "@/components/SectionJumpBar";
 import ResourcesPanel, { resourceCount } from "@/components/Resources";
@@ -504,11 +504,6 @@ function toText(f: Field, v: any): string {
   }
 }
 
-function tall(f: Field) {
-  if (f.type === "sections" || f.type === "blocks" || f.type === "qa" || f.type === "rows") return 18;
-  if (f.type === "textarea" || f.type === "rich") return 6;
-  return 4;
-}
 
 export async function LibraryEditor({ sectionKey, slug, error }: { sectionKey: string; slug?: string; error?: string }) {
   const sec = getSection(sectionKey);
