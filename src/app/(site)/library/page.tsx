@@ -9,7 +9,6 @@ const SECTIONS = [
   { key: "this-week", title: "This week in Otolaryngology", lead: "Didactics, grand rounds and posts." },
   { key: "curriculum", title: "Curriculum", lead: "Textbook chapters, your reading plan and private notes." },
   { key: "pathology", title: "Pathology", lead: "Disease entries by anatomical subsite." },
-  { key: "radiology", title: "Radiology", lead: "How to order and read each study." },
   { key: "basic-science", title: "Basic science", lead: "The science behind the clinical picture." },
 ];
 
