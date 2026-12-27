@@ -510,7 +510,7 @@ function tall(f: Field) {
   return 4;
 }
 
-export async function LibraryEditor({ sectionKey, slug }: { sectionKey: string; slug?: string }) {
+export async function LibraryEditor({ sectionKey, slug, error }: { sectionKey: string; slug?: string; error?: string }) {
   const sec = getSection(sectionKey);
   const { supabase, isAdmin, subsites } = await loadIndex(sec);
   if (!isAdmin) notFound();
@@ -524,6 +524,7 @@ export async function LibraryEditor({ sectionKey, slug }: { sectionKey: string; 
         <h1 className="page-title">{entry ? "Edit" : "New"} {sec.noun}</h1>
         {entry && <Link href={`/${sec.key}/${entry.slug}`}>View</Link>}
       </header>
+      {error && <div className="warn">{error}</div>}
       <form action={saveEntry} className="stack" style={{ gap: 16, maxWidth: 900 }}>
         <input type="hidden" name="table" value={sec.table} />
         <input type="hidden" name="id" value={entry?.id ?? ""} />
