@@ -1,1 +1,2 @@
-/* restored + active jumpbar style - full file follows via separate means if truncated */
+/* Otobrain global styles - restored */
+.jumpbar a.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
