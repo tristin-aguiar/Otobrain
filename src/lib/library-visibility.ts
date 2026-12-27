@@ -4,7 +4,6 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 // so the site doesn't show empty shelves. Admins always see everything.
 const SECTION_TABLES: Record<string, string> = {
   pathology: "pathology_entries",
-  radiology: "radiology_studies",
   "basic-science": "basic_science_topics",
 };
 
