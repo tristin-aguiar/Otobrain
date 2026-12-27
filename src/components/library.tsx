@@ -10,6 +10,7 @@ import { SourcesCard, SourceCheck, type Source, type Verification } from "@/comp
 import type { Flashcard } from "@/lib/flashcards";
 import { markEntryReviewed, publishEntryCards } from "@/lib/study-actions";
 import { ConsultGuideEntry } from "@/components/consult-guide";
+import { SectionJumpBar } from "@/components/SectionJumpBar";
 import ResourcesPanel, { resourceCount } from "@/components/Resources";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { SECTIONS, TAG_CLASS, type Field, type Section } from "@/lib/library";
@@ -323,6 +324,7 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
   const groups = groupRows(sec, rows, subsites, filter);
   const subsiteName = (id: number | null) => subsites.find((s) => s.id === id)?.name;
   const deep = depth === "deep";
+  const quick = depth === "quick";
   const qBase = `/${sec.key}/${slug}`;
   const tags = sec.fields.filter((f) => f.show === "tag" && entry[f.name] != null);
   const chips = sec.fields.filter((f) => f.show === "chips" && entry[f.name]);
@@ -348,6 +350,7 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
     if (t) p.set("tab", t);
     if (filter) p.set("f", filter);
     if (deep && !t) p.set("d", "deep");
+    if (quick && !t) p.set("d", "quick");
     const s = p.toString();
     return qBase + (s ? "?" + s : "");
   };
@@ -379,26 +382,19 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                 {sec.depthToggle && (
                   <div role="tablist" aria-label="Depth" className="row" style={{ gap: 4, padding: 4, background: "var(--tabs)", borderRadius: 10 }}>
                     <Link role="tab" aria-selected={!deep} href={qBase + (filter ? `?f=${encodeURIComponent(filter)}` : "")} className="btn btn-sm" style={!deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Overview</Link>
-                    <Link role="tab" aria-selected={deep} href={qBase + `?d=deep${filter ? `&f=${encodeURIComponent(filter)}` : ""}`} className="btn btn-sm" style={deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Deep dive</Link>
+                    <Link role="tab" aria-selected={deep} href={qBase + "?d=deep" + (filter ? `&f=${encodeURIComponent(filter)}` : "")} className="btn btn-sm" style={deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Deep dive</Link>
                   </div>
-                )}
-                {isAdmin && itemType && level === "none" && (
-                  <form action={markEntryReviewed.bind(null, itemType, entry.id, qBase)}>
-                    <button className="btn btn-sm" type="submit" title="Records you as the reviewer today and sets a re-review date one year out">Mark reviewed by me</button>
-                  </form>
                 )}
                 {isAdmin && <Link className="btn btn-sm" href={`${qBase}/edit`}>Edit</Link>}
               </div>
             </div>
-            {lead && renderField(lead, entry[lead.name])}
+            {lead && entry[lead.name] && <p className="lead"><Cited text={entry[lead.name]} /></p>}
             {chips.length > 0 && (
-              <div className="row">
-                {chips.map((f) => <span key={f.name} className="pill">{f.label}: {entry[f.name]}</span>)}
-              </div>
+              <div className="row">{chips.map((f) => <span key={f.name} className="chip">{f.labels?.[entry[f.name]] ?? entry[f.name]}</span>)}</div>
             )}
           </header>
           {tabsOn && (
-            <nav className="tabs" aria-label="Entry views">
+            <nav className="tabs" aria-label="Entry sections">
               <Link href={tabHref()} className={"tab" + (view === "entry" ? " on" : "")} aria-current={view === "entry" ? "page" : undefined}>Entry</Link>
               {itemType && (
                 <Link href={tabHref("cards")} className={"tab" + (view === "cards" ? " on" : "")} aria-current={view === "cards" ? "page" : undefined}>
@@ -437,7 +433,41 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
             <ResourcesPanel itemType={sec.resources!} itemId={entry.id} path={qBase} />
           ) : (
             <>
-              {body.map((f) => renderField(f, entry[f.name]))}
+              {(() => {
+                const QUICK_KEYS = ["decision", "pathway", "pearl", "presenting", "finding", "red flag", "management", "treatment"];
+                const sectionsField = sec.fields.find(f => f.type === "sections");
+                const sections = sectionsField ? (entry[sectionsField.name] || []) as any[] : [];
+                const filtered = quick && sections.length
+                  ? sections.filter(s => QUICK_KEYS.some(k => (s.title || "").toLowerCase().includes(k)))
+                  : sections;
+                const jumpItems = filtered.map((s, i) => ({
+                  id: "sec-" + (s.title || i).toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+                  label: (s.title || "").replace("Clinical decision-making pathway", "Pathway").replace("Teaching pearls and practical tips", "Pearls").replace("Presenting findings", "Findings").replace("Complete workup", "Workup").replace("Differential diagnosis", "Differential") || ("Section " + (i+1))
+                }));
+                return (
+                  <>
+                    {(sec.key === "pathology" || sec.key === "basic-science" || sec.key === "radiology") && (
+                      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 4, padding: 4, background: "var(--tabs)", borderRadius: 12, marginBottom: 8 }} role="tablist" aria-label="View">
+                        <a role="tab" aria-selected={!quick} href={qBase + (filter ? `?f=${encodeURIComponent(filter)}` : "")} className="btn" style={!quick ? { minHeight: 48, textAlign: "center" } : { minHeight: 48, textAlign: "center", background: "transparent", border: 0, color: "var(--muted2)" }}>Full</a>
+                        <a role="tab" aria-selected={quick} href={qBase + `?d=quick` + (filter ? `&f=${encodeURIComponent(filter)}` : "")} className="btn" style={quick ? { minHeight: 48, textAlign: "center" } : { minHeight: 48, textAlign: "center", background: "transparent", border: 0, color: "var(--muted2)" }}>Quick</a>
+                      </div>
+                    )}
+                    {jumpItems.length > 1 && <SectionJumpBar items={jumpItems} />}
+                    {sectionsField && filtered.length > 0 && (
+                      <ol style={{ margin: 0, padding: 0, listStyle: "none", display: "flex", flexDirection: "column", gap: 12 }}>
+                        {filtered.map((s, i) => (
+                          <li key={i} id={"sec-" + (s.title || i).toLowerCase().replace(/[^a-z0-9]+/g, "-")} className="card" style={{ display: "grid", gridTemplateColumns: "32px minmax(0,1fr)", gap: "4px 12px", scrollMarginTop: 80 }}>
+                            <span aria-hidden="true" style={{ gridRow: "span 2", width: 28, height: 28, borderRadius: 14, background: "var(--accent-soft)", color: "var(--accent-ink)", fontSize: 13, fontWeight: 600, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span>
+                            <h2>{s.title}</h2>
+                            <ul>{(s.lines || []).map((l: string, j: number) => <li key={j}><Cited text={l} /></li>)}</ul>
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                    {body.filter(f => f.type !== "sections").map((f) => renderField(f, entry[f.name]))}
+                  </>
+                );
+              })()}
               {body.every((f) => entry[f.name] == null || (Array.isArray(entry[f.name]) && !entry[f.name].length)) && (
                 <div className="empty">This {sec.noun} has no content yet.</div>
               )}
@@ -448,9 +478,9 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                     <SourcesCard sources={sources} further={entry.further_reading || []} bare />
                   </ReferencesDropdown>
                 </>
-              ) : itemType && (sources.length > 0 || (entry.further_reading || []).length > 0) && (
-                <SourcesCard sources={sources} further={entry.further_reading || []} />
-              )}
+              ) : itemType === "basic_science" ? (
+                <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
+              ) : null}
               <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
             </>
           )}
@@ -460,13 +490,12 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
   );
 }
 
-// ---------- Editor (admin) ----------------------------------------------
+// ---------- Editor ------------------------------------------------------
 
 function toText(f: Field, v: any): string {
   if (v == null) return "";
   switch (f.type) {
     case "lines": return linesToText(v);
-    case "rich": return (v as string[]).join("\n");
     case "sections": return sectionsToText(v);
     case "blocks": return blocksToText(v);
     case "qa": return qaToText(v);
@@ -475,35 +504,35 @@ function toText(f: Field, v: any): string {
   }
 }
 
-export async function LibraryEditor({ sectionKey, slug, error }: { sectionKey: string; slug?: string; error?: string }) {
+function tall(f: Field) {
+  if (f.type === "sections" || f.type === "blocks" || f.type === "qa" || f.type === "rows") return 18;
+  if (f.type === "textarea" || f.type === "rich") return 6;
+  return 4;
+}
+
+export async function LibraryEditor({ sectionKey, slug }: { sectionKey: string; slug?: string }) {
   const sec = getSection(sectionKey);
-  const { supabase, isAdmin } = await getSessionProfile();
-  if (!isAdmin) {
-    return <div className="empty">Only the site admin can edit shared content.</div>;
-  }
-  const { data: subsites } = await supabase.from("subsites").select("*").order("sort");
-  let entry: any = null;
-  if (slug) {
-    entry = (await supabase.from(sec.table).select("*").eq("slug", slug).maybeSingle()).data;
-    if (!entry) notFound();
-  }
-  const save = saveEntry.bind(null, sec.key, entry?.id ?? null);
-  const remove = entry ? deleteEntry.bind(null, sec.key, entry.id) : null;
-  const tall = (f: Field) => (f.type === "sections" || f.type === "blocks" ? 14 : f.type === "rich" ? 8 : f.type === "qa" || f.type === "rows" ? 6 : f.type === "lines" ? 5 : 3);
+  const { supabase, isAdmin, subsites } = await loadIndex(sec);
+  if (!isAdmin) notFound();
+  const entry = slug ? (await supabase.from(sec.table).select("*").eq("slug", slug).maybeSingle()).data : null;
+  if (slug && !entry) notFound();
+  const remove = entry ? deleteEntry.bind(null, sec.table, entry.id, `/${sec.key}`) : null;
 
   return (
     <>
-      <header className="stack" style={{ gap: 6 }}>
-        <Link href={entry ? `/${sec.key}/${entry.slug}` : `/${sec.key}`} className="small">← Back</Link>
-        <h1 className="page-title">{entry ? `Edit ${sec.noun}` : `New ${sec.noun}`} · {sec.title}</h1>
+      <header className="between">
+        <h1 className="page-title">{entry ? "Edit" : "New"} {sec.noun}</h1>
+        {entry && <Link href={`/${sec.key}/${entry.slug}`}>View</Link>}
       </header>
-      {error && <div className="warn">{error}</div>}
-      <form action={save} className="card" style={{ gap: 16, maxWidth: 900 }}>
-        <input type="hidden" name="orig_slug" value={entry?.slug ?? ""} />
-        <div className="grid-auto" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))" }}>
-          {sec.fields.filter((f) => ["text", "select", "subsite"].includes(f.type)).map((f) => (
-            <label key={f.name} className="field" style={f.show === "title" ? { gridColumn: "1 / -1" } : undefined}>
-              {f.label}{f.required ? " *" : ""}
+      <form action={saveEntry} className="stack" style={{ gap: 16, maxWidth: 900 }}>
+        <input type="hidden" name="table" value={sec.table} />
+        <input type="hidden" name="id" value={entry?.id ?? ""} />
+        <input type="hidden" name="redirect" value={`/${sec.key}`} />
+        <div className="grid-auto">
+          {sec.fields.filter((f) => ["text", "select", "subsite", "date"].includes(f.type)).map((f) => (
+            <label key={f.name} className="field">
+              {f.label}
+              {f.type === "date" && <input type="date" name={f.name} defaultValue={entry?.[f.name] ?? ""} />}
               {f.type === "text" && <input name={f.name} defaultValue={entry?.[f.name] ?? ""} placeholder={f.placeholder} required={f.required} />}
               {f.type === "select" && (
                 <select name={f.name} defaultValue={entry?.[f.name] ?? (f.required ? f.options?.[0] : "")} required={f.required}>
