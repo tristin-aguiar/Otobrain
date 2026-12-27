@@ -510,29 +510,35 @@ function tall(f: Field) {
   return 4;
 }
 
-export async function LibraryEditor({ sectionKey, slug }: { sectionKey: string; slug?: string }) {
+export async function LibraryEditor({ sectionKey, slug, error }: { sectionKey: string; slug?: string; error?: string }) {
   const sec = getSection(sectionKey);
-  const { supabase, isAdmin, subsites } = await loadIndex(sec);
-  if (!isAdmin) notFound();
-  const entry = slug ? (await supabase.from(sec.table).select("*").eq("slug", slug).maybeSingle()).data : null;
-  if (slug && !entry) notFound();
+  const { supabase, isAdmin } = await getSessionProfile();
+  if (!isAdmin) {
+    return <div className="empty">Only the site admin can edit shared content.</div>;
+  }
+  const { data: subsites } = await supabase.from("subsites").select("*").order("sort");
+  let entry: any = null;
+  if (slug) {
+    entry = (await supabase.from(sec.table).select("*").eq("slug", slug).maybeSingle()).data;
+    if (!entry) notFound();
+  }
+  const save = saveEntry.bind(null, sec.key, entry?.id ?? null);
   const remove = entry ? deleteEntry.bind(null, sec.key, entry.id) : null;
+  const tall = (f: Field) => (f.type === "sections" || f.type === "blocks" ? 14 : f.type === "rich" ? 8 : f.type === "qa" || f.type === "rows" ? 6 : f.type === "lines" ? 5 : 3);
 
   return (
     <>
-      <header className="between">
-        <h1 className="page-title">{entry ? "Edit" : "New"} {sec.noun}</h1>
-        {entry && <Link href={`/${sec.key}/${entry.slug}`}>View</Link>}
+      <header className="stack" style={{ gap: 6 }}>
+        <Link href={entry ? `/${sec.key}/${entry.slug}` : `/${sec.key}`} className="small">← Back</Link>
+        <h1 className="page-title">{entry ? `Edit ${sec.noun}` : `New ${sec.noun}`} · {sec.title}</h1>
       </header>
-      <form action={saveEntry} className="stack" style={{ gap: 16, maxWidth: 900 }}>
-        <input type="hidden" name="table" value={sec.table} />
-        <input type="hidden" name="id" value={entry?.id ?? ""} />
-        <input type="hidden" name="redirect" value={`/${sec.key}`} />
-        <div className="grid-auto">
-          {sec.fields.filter((f) => ["text", "select", "subsite", "date"].includes(f.type)).map((f) => (
-            <label key={f.name} className="field">
-              {f.label}
-              {f.type === "date" && <input type="date" name={f.name} defaultValue={entry?.[f.name] ?? ""} />}
+      {error && <div className="warn">{error}</div>}
+      <form action={save} className="card" style={{ gap: 16, maxWidth: 900 }}>
+        <input type="hidden" name="orig_slug" value={entry?.slug ?? ""} />
+        <div className="grid-auto" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))" }}>
+          {sec.fields.filter((f) => ["text", "select", "subsite"].includes(f.type)).map((f) => (
+            <label key={f.name} className="field" style={f.show === "title" ? { gridColumn: "1 / -1" } : undefined}>
+              {f.label}{f.required ? " *" : ""}
               {f.type === "text" && <input name={f.name} defaultValue={entry?.[f.name] ?? ""} placeholder={f.placeholder} required={f.required} />}
               {f.type === "select" && (
                 <select name={f.name} defaultValue={entry?.[f.name] ?? (f.required ? f.options?.[0] : "")} required={f.required}>
