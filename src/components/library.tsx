@@ -446,7 +446,7 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                 }));
                 return (
                   <>
-                    {(sec.key === "pathology" || sec.key === "basic-science" || sec.key === "radiology") && (
+                    {(sec.key === "pathology" || sec.key === "basic-science") && (
                       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 4, padding: 4, background: "var(--tabs)", borderRadius: 12, marginBottom: 8 }} role="tablist" aria-label="View">
                         <a role="tab" aria-selected={!quick} href={qBase + (filter ? `?f=${encodeURIComponent(filter)}` : "")} className="btn" style={!quick ? { minHeight: 48, textAlign: "center" } : { minHeight: 48, textAlign: "center", background: "transparent", border: 0, color: "var(--muted2)" }}>Full</a>
                         <a role="tab" aria-selected={quick} href={qBase + `?d=quick` + (filter ? `&f=${encodeURIComponent(filter)}` : "")} className="btn" style={quick ? { minHeight: 48, textAlign: "center" } : { minHeight: 48, textAlign: "center", background: "transparent", border: 0, color: "var(--muted2)" }}>Quick</a>
