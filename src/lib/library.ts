@@ -28,7 +28,7 @@ export type Field = {
 };
 
 export type Section = {
-  key: "pathology" | "consult-guides" | "radiology" | "basic-science";
+  key: "pathology" | "consult-guides" | "basic-science";
   table: string;
   noteType: string;
   title: string;
@@ -38,7 +38,7 @@ export type Section = {
   groupBy: { field: string; label: string; options?: string[]; labels?: Record<string, string> };  // options = fixed order; else subsites
   filter?: { field: string; label: string; options: string[] };
   depthToggle?: boolean;
-  resources?: "pathology" | "consult_guide" | "radiology" | "basic_science";  // shows the Resources tab
+  resources?: "pathology" | "consult_guide" | "basic_science";  // shows the Resources tab
   fields: Field[];
 };
 
@@ -113,37 +113,6 @@ export const SECTIONS: Record<Section["key"], Section> = {
     ],
   },
 
-  radiology: {
-    key: "radiology",
-    table: "radiology_studies",
-    noteType: "radiology",
-    title: "Radiology",
-    noun: "study",
-    lead: "How each study works, when to order it, and how to read it, organized by anatomical subsite.",
-    titleField: "name",
-    groupBy: { field: "subsite_id", label: "Subsite" },
-    filter: { field: "modality", label: "Modality", options: ["CT", "MRI", "Ultrasound", "X-ray & fluoro", "Nuclear medicine", "Angiography"] },
-    fields: [
-      { name: "name", label: "Study name", type: "text", show: "title", required: true, placeholder: "e.g. CT temporal bone" },
-      { name: "modality", label: "Modality", type: "select", options: ["CT", "MRI", "Ultrasound", "X-ray & fluoro", "Nuclear medicine", "Angiography"], show: "tag", required: true },
-      { name: "subsite_id", label: "Anatomical subsite", type: "subsite", show: "tag" },
-      { name: "contrast", label: "Contrast", type: "text", show: "chips", placeholder: "with, without, or both" },
-      { name: "radiation", label: "Radiation", type: "select", options: ["none", "low", "moderate", "high"], show: "chips" },
-      {
-        name: "sections", label: "Sections", type: "sections", show: "cards",
-        hint: "Start each section with ## and its name. Put one point per line underneath.",
-        starter: "## When to order it\n- \n\n## How it works\n- \n\n## Protocol basics\n- \n\n## Normal anatomy to identify\n- ",
-      },
-      { name: "search_pattern", label: "How to read it: search pattern", type: "lines", show: "checklist", hint: "One step per line, in the order you read." },
-      {
-        name: "findings", label: "Key findings by pathology", type: "rows", show: "rows-table",
-        rowKeys: ["pathology", "finding", "pathology_slug"], rowLabels: ["Pathology", "What you see", "Entry"],
-        hint: "One per line: Pathology | What you see | pathology entry web name (optional)",
-      },
-      { name: "pitfalls", label: "Pitfalls and can't-miss findings", type: "lines", show: "danger", hint: "One per line." },
-      { name: "reviewed_at", label: "Last reviewed", type: "date", show: "none" },
-    ],
-  },
 
   "basic-science": {
     key: "basic-science",
