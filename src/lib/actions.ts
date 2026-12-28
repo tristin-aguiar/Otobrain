@@ -4,28 +4,12 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { SECTIONS, type Section } from "@/lib/library";
-import { parseBlocks, parseLines, parseQA, parseRows, parseSections, slugify } from "@/lib/format";
+import { slugify, textToFieldValue } from "@/lib/format";
 
 function readField(f: Section["fields"][number], formData: FormData) {
   const raw = formData.get(f.name);
   const text = raw == null ? "" : String(raw);
-  switch (f.type) {
-    case "lines": return parseLines(text);
-    case "rich": {
-      // Keep the text exactly as written: blank lines, bullets and headings included.
-      const lines = text.split(/\r?\n/).map((l) => l.replace(/\s+$/, ""));
-      while (lines.length && !lines[0].trim()) lines.shift();
-      while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
-      return lines;
-    }
-    case "sections": return parseSections(text).filter((s) => s.lines.some((l) => l.trim()));
-    case "blocks": return parseBlocks(text).filter((b) => b.body.trim());
-    case "qa": return parseQA(text);
-    case "rows": return parseRows(text, f.rowKeys || []).filter((r) => Object.values(r).some(Boolean));
-    case "subsite": return text ? Number(text) : null;
-    case "date": return text || null;
-    default: return text.trim() || null;
-  }
+  return textToFieldValue(f.type, text, f.rowKeys || []);
 }
 
 export async function saveEntry(sectionKey: Section["key"], id: number | null, formData: FormData) {

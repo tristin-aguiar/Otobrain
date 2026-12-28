@@ -40,6 +40,25 @@ export type ParsedGuide = {
   warnings: string[];
 };
 
+// Values written to consult_guides. Rich and list fields stay as string arrays
+// so a later editor save cannot see a comma-joined blob.
+export function parsedGuideToRow(g: ParsedGuide): Record<string, unknown> {
+  const row: Record<string, unknown> = {};
+  for (const f of FIELD_ORDER) {
+    const v = g.fields[f.key];
+    if (v === undefined) continue;
+    if (f.kind === "text") {
+      row[f.key] = Array.isArray(v) ? v.join("\n") : String(v);
+    } else if (Array.isArray(v)) {
+      row[f.key] = v;
+    } else {
+      const lines = String(v).replace(/\r\n?/g, "\n").split("\n");
+      row[f.key] = f.kind === "list" ? lines.map((l) => l.trim()).filter(Boolean) : lines;
+    }
+  }
+  return row;
+}
+
 const SPEC_ALIASES: Record<string, string> = {
   "head and neck": "Head & neck", "head & neck": "Head & neck", "h&n": "Head & neck",
   "facial plastics": "Facial plastics", "facial plastic": "Facial plastics", "fprs": "Facial plastics",

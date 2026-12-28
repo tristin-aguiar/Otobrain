@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { getSessionProfile } from "@/lib/supabase/server";
-import { FIELD_ORDER, parseGuides } from "@/lib/guide-import";
+import { parseGuides, parsedGuideToRow } from "@/lib/guide-import";
 import { slugify } from "@/lib/format";
 
 export type ImportResult = { title: string; status: "created" | "updated" | "skipped" | "error"; slug?: string; message?: string };
@@ -30,12 +30,7 @@ export async function importGuides(text: string, decisions: ("create" | "update"
       results.push({ title: g.title, status: "skipped" });
       continue;
     }
-    const row: Record<string, unknown> = {};
-    for (const f of FIELD_ORDER) {
-      const v = g.fields[f.key];
-      if (v === undefined) continue;
-      row[f.key] = f.kind === "text" ? (v as string[]).join("\n") : v;
-    }
+    const row = parsedGuideToRow(g);
     if (g.subspecialty) row.subspecialty = g.subspecialty;
     if (g.urgency) row.urgency = g.urgency;
     if (g.subsite) {

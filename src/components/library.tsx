@@ -14,7 +14,7 @@ import { SectionJumpBar } from "@/components/SectionJumpBar";
 import ResourcesPanel, { resourceCount } from "@/components/Resources";
 import { getSessionProfile } from "@/lib/supabase/server";
 import { SECTIONS, TAG_CLASS, type Field, type Section } from "@/lib/library";
-import { blocksToText, fmtDate, linesToText, qaToText, rowsToText, sectionsToText, type Block, type QA, type Section as Sec } from "@/lib/format";
+import { fieldValueToText, fmtDate, type Block, type QA, type Section as Sec } from "@/lib/format";
 import { deleteEntry, saveEntry } from "@/lib/actions";
 
 type Subsite = { id: number; name: string; sort: number };
@@ -493,15 +493,7 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
 // ---------- Editor ------------------------------------------------------
 
 function toText(f: Field, v: any): string {
-  if (v == null) return "";
-  switch (f.type) {
-    case "lines": return linesToText(v);
-    case "sections": return sectionsToText(v);
-    case "blocks": return blocksToText(v);
-    case "qa": return qaToText(v);
-    case "rows": return rowsToText(v, f.rowKeys || []);
-    default: return String(v);
-  }
+  return fieldValueToText(f.type, v, f.rowKeys || []);
 }
 
 
