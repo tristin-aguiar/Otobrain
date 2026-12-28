@@ -116,7 +116,7 @@ export default function ImportGuides({ existing, subsites }: { existing: Existin
                       {f.kind === "list" ? (
                         <ul style={{ margin: 0, paddingLeft: 20 }}>{(g.fields[f.key] as string[]).map((x, j) => <li key={j}>{x}</li>)}</ul>
                       ) : (
-                        <RichText lines={g.fields[f.key] as string[]} size={15} />
+                        <RichText lines={g.fields[f.key] as string[]} size={15} citations sourceAnchors={f.key === "deeper_reading"} />
                       )}
                     </div>
                   </details>

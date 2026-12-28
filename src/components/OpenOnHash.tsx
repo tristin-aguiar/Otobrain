@@ -12,7 +12,7 @@ export default function OpenOnHash({ prefix }: { prefix: string }) {
       const el = document.getElementById(id);
       const d = el?.closest("details");
       if (d && !d.open) d.open = true;
-      el?.scrollIntoView({ block: "center" });
+      el?.scrollIntoView({ block: "center", behavior: "smooth" });
     };
     open();
     window.addEventListener("hashchange", open);
