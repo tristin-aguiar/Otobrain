@@ -244,8 +244,9 @@ a.res-title:hover{text-decoration:underline;text-underline-offset:3px}
 .jumpbar a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--chip-border);background:var(--surface);font-size:13px;font-weight:600;color:var(--ink);text-decoration:none}
 .jumpbar a:hover{border-color:var(--accent);color:var(--accent-ink)}
 @media (max-width:899px){.jumpbar{top:calc(65px + env(safe-area-inset-top));margin:0 -16px;padding:8px 16px}}
-.guide-section,[id="red-flags"],[id="call-attending"],[id="question"]{scroll-margin-top:72px}
-@media (max-width:899px){.guide-section,[id="red-flags"],[id="call-attending"],[id="question"]{scroll-margin-top:140px}}
+.guide-section,[id="red-flags"],[id="call-attending"],[id="question"],[id="glance"],[id="abbreviations"],[id^="src-"]{scroll-margin-top:72px}
+@media (max-width:899px){.guide-section,[id="red-flags"],[id="call-attending"],[id="question"],[id="glance"],[id="abbreviations"],[id^="src-"]{scroll-margin-top:140px}}
+li[id^="src-"]:target{background:var(--accent-soft);border-radius:6px}
 .call-box{background:var(--warn-bg);border:1px solid var(--chip-border);border-radius:12px;padding:16px 20px;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
 .call-box h2{font-size:17px;font-weight:600;color:var(--warn)}
 

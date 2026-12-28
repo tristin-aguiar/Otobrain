@@ -3,11 +3,17 @@
 // so both always agree.
 
 export type GuideField =
+  | "abbreviations" | "clinical_considerations"
   | "consult_question" | "red_flags" | "focused_history" | "focused_exam" | "workup"
   | "differential" | "initial_management" | "escalation_management" | "disposition"
   | "call_attending" | "pearls_pitfalls" | "deeper_reading" | "bring" | "linked_procedures";
 
+// Optional on older guides. Missing values do not produce import warnings.
+export const OPTIONAL_FIELDS: GuideField[] = ["abbreviations", "clinical_considerations", "linked_procedures"];
+
 export const FIELD_ORDER: { key: GuideField; label: string; aliases: string[]; kind: "rich" | "text" | "list" }[] = [
+  { key: "abbreviations", label: "Abbreviations and keywords", aliases: ["abbreviations and keywords", "abbreviations & keywords"], kind: "rich" },
+  { key: "clinical_considerations", label: "Clinical considerations at a glance", aliases: ["clinical considerations at a glance", "clinical considerations"], kind: "rich" },
   { key: "consult_question", label: "1. Consult question", aliases: ["consult question", "the consult question", "question", "the ask"], kind: "text" },
   { key: "red_flags", label: "2. Triage and red flags", aliases: ["triage and red flags", "triage & red flags", "triage", "red flags", "triage red flags"], kind: "rich" },
   { key: "focused_history", label: "3. Focused history", aliases: ["focused history", "history"], kind: "rich" },
@@ -175,7 +181,7 @@ export function parseGuides(input: string): ParsedGuide[] {
     if (!x.title) x.warnings.push("No title. Start each guide with a line like: # Sudden sensorineural hearing loss");
     if (!x.subspecialty) x.warnings.push("Subspecialty not set");
     if (!x.urgency) x.warnings.push("Urgency not set (will default to Urgent)");
-    const missing = FIELD_ORDER.filter((f) => f.key !== "linked_procedures" && !(x.fields[f.key] && (x.fields[f.key] as string[]).length)).map((f) => f.label);
+    const missing = FIELD_ORDER.filter((f) => !OPTIONAL_FIELDS.includes(f.key) && !(x.fields[f.key] && (x.fields[f.key] as string[]).length)).map((f) => f.label);
     if (missing.length) x.warnings.push("Missing: " + missing.join(", "));
     if (x.unsorted.length) x.warnings.push(`${x.unsorted.length} line(s) not under a recognized section heading`);
   }
@@ -186,6 +192,10 @@ export const TEMPLATE = `# Consult name
 Subspecialty: Otology/Neurotology
 Urgency: Urgent
 Subsite: Ear & temporal bone
+
+## Abbreviations and keywords
+
+## Clinical considerations at a glance
 
 ## Consult question
 

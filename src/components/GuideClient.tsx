@@ -25,8 +25,14 @@ export function GuideClientHelpers({ slug, title, urgency }: Recent) {
 
   useEffect(() => {
     const openTarget = () => {
-      const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (!el) return;
       if (el instanceof HTMLDetailsElement) el.open = true;
+      const parent = el.closest("details");
+      if (parent && !parent.open) parent.open = true;
+      if (id.startsWith("src-")) el.scrollIntoView({ block: "center", behavior: "smooth" });
     };
     openTarget();
     window.addEventListener("hashchange", openTarget);

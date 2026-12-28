@@ -43,7 +43,7 @@ Reminder secrets are separate: the cron secret and push private key are in Supab
 | `src/lib/supabase/` | Database clients. They act as the signed-in user, so row-level security applies |
 | `src/middleware.ts` | Sends signed-out visitors to login |
 | `src/workers/transcribe.worker.ts` | Voice to text on the user's own device (Whisper). Audio goes to no speech service |
-| `supabase/migrations/` | Full database history, `0001` to `0018`, all applied to the live database |
+| `supabase/migrations/` | Full database history, `0001` to `0019`. `0001` to `0018` are applied to the live database. `0019` adds optional consult-guide columns and must be run before importing a guide that uses the new opening sections |
 | `supabase/functions/send-reminders/` | Email and phone reminders |
 | `content/` | Source files that build the library content |
 
@@ -72,6 +72,8 @@ Supabase's own migration list starts at `0008`, because `0001` to `0007` were ru
 | Radiology | 0 | 0 |
 
 The database is the source of truth. The consult guides exist only there, not in this repo.
+
+Consult guides keep the same 12 sections. A newer guide may also start with **Abbreviations and keywords** (collapsed on the page) and **Clinical considerations at a glance**. In-text citations use the pathology style `[1]`, `[1][2]`, and jump to the numbered Key references list. Search already reads every consult-guide column, so the new abbreviation and keyword text is searchable once migration `0019` is applied. Guides written in the older format still import and display.
 
 Pathology entries follow an 11-section format that Tristin approved, using `content/larynx-pilot/v2/uvfp.json` as the model. Source files by area:
 
