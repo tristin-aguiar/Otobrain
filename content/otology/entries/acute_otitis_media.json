@@ -1,0 +1,282 @@
+{
+ "slug": "acute-otitis-media",
+ "name": "Acute otitis media",
+ "subspecialty": "Otology",
+ "icd10": "H66.9",
+ "board_yield": "high",
+ "definition": "Acute bacterial infection of the middle ear, usually after a viral cold, with a bulging tympanic membrane and ear pain; the commonest reason children receive antibiotics.",
+ "refs": [
+  {
+   "key": "sp_aom",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470332/",
+   "authors": "Matz O, Sutton AE, Ashurst JV",
+   "title": "Acute Otitis Media",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "aap2013",
+   "pmid": "23439909",
+   "doi": "10.1542/peds.2012-3488",
+   "authors": "Lieberthal AS, Carroll AE, Chonmaitree T, et al",
+   "title": "The diagnosis and management of acute otitis media",
+   "journal": "Pediatrics",
+   "year": 2013,
+   "design": "AAP/AAFP clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "gaddey2019",
+   "pmid": "31524361",
+   "doi": null,
+   "authors": "Gaddey HL, Wright MT, Nelson TN",
+   "title": "Otitis Media: Rapid Evidence Review",
+   "journal": "Am Fam Physician",
+   "year": 2019,
+   "design": "Evidence review",
+   "level": "5"
+  },
+  {
+   "key": "venekamp2023",
+   "pmid": "37965923",
+   "doi": "10.1002/14651858.CD000219.pub5",
+   "authors": "Venekamp RP, Sanders SL, Glasziou PP, et al",
+   "title": "Antibiotics for acute otitis media in children",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2023,
+   "design": "Cochrane review, 13 RCTs (3,401 children) plus 6 observation trials",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "hoberman2011",
+   "pmid": "21226576",
+   "doi": "10.1056/NEJMoa0912254",
+   "authors": "Hoberman A, Paradise JL, Rockette HE, et al",
+   "title": "Treatment of acute otitis media in children under 2 years of age",
+   "journal": "N Engl J Med",
+   "year": 2011,
+   "design": "RCT, 291 children",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "hoberman2016",
+   "pmid": "28002709",
+   "doi": "10.1056/NEJMoa1606043",
+   "authors": "Hoberman A, Paradise JL, Rockette HE, et al",
+   "title": "Shortened Antimicrobial Treatment for Acute Otitis Media in Young Children",
+   "journal": "N Engl J Med",
+   "year": 2016,
+   "design": "Noninferiority RCT, 520 children",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "spiro2006",
+   "pmid": "16968847",
+   "doi": "10.1001/jama.296.10.1235",
+   "authors": "Spiro DM, Tay KY, Arnold DH, et al",
+   "title": "Wait-and-see prescription for the treatment of acute otitis media: a randomized controlled trial",
+   "journal": "JAMA",
+   "year": 2006,
+   "design": "RCT, 283 children",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "hoberman2021",
+   "pmid": "33979487",
+   "doi": "10.1056/NEJMoa2027278",
+   "authors": "Hoberman A, Preciado D, Paradise JL, et al",
+   "title": "Tympanostomy Tubes or Medical Management for Recurrent Acute Otitis Media",
+   "journal": "N Engl J Med",
+   "year": 2021,
+   "design": "RCT, children 6 to 35 months",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "rosenfeld2022",
+   "pmid": "35138976",
+   "doi": "10.1177/01945998211065661",
+   "authors": "Rosenfeld RM, Tunkel DE, Schwartz SR, et al",
+   "title": "Executive Summary of Clinical Practice Guideline on Tympanostomy Tubes in Children (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2022,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "monasta2012",
+   "pmid": "22558393",
+   "doi": "10.1371/journal.pone.0036226",
+   "authors": "Monasta L, Ronfani L, Marchetti F, et al",
+   "title": "Burden of disease caused by otitis media: systematic review and global estimates",
+   "journal": "PLoS One",
+   "year": 2012,
+   "design": "Systematic review, 114 papers",
+   "level": "3"
+  },
+  {
+   "key": "kaur2017",
+   "pmid": "28784702",
+   "doi": "10.1542/peds.2017-0181",
+   "authors": "Kaur R, Morris M, Pichichero ME",
+   "title": "Epidemiology of Acute Otitis Media in the Postpneumococcal Conjugate Vaccine Era",
+   "journal": "Pediatrics",
+   "year": 2017,
+   "design": "Prospective cohort, 615 children, tympanocentesis-confirmed",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "kaur2024",
+   "pmid": "38838209",
+   "doi": "10.1097/INF.0000000000004413",
+   "authors": "Kaur R, Schulz S, Sherman A, et al",
+   "title": "Anticipated Effects of Higher-valency Pneumococcal Conjugate Vaccines on Colonization and Acute Otitis Media",
+   "journal": "Pediatr Infect Dis J",
+   "year": 2024,
+   "design": "Prospective cohort, 301 children",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "cushen2020",
+   "pmid": "32152042",
+   "doi": "10.3399/bjgp20X708821",
+   "authors": "Cushen R, Francis NA",
+   "title": "Antibiotic use and serious complications following acute otitis media and acute sinusitis: a retrospective cohort study",
+   "journal": "Br J Gen Pract",
+   "year": 2020,
+   "design": "Retrospective cohort (CPRD)",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "shaikh2024",
+   "pmid": "38436941",
+   "doi": "10.1001/jamapediatrics.2024.0011",
+   "authors": "Shaikh N, Conway SJ, Kovacevic J, et al",
+   "title": "Development and Validation of an Automated Classifier to Diagnose Acute Otitis Media in Children",
+   "journal": "JAMA Pediatr",
+   "year": 2024,
+   "design": "Diagnostic study, 1,151 videos",
+   "level": "3"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Global:** AOM incidence 10.85% a year, about 709 million cases, 51% in children under 5; about 21,000 deaths a year from complications [10].",
+    "**Children:** by age 1, 23% have had at least 1 tympanocentesis-confirmed episode; by age 3, 60%, and 24% have had 3 or more. Peak incidence is at 6 to 12 months [11].",
+    "**Risk factors:** male sex, day care, family history of recurrent AOM and early first episode; breastfeeding for the first 6 months protected against otitis proneness [11]. Also smoke exposure, pacifier use, cleft palate, immunodeficiency and ciliary dyskinesia [1].",
+    "**Antibiotics:** AOM is one of the commonest reasons children get antibiotics; pooled prescribing prevalence is 85.6% in high-income countries [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Trigger:** a viral upper respiratory infection inflames the nasopharynx and Eustachian tube; tube obstruction creates negative middle ear pressure, effusion and stasis that bacteria colonize [1].",
+    "**Microbiology:** in PCV13-immunized children, H influenzae is now the leading middle ear pathogen; 30% of pneumococci were amoxicillin-nonsusceptible, 23% of H influenzae and 100% of M catarrhalis made beta-lactamase [12].",
+    "**Tissue level:** the acute stage is capillary dilation, edema of the lamina propria and neutrophil infiltration (pus); a subacute stage brings goblet cell metaplasia and mucus that keep the effusion going [1].",
+    "**Organ level:** pus under pressure bulges the drum, may perforate it, and can spread to the mastoid, labyrinth, facial nerve or intracranial space [1].",
+    "**Why children:** peak incidence falls after age 5 as the Eustachian tube angle changes [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** ear pain (or ear tugging), fever in about two-thirds, irritability, poor sleep and feeding, sometimes vomiting [1].",
+    "**Diagnostic criteria (AAP):** moderate to severe bulging of the tympanic membrane, or new otorrhea not due to otitis externa; or mild bulging with ear pain under 48 hours or intense erythema [3][2]. Do not diagnose AOM without middle ear effusion [1].",
+    "**Exam:** pneumatic otoscopy shows a bulging, poorly mobile drum; check the mastoid for swelling, erythema or tenderness [1].",
+    "**Red flags:** postauricular swelling or a pushed-forward pinna (mastoiditis), facial weakness, vertigo, neck stiffness or altered consciousness (intracranial spread) [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Otitis media with effusion:** fluid without acute signs; no antibiotics [1][9].",
+    "**Otitis externa:** canal edema and tragal tenderness; can coexist [1].",
+    "**Myringitis or a red drum from crying or fever:** erythema without bulging or effusion [3].",
+    "**Referred otalgia:** teething, pharyngitis [1].",
+    "**Cholesteatoma and mastoiditis:** chronic or complicated disease [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Clinical diagnosis:** no labs or imaging for uncomplicated AOM [1].",
+    "**Pneumatic otoscopy and tympanometry** confirm effusion [1].",
+    "**Tympanocentesis or culture of fresh otorrhea:** neonates, immunocompromised patients, treatment failure or severe disease [1].",
+    "**CT temporal bone with contrast (and MRI for intracranial disease):** only for suspected complications [1].",
+    "**Accuracy:** diagnosis is often wrong in practice; an AI tool reading smartphone otoscopy videos reached 93.8% sensitivity and 93.5% specificity [14].",
+    "**Hearing test:** for recurrent AOM, persistent effusion or complications [1][9]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm AOM with strict criteria and treat pain in every child [2][3]. Evidence: guideline.",
+    "**Step 2.** Severe or bilateral disease in young children: antibiotics; selected non-severe cases: observation or a wait-and-see prescription, depending on age, severity and laterality [3][2]. Evidence: guideline, level 1 to 2.",
+    "**Step 3.** No improvement in 48 to 72 hours: start antibiotics, or switch to high-dose amoxicillin-clavulanate [1][7]. Evidence: level 2 to 5.",
+    "**Step 4.** Suspected complication: CT, IV antibiotics and otolaryngology [1]. Evidence: level 5.",
+    "**Step 5.** Recurrent AOM (3 in 6 months or 4 in 12 with 1 in the last 6): tubes are considered, but only if effusion is present at evaluation (guideline) [3][9]. Evidence: guideline, level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Pain:** ibuprofen or acetaminophen; topical lidocaine is an option [1].",
+    "**Antibiotics vs placebo:** no effect on pain at 24 hours; fewer children in pain at 2 to 3 days (NNT 20); fewer perforations (NNT 33); one extra adverse event for every 14 treated [4]. Evidence: level 1.",
+    "**Under 2 years:** with stringent diagnosis, amoxicillin-clavulanate cut clinical failure to 16% vs 51% with placebo by day 10 to 12 [5].",
+    "**First line:** high-dose amoxicillin 80 to 90 mg/kg/day in 2 doses; amoxicillin-clavulanate if amoxicillin was used in the past 30 days or there is purulent conjunctivitis [3]. Failure: amoxicillin-clavulanate 90 mg/kg/day (amoxicillin component) with 6.4 mg/kg/day clavulanate in 2 doses [1].",
+    "**Penicillin allergy:** cefdinir 14 mg/kg/day, cefpodoxime 10 mg/kg/day or cefuroxime 30 mg/kg/day; azithromycin or clarithromycin are alternatives; ceftriaxone 50 mg/kg IM or IV for 3 days if oral treatment fails [1][3].",
+    "**Duration:** in children 6 to 23 months, 5 days of amoxicillin-clavulanate failed more often than 10 days (34% vs 16%) with no fewer side effects [6].",
+    "**Wait-and-see prescription:** 62% of parents never filled it vs 13% with a standard prescription, with no difference in fever, pain or unscheduled visits [7].",
+    "**Tubes for recurrent AOM:** in children 6 to 35 months, tubes did not lower the 2-year episode rate (1.48 vs 1.56 per child-year) [8]. Tube otorrhea: topical antibiotic drops only (strong recommendation) [9].",
+    "**Not helpful:** systemic steroids and antihistamines [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology:** recurrent AOM, chronic effusion, complications [1][9].",
+    "**Audiology and speech-language pathology:** hearing loss or language delay [1].",
+    "**Infectious disease and neurosurgery:** intracranial complications [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic BULGE** (Otobrain mnemonic, not from the literature): Bulging drum makes the diagnosis, Under 2 years and bilateral get antibiotics, Look for mastoid signs, Give high-dose amoxicillin, Ease pain first.",
+    "**Pearl:** a red drum alone is not AOM; bulging is the key sign [3][14].",
+    "**Pearl:** antibiotics barely shorten pain; analgesia matters most [4].",
+    "**Pitfall:** 5-day courses in children under 2 [6].",
+    "**Pitfall:** tubes for recurrent AOM without effusion [9]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Higher-valency PCVs:** serotype 35B and other non-vaccine types dominate, so PCV15 and PCV20 may have limited effect on AOM [12].",
+    "**AI otoscopy:** smartphone video classifiers may improve diagnostic accuracy [14].",
+    "**Stewardship:** mastoiditis follows 5.62 per 10,000 AOM episodes; antibiotics lower the odds (OR 0.54) but 2,181 must be treated to prevent one case [13].",
+    "**Evidence gap:** trials come from high-income countries; benefit may differ where complications are common [4]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 14-month-old in day care has 1 day of fever and ear tugging; both drums bulge. She gets ibuprofen and 10 days of high-dose amoxicillin [3][6]. (Composite case.)",
+    "**Atypical:** a 4-year-old treated for AOM has a protruding right ear with postauricular swelling 5 days later. CT shows coalescent mastoiditis; he gets IV antibiotics and otolaryngology care [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

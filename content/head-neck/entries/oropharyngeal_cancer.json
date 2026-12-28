@@ -1,0 +1,286 @@
+{
+ "slug": "oropharyngeal-cancer",
+ "name": "Malignant tumors of the oropharynx",
+ "subsite": 3,
+ "subspecialty": "Head & neck",
+ "icd10": "C10.9",
+ "board_yield": "high",
+ "definition": "Squamous cell carcinoma of the tonsils, base of tongue, soft palate and pharyngeal walls, split by HPV (p16) status into two diseases with separate AJCC 8th edition staging, prognosis and trials.",
+ "refs": [
+  {
+   "key": "chaturvedi2011",
+   "pmid": "21969503",
+   "authors": "Chaturvedi AK, Engels EA, Pfeiffer RM, et al",
+   "title": "Human papillomavirus and rising oropharyngeal cancer incidence in the United States",
+   "journal": "J Clin Oncol",
+   "year": 2011,
+   "design": "Population-based registry study, 271 tumors",
+   "level": "3",
+   "doi": "10.1200/JCO.2011.36.4596",
+   "key_article": true
+  },
+  {
+   "key": "ellington2020",
+   "pmid": "32298244",
+   "authors": "Ellington TD, Henley SJ, Senkomago V, et al",
+   "title": "Trends in Incidence of Cancers of the Oral Cavity and Pharynx - United States 2007-2016",
+   "journal": "MMWR Morb Mortal Wkly Rep",
+   "year": 2020,
+   "design": "US Cancer Statistics registry analysis, 2007 to 2016",
+   "level": "3",
+   "doi": "10.15585/mmwr.mm6915a1"
+  },
+  {
+   "key": "johnson2020",
+   "pmid": "33243986",
+   "authors": "Johnson DE, Burtness B, Leemans CR, et al",
+   "title": "Head and neck squamous cell carcinoma",
+   "journal": "Nat Rev Dis Primers",
+   "year": 2020,
+   "design": "Narrative review (Nat Rev Dis Primers)",
+   "level": "5",
+   "doi": "10.1038/s41572-020-00224-3"
+  },
+  {
+   "key": "ang2010",
+   "pmid": "20530316",
+   "authors": "Ang KK, Harris J, Wheeler R, et al",
+   "title": "Human papillomavirus and survival of patients with oropharyngeal cancer",
+   "journal": "N Engl J Med",
+   "year": 2010,
+   "design": "Secondary analysis of RCT (RTOG 0129), 323 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa0912217",
+   "key_article": true
+  },
+  {
+   "key": "osullivan2016",
+   "pmid": "26936027",
+   "authors": "O'Sullivan B, Huang SH, Su J, et al",
+   "title": "Development and validation of a staging system for HPV-related oropharyngeal cancer by the International Collaboration on Oropharyngeal cancer Network for Staging (ICON-S): a multicentre cohort study",
+   "journal": "Lancet Oncol",
+   "year": 2016,
+   "design": "Multicenter cohort, 1,907 patients (ICON-S)",
+   "level": "3",
+   "doi": "10.1016/S1470-2045(15)00560-4",
+   "key_article": true
+  },
+  {
+   "key": "lydiatt2017",
+   "pmid": "28128848",
+   "authors": "Lydiatt WM, Patel SG, O'Sullivan B, et al",
+   "title": "Head and Neck cancers-major changes in the American Joint Committee on cancer eighth edition cancer staging manual",
+   "journal": "CA Cancer J Clin",
+   "year": 2017,
+   "design": "AJCC 8th edition staging summary",
+   "level": "5",
+   "doi": "10.3322/caac.21389",
+   "key_article": true
+  },
+  {
+   "key": "gillison2019",
+   "pmid": "30449625",
+   "authors": "Gillison ML, Trotti AM, Harris J, et al",
+   "title": "Radiotherapy plus cetuximab or cisplatin in human papillomavirus-positive oropharyngeal cancer (NRG Oncology RTOG 1016): a randomised, multicentre, non-inferiority trial",
+   "journal": "Lancet",
+   "year": 2019,
+   "design": "Noninferiority RCT (RTOG 1016), 849 patients",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(18)32779-X",
+   "key_article": true
+  },
+  {
+   "key": "mehanna2019",
+   "pmid": "30449623",
+   "authors": "Mehanna H, Robinson M, Hartley A, et al",
+   "title": "Radiotherapy plus cisplatin or cetuximab in low-risk human papillomavirus-positive oropharyngeal cancer (De-ESCALaTE HPV): an open-label randomised controlled phase 3 trial",
+   "journal": "Lancet",
+   "year": 2019,
+   "design": "Phase 3 RCT (De-ESCALaTE), 334 patients",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(18)32752-1",
+   "key_article": true
+  },
+  {
+   "key": "ferris2022",
+   "pmid": "34699271",
+   "authors": "Ferris RL, Flamand Y, Weinstein GS, et al",
+   "title": "Phase II Randomized Trial of Transoral Surgery and Low-Dose Intensity Modulated Radiation Therapy in Resectable p16+ Locally Advanced Oropharynx Cancer: An ECOG-ACRIN Cancer Research Group Trial (E3311)",
+   "journal": "J Clin Oncol",
+   "year": 2022,
+   "design": "Phase 2 RCT (E3311), 495 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.21.01752",
+   "key_article": true
+  },
+  {
+   "key": "burtness2025",
+   "pmid": "40493877",
+   "authors": "Burtness B, Flamand Y, Quon H, et al",
+   "title": "Long-Term Follow-Up of E3311, an ECOG-ACRIN Cancer Research Group Phase II Trial of Transoral Surgery and Risk-Based Adjuvant Treatment in Human Papillomavirus-Initiated Oropharynx Cancer",
+   "journal": "J Clin Oncol",
+   "year": 2025,
+   "design": "Phase 2 RCT long-term follow-up (E3311)",
+   "level": "2",
+   "doi": "10.1200/JCO-24-02550"
+  },
+  {
+   "key": "nichols2024",
+   "pmid": "39303189",
+   "authors": "Nichols AC, Theurer J, Prisman E, et al",
+   "title": "Radiotherapy Versus Transoral Robotic Surgery for Oropharyngeal Squamous Cell Carcinoma: Final Results of the ORATOR Randomized Trial",
+   "journal": "J Clin Oncol",
+   "year": 2024,
+   "design": "Phase 2 RCT (ORATOR), 68 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.24.00119",
+   "key_article": true
+  },
+  {
+   "key": "chera2020",
+   "pmid": "32017652",
+   "authors": "Chera BS, Kumar S, Shen C, et al",
+   "title": "Plasma Circulating Tumor HPV DNA for the Surveillance of Cancer Recurrence in HPV-Associated Oropharyngeal Cancer",
+   "journal": "J Clin Oncol",
+   "year": 2020,
+   "design": "Prospective biomarker trial, 115 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.19.02444",
+   "key_article": true
+  },
+  {
+   "key": "burtness2019",
+   "pmid": "31679945",
+   "authors": "Burtness B, Harrington KJ, Greil R, et al",
+   "title": "Pembrolizumab alone or with chemotherapy versus cetuximab with chemotherapy for recurrent or metastatic squamous cell carcinoma of the head and neck (KEYNOTE-048): a randomised, open-label, phase 3 study",
+   "journal": "Lancet",
+   "year": 2019,
+   "design": "Phase 3 RCT (KEYNOTE-048), 882 patients",
+   "level": "2",
+   "doi": "10.1016/S0140-6736(19)32591-7",
+   "key_article": true
+  },
+  {
+   "key": "mehanna2016",
+   "pmid": "27007578",
+   "doi": "10.1056/NEJMoa1514493",
+   "authors": "Mehanna H, Wong WL, McConkey CC, et al",
+   "title": "PET-CT Surveillance versus Neck Dissection in Advanced Head and Neck Cancer",
+   "journal": "N Engl J Med",
+   "year": 2016,
+   "design": "Noninferiority RCT (PET-NECK), 564 patients",
+   "level": "2"
+  },
+  {
+   "key": "tcga2015",
+   "pmid": "25631445",
+   "doi": "10.1038/nature14129",
+   "authors": "Cancer Genome Atlas Network",
+   "title": "Comprehensive genomic characterization of head and neck squamous cell carcinomas",
+   "journal": "Nature",
+   "year": 2015,
+   "design": "Genomic cohort, 279 tumors",
+   "level": "3"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**HPV epidemic:** HPV prevalence in US oropharyngeal cancers rose from 16.3% (1984 to 1989) to 71.7% (2000 to 2004); HPV-positive incidence rose 225% (0.8 to 2.6 per 100,000) while HPV-negative incidence fell 50% [1].",
+    "**Still rising:** tonsil, base of tongue and oropharynx incidence kept increasing from 2007 to 2016 [2].",
+    "**Two diseases:** HPV-positive (mainly HPV-16) and HPV-negative tobacco and alcohol-related cancer [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** HPV E6 and E7 inactivate p53 and Rb, so HPV-positive tumors keep wild-type TP53 and overexpress p16; HPV-negative tumors carry TP53 and CDKN2A loss. HPV-positive tumors often have PIK3CA changes and TRAF3 loss [15].",
+    "**Tissue:** HPV-positive cancer starts in the reticulated crypt epithelium of the palatine and lingual tonsils, so small primaries often hide in crypts while nodes are large and cystic (standard teaching, not from the cited abstracts).",
+    "**Prognosis:** HPV status independently cut the risk of death by 58% (HR 0.42); 3-year survival 82.4% vs 57.1%; risk rose with each pack-year [4]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**HPV-positive (standard teaching):** painless cystic neck mass in a younger, often nonsmoking adult; small tonsil or base of tongue primary.",
+    "**HPV-negative (standard teaching):** sore throat, odynophagia, dysphagia, referred otalgia, trismus (pterygoid invasion), weight loss in an older smoker.",
+    "**Red flags:** an adult with a neck mass over 2 weeks, especially a cystic one, needs evaluation for cancer; never assume a branchial cleft cyst in an adult."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Neck mass (standard teaching):** branchial cleft cyst (diagnosis of exclusion in adults), lymphoma, metastatic skin or thyroid cancer, reactive node.",
+    "**Tonsil asymmetry:** lymphoma, tonsillar hypertrophy, peritonsillar abscess, minor salivary gland tumor.",
+    "**HPV-negative vs HPV-positive:** staging, prognosis and trials differ, so p16 status must be known [5][6]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Exam:** flexible laryngoscopy and palpation of tonsils and base of tongue; FNA of the neck node with p16 or HPV testing (standard practice, not from the cited abstracts).",
+    "**Imaging:** contrast CT or MRI of the neck, PET/CT for stage III to IV, for unknown primary, or after treatment (standard practice).",
+    "**HPV testing:** p16 immunostaining or in situ hybridization [5].",
+    "**p16-negative T (AJCC 8th):** T1 2 cm or less; T2 over 2 to 4 cm; T3 over 4 cm or extension to the lingual surface of the epiglottis; T4a larynx, extrinsic tongue muscle, medial pterygoid, hard palate or mandible; T4b lateral pterygoid, pterygoid plates, lateral nasopharynx, skull base or encased carotid. N and stage groups as for oral cavity [6].",
+    "**p16-positive T (AJCC 8th):** T0 no primary found; T1 to T3 as above; T4 is not split into a and b [5][6].",
+    "**p16-positive clinical N:** N1 ipsilateral nodes 6 cm or less; N2 bilateral or contralateral 6 cm or less; N3 over 6 cm. Clinical stage: I T0-2 N0-1; II T0-2 N2 or T3 N0-2; III T4 or N3; IV M1 [5].",
+    "**p16-positive pathologic N:** pN1 4 or fewer nodes, pN2 5 or more. Pathologic stage: I T0-2 N0-1; II T0-2 N2 or T3-4 N0-1; III T3-4 N2; IV M1 [6]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Confirm cancer and p16 status, then stage with the right system [6][5]. Evidence: consensus.",
+    "**Step 2.** Early disease (T1 to T2, N0 to N1): single modality where possible, either transoral surgery with neck dissection or radiotherapy; survival is equal and side effect profiles differ [11]. Evidence: level 2.",
+    "**Step 3.** Locally advanced: radiotherapy with high-dose cisplatin is standard; cetuximab is inferior even in HPV-positive low-risk disease [7][8]. Evidence: level 2.",
+    "**Step 4.** After chemoradiation, PET/CT at 12 weeks guides neck dissection instead of planned dissection [14]. Evidence: level 2.",
+    "**Step 5.** Recurrent or metastatic: pembrolizumab with platinum and 5-FU, or pembrolizumab alone if PD-L1 CPS is 1 or more [13]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**RTOG 1016:** cetuximab vs cisplatin with radiotherapy (70 Gy in 35 fractions): 5-year survival 77.9% vs 84.6%, locoregional failure 17.3% vs 9.9%, with similar toxicity [7].",
+    "**De-ESCALaTE (low risk, under 10 pack-years):** cisplatin 100 mg/m² on days 1, 22 and 43 vs cetuximab: 2-year survival 97.5% vs 89.4%, no toxicity benefit [8].",
+    "**Transoral surgery and reduced radiation (E3311):** intermediate-risk patients did as well with 50 Gy as 60 Gy (2-year PFS 94.9% vs 96.0%) [9]; at 54 months PFS was 90.6% and survival 95.3%, and N1 patients observed without radiation had late recurrences [10].",
+    "**ORATOR:** radiotherapy vs TORS plus neck dissection: swallowing scores converged by 5 years, no survival difference; more dry mouth with radiation, more pain with surgery [11].",
+    "**Recurrent or metastatic (KEYNOTE-048):** pembrolizumab with chemotherapy improved survival over cetuximab with chemotherapy (median 13.0 vs 10.7 months); pembrolizumab alone in CPS 20 or more, 14.9 vs 10.7 months [13].",
+    "**Doses (trial practice):** pembrolizumab 200 mg every 3 weeks."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Tumor board:** head and neck surgery (TORS), radiation and medical oncology [11].",
+    "**Speech-language pathology** before and after treatment for swallowing; **dental** review before radiotherapy; **nutrition** (standard practice).",
+    "**Smoking cessation:** each pack-year adds risk of death [4]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic p16 FIRST** (Otobrain mnemonic, not from the literature): FNA the node, Identify p16, Right staging system, Single modality when early, Treat advanced disease with cisplatin, not cetuximab.",
+    "**Pearl:** HPV-positive N1 covers any number of ipsilateral nodes up to 6 cm [5].",
+    "**Pearl:** two consecutive positive ctHPV DNA tests predicted recurrence (PPV 94%), and persistently undetectable ctHPV DNA had 100% NPV [12].",
+    "**Pitfall:** de-escalating with cetuximab outside a trial [7][8].",
+    "**Pitfall:** excising a cystic adult neck mass as a branchial cleft cyst without first looking for a primary."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**ctHPV DNA surveillance** detected recurrence a median 3.9 months before biopsy [12].",
+    "**De-intensification** by risk after transoral surgery (E3311) [10].",
+    "**Evidence gap:** de-escalation trials so far have not replaced cisplatin chemoradiation as standard for advanced HPV-positive disease [7][9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 52-year-old nonsmoking man has a 3 cm cystic level IIA node. FNA: p16-positive SCC; PET/CT shows a 1.5 cm right tonsil primary (cT1N1, stage I). TORS with neck dissection or radiotherapy alone are both reasonable [5][11]. (Composite case.)",
+    "**Atypical:** a 68-year-old with 50 pack-years has a p16-negative base of tongue tumor invading the extrinsic tongue muscle with bilateral nodes (T4aN2c, stage IVA). Cisplatin chemoradiation, PET/CT at 12 weeks [6][14]. (Composite case.)"
+   ]
+  }
+ ]
+}

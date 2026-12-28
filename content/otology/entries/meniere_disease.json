@@ -1,0 +1,254 @@
+{
+ "slug": "meniere-disease",
+ "name": "Ménière disease",
+ "subspecialty": "Otology",
+ "icd10": "H81.09",
+ "board_yield": "high",
+ "definition": "Inner ear disorder with episodic vertigo (20 minutes to 12 hours), fluctuating low-frequency sensorineural hearing loss, tinnitus and aural fullness, associated with endolymphatic hydrops.",
+ "refs": [
+  {
+   "key": "basura2020",
+   "pmid": "32267799",
+   "doi": "10.1177/0194599820909438",
+   "authors": "Basura GJ, Adams ME, Monfared A, et al",
+   "title": "Clinical Practice Guideline: Ménière's Disease",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2020,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "lopez2015",
+   "pmid": "25882471",
+   "doi": "10.3233/VES-150549",
+   "authors": "Lopez-Escamez JA, Carey J, Chung WH, et al",
+   "title": "Diagnostic criteria for Menière's disease",
+   "journal": "J Vestib Res",
+   "year": 2015,
+   "design": "International consensus (Bárány Society and others)",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "sp_md",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536955/",
+   "authors": "Bowers E, Winters R",
+   "title": "Meniere Disease",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "adrion2016",
+   "pmid": "26797774",
+   "doi": "10.1136/bmj.h6816",
+   "authors": "Adrion C, Fischer CS, Wagner J, et al",
+   "title": "Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defining trial (BEMED trial)",
+   "journal": "BMJ",
+   "year": 2016,
+   "design": "RCT, 221 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "patel2016",
+   "pmid": "27865535",
+   "doi": "10.1016/S0140-6736(16)31461-1",
+   "authors": "Patel M, Agarwal K, Arshad Q, et al",
+   "title": "Intratympanic methylprednisolone versus gentamicin in patients with unilateral Ménière's disease: a randomised, double-blind, comparative effectiveness trial",
+   "journal": "Lancet",
+   "year": 2016,
+   "design": "Double-blind RCT, 60 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "webster2023g",
+   "pmid": "36847592",
+   "doi": "10.1002/14651858.CD015246.pub2",
+   "authors": "Webster KE, Galbraith K, Lee A, et al",
+   "title": "Intratympanic gentamicin for Ménière's disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2023,
+   "design": "Cochrane review, 5 RCTs (137 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "webster2023s",
+   "pmid": "36827524",
+   "doi": "10.1002/14651858.CD015171.pub2",
+   "authors": "Webster KE, Galbraith K, Harrington-Benton NA, et al",
+   "title": "Systemic pharmacological interventions for Ménière's disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2023,
+   "design": "Cochrane review, 10 RCTs (848 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "lee2023",
+   "pmid": "36825750",
+   "doi": "10.1002/14651858.CD015249.pub2",
+   "authors": "Lee A, Webster KE, George B, et al",
+   "title": "Surgical interventions for Ménière's disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2023,
+   "design": "Cochrane review, 2 RCTs (178 participants)",
+   "level": "1"
+  },
+  {
+   "key": "connor2023",
+   "pmid": "37171493",
+   "doi": "10.1007/s00330-023-09651-8",
+   "authors": "Connor S, Grzeda MT, Jamshidi B, et al",
+   "title": "Delayed post gadolinium MRI descriptors for Meniere's disease: a systematic review and meta-analysis",
+   "journal": "Eur Radiol",
+   "year": 2023,
+   "design": "Diagnostic meta-analysis, 66 studies (3,073 ears)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "wu2024",
+   "pmid": "39329015",
+   "doi": "10.3389/fneur.2024.1471010",
+   "authors": "Wu X, Shui J, Liu C, et al",
+   "title": "Comparative efficacy of intratympanic gentamicin and intratympanic corticosteroid in the treatment of Meniere's disease: a systematic review and meta-analysis",
+   "journal": "Front Neurol",
+   "year": 2024,
+   "design": "Meta-analysis, 12 studies (694 patients)",
+   "level": "2"
+  },
+  {
+   "key": "sharifi2026",
+   "pmid": "41194325",
+   "doi": "10.1097/MAO.0000000000004682",
+   "authors": "Sharifi A, Sajjadi H, Steenerson KK, et al",
+   "title": "Comparing Intratympanic to Surgical Management in Refractory Meniere Disease: A Systematic Review Plus Network Meta-analysis",
+   "journal": "Otol Neurotol",
+   "year": 2026,
+   "design": "Network meta-analysis, 16 studies (853 participants)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "chun2026",
+   "pmid": "42420191",
+   "doi": "10.1002/lary.70736",
+   "authors": "Chun WB, Nguyen SA, Mills JF, et al",
+   "title": "Intervention Outcomes for Meniere's Disease: An Umbrella Review",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Umbrella review",
+   "level": "1",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Prevalence:** 3.5 to 513 per 100,000 worldwide; about 190 per 100,000 in the US; rises from 61 per 100,000 at 18 to 34 years to 440 per 100,000 at 65 or older [3].",
+    "**Who:** mean age at diagnosis 49 to 60; under 3% of cases before 18; mostly White, Northern European ancestry; equal sex or modest female excess [3].",
+    "**Associations:** migraine (OR 1.74), airway allergy (OR 2.27), autoimmune thyroid disease (OR 1.35); familial in 6% to 10% [3].",
+    "**Bilateral disease:** up to 35% at 10 years and 47% at 20 years [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular and genetic:** familial genes (OTOG in up to 33% of familial cases, MYO7A, TECTA, DTNA) affect inner ear extracellular structures; autoinflammatory cytokines (IL-1 beta, TNF-alpha) are raised [3].",
+    "**Tissue:** endolymphatic hydrops is found in 97% of temporal bones with Ménière disease, but also in people without symptoms; it may be a marker rather than the cause [3].",
+    "**Organ:** impaired endolymph absorption by the endolymphatic sac distends the scala media; endolymph flow into the utricle and canals through the valve of Bast may trigger vertigo attacks [3].",
+    "**Course:** fluctuating, then permanent low-frequency sensorineural loss; late drop attacks (Tumarkin crises) from otolith involvement [3]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Definite Ménière disease:** 2 or more spontaneous vertigo attacks of 20 minutes to 12 hours, audiometric low- to mid-frequency sensorineural loss in the ear, and fluctuating hearing loss, tinnitus or fullness in that ear [2][1].",
+    "**Probable:** episodic vertigo or dizziness with fluctuating aural symptoms lasting 20 minutes to 24 hours [2].",
+    "**Exam:** usually normal between attacks [1].",
+    "**Red flags:** vertigo longer than 12 hours or with headache, photophobia or aura (vestibular migraine); progressive or asymmetric loss without episodes (retrocochlear lesion); rapidly progressive bilateral loss (autoimmune) [3]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Vestibular migraine:** most common mimic, younger women [3].",
+    "**Vestibular schwannoma and other retrocochlear lesions:** asymmetric loss; need MRI [3][1].",
+    "**Vestibular neuritis, labyrinthitis, otosyphilis, autoimmune inner ear disease** [3].",
+    "**BPPV and TIA:** seconds-long positional vertigo; vascular risk factors [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Audiometry:** required to document low- to mid-frequency sensorineural loss [1][2].",
+    "**MRI internal auditory canals with contrast:** to exclude retrocochlear lesions in asymmetric loss [1][3].",
+    "**Delayed gadolinium MRI for hydrops:** perilymphatic enhancement plus hydrops gave 87% sensitivity and 91% specificity [9].",
+    "**Vestibular tests:** cervical VEMP abnormal in about 76% and ocular VEMP in about 70%; electrocochleography abnormal in 55% to 68% [3]. Not needed for diagnosis [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Diagnose clinically with audiometry; image when hearing is asymmetric [1][2]. Evidence: guideline.",
+    "**Step 2.** Educate; limit salt, caffeine and alcohol; treat attacks with short-term vestibular suppressants [1][3]. Evidence: guideline, observational.",
+    "**Step 3.** Maintenance: diuretics or betahistine may be offered [1][7]. Evidence: level 1, low certainty.",
+    "**Step 4.** Refractory, hearing to protect: intratympanic steroid [5][1]. Evidence: level 2.",
+    "**Step 5.** Still refractory: intratympanic gentamicin, endolymphatic sac surgery, vestibular nerve section, or labyrinthectomy if hearing is nonserviceable [1][11]. Evidence: level 2 to 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Diet:** sodium 1,500 to 2,300 mg a day, limit caffeine and alcohol; no trials show this prevents attacks [3].",
+    "**Diuretics:** hydrochlorothiazide with triamterene, or spironolactone, are common first-line options [3]; trial evidence is very low certainty [7].",
+    "**Betahistine (BEMED):** 24 mg twice daily or 48 mg three times daily did not reduce attacks vs placebo over 9 months; all groups improved [4]. Not FDA approved [3].",
+    "**Intratympanic methylprednisolone vs gentamicin:** attacks in the final 6 months of follow-up fell 90% vs 87%, no significant difference [5].",
+    "**Gentamicin vs steroid (pooled):** better vertigo control with gentamicin (RR 1.36), better hearing with steroid [10]. Gentamicin vs placebo is very low certainty [6].",
+    "**Umbrella review:** gentamicin controls vertigo in 89% but 23% report worse hearing; sac decompression 75% to 82% early control that declines [12].",
+    "**Vestibular nerve section:** better hearing than gentamicin (PTA 16.9 dB) with similar vertigo control [11].",
+    "**Surgery evidence:** RCTs of tubes and sac surgery are too small for conclusions [8]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otology or neurotology:** refractory disease, ablative treatment [1].",
+    "**Audiology:** serial audiograms, hearing aids; cochlear implants for profound loss [12].",
+    "**Vestibular therapy, neurology (migraine), dietitian, mental health** [3][1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic VERTIGO-20** (Otobrain mnemonic, not from the literature): Vertigo 20 minutes to 12 hours, Ear fullness, Roaring tinnitus, Tone loss low frequency, Image if asymmetric, Gentamicin last, Others (migraine) first excluded.",
+    "**Pearl:** no audiogram, no definite Ménière disease [2].",
+    "**Pearl:** drop attacks without loss of consciousness are highly specific for Ménière disease [3].",
+    "**Pitfall:** missing vestibular migraine, the commonest mimic [3].",
+    "**Pitfall:** ablating the only or better hearing ear; bilateral disease develops in a third or more [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Hydrops MRI:** good accuracy, including in cochlear-only disease [9].",
+    "**Network comparisons:** vestibular nerve section and gentamicin lead for vertigo control [11].",
+    "**Autoinflammation:** cytokine profiles and TNF-alpha blockade are being studied [3].",
+    "**Evidence gap:** large placebo responses (BEMED) and tiny surgical trials mean most treatments lack high-certainty proof [4][8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 52-year-old has 3 episodes of spinning vertigo lasting 2 to 4 hours with roaring tinnitus and fullness in the left ear; the audiogram shows left low-frequency sensorineural loss and MRI is normal. She starts sodium restriction and a diuretic [2][1]. (Composite case.)",
+    "**Atypical:** a 66-year-old with 15 years of right Ménière disease falls suddenly without warning or loss of consciousness (Tumarkin crisis); his left ear now fluctuates too. Ablation is deferred and intratympanic steroid chosen [3][5]. (Composite case.)"
+   ]
+  }
+ ]
+}

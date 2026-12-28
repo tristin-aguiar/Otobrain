@@ -1,0 +1,229 @@
+{
+ "slug": "otitis-externa",
+ "name": "Otitis externa",
+ "subspecialty": "Otology",
+ "icd10": "H60.9",
+ "board_yield": "high",
+ "definition": "Diffuse inflammation of the external ear canal, usually bacterial (P aeruginosa, S aureus), with pain on tragal pressure; necrotizing otitis externa is its skull-base extension in immunocompromised patients.",
+ "refs": [
+  {
+   "key": "aaohns2014",
+   "pmid": "24491310",
+   "doi": "10.1177/0194599813517083",
+   "authors": "Rosenfeld RM, Schwartz SR, Cannon CR, et al",
+   "title": "Clinical practice guideline: acute otitis externa",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2014,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "sp_oe",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556055/",
+   "authors": "Medina-Blasini Y, Sharman T",
+   "title": "Otitis Externa",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "sp_noe",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556138/",
+   "authors": "Hohman MH, Kelley C",
+   "title": "Necrotizing (Malignant) Otitis Externa",
+   "journal": "StatPearls",
+   "year": 2023,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "kaushik2010",
+   "pmid": "20091565",
+   "doi": "10.1002/14651858.CD004740.pub2",
+   "authors": "Kaushik V, Malik T, Saeed SR",
+   "title": "Interventions for acute otitis externa",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2010,
+   "design": "Cochrane review, 19 RCTs (3,382 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "ditraglia2023",
+   "pmid": "37550850",
+   "doi": "10.1111/coa.14084",
+   "authors": "Di Traglia R, Tudor-Green B, Muzaffar J, et al",
+   "title": "Antibiotics versus non-antibiotic treatments for acute otitis externa: A systematic review and meta-analysis",
+   "journal": "Clin Otolaryngol",
+   "year": 2023,
+   "design": "Systematic review and meta-analysis, 17 RCTs",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "lodhi2024",
+   "pmid": "38644734",
+   "doi": "10.1017/S0022215124000513",
+   "authors": "Lodhi S, Dodgson K, Dykes M, et al",
+   "title": "Diagnostic criteria and core outcome set development for necrotising otitis externa: the COSNOE Delphi consensus study",
+   "journal": "J Laryngol Otol",
+   "year": 2024,
+   "design": "Delphi consensus",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "lodhi2023",
+   "pmid": "37767726",
+   "doi": "10.1017/S0022215123001664",
+   "authors": "Lodhi S, Timms S, Stapleton E",
+   "title": "A systematic review of antimicrobial treatment regimens and their outcomes in necrotising otitis externa",
+   "journal": "J Laryngol Otol",
+   "year": 2024,
+   "design": "Systematic review",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "laidlaw2026",
+   "pmid": "41893827",
+   "doi": "10.3390/tomography12030032",
+   "authors": "Laidlaw M, Reid M, Rajiv S, et al",
+   "title": "Diagnostic Test Accuracy and Semi-Quantitative Metrics of 18F-FDG PET in Assessing Treatment Response in Skull Base Osteomyelitis and Necrotising Otitis Externa: A Systematic Review and Meta-Analysis",
+   "journal": "Tomography",
+   "year": 2026,
+   "design": "Diagnostic meta-analysis, 8 studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "lee2021",
+   "pmid": "34033120",
+   "doi": "10.1002/14651858.CD009289.pub2",
+   "authors": "Lee A, Tysome JR, Saeed SR",
+   "title": "Topical azole treatments for otomycosis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2021,
+   "design": "Cochrane review, 4 RCTs (559 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "hussain2026",
+   "pmid": "41373129",
+   "doi": "10.1097/MAO.0000000000004684",
+   "authors": "Hussain S, Philteos J, Kim H, et al",
+   "title": "Management of Otomycosis: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+   "journal": "Otol Neurotol",
+   "year": 2026,
+   "design": "Meta-analysis, 15 RCTs (2,309 patients)",
+   "level": "1",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Lifetime risk:** about 10% of people; 95% of cases are acute; peak age 7 to 14; uncommon under age 2; no sex difference; most cases in summer and humid climates [2].",
+    "**Risk factors:** swimming (about 5 times the risk), humidity, cotton swabs, earplugs and hearing aids, eczema or psoriasis, narrow canals, cerumen impaction, radiotherapy and immune compromise [2].",
+    "**Necrotizing otitis externa (NOE):** 0.221 to 1.19 cases per 100,000; mostly men over 60 with diabetes or other immune compromise; rising with an aging, more diabetic population [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** cerumen is acidic and water-repellent; epithelial injury, loss of wax and moisture raise canal pH and let bacteria grow [2].",
+    "**Microbial:** P aeruginosa and S aureus dominate; often polymicrobial; fungi (Aspergillus, Candida) are uncommon causes [2]. Diffuse acute disease is almost always bacterial [1].",
+    "**Tissue:** in the bony canal, thin skin sits on periosteum, so pain is out of proportion to the findings [2].",
+    "**Organ (NOE):** in diabetes, small-vessel disease, immune dysfunction and higher cerumen pH let infection cross the fissures of Santorini and the osteocartilaginous junction to the skull base, cranial nerves VII, IX to XII and the venous sinuses [3]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** itch, then pain worse with tragal pressure or pinna traction, otorrhea, fullness and hearing loss [2].",
+    "**Exam:** red, swollen canal with yellow, white or gray debris; severity graded mild (itch, mild edema), moderate (partial occlusion) or severe (complete occlusion, intense pain, nodes, fever) [2].",
+    "**Modifying factors:** nonintact drum or tube, diabetes, immune compromise, prior radiotherapy [1].",
+    "**Red flags (NOE):** relentless night pain and otorrhea despite drops, granulation tissue at the bony-cartilaginous junction, facial palsy (21% of cases); fever is rare [3]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**AOM with perforation:** if unsure, treat both [2].",
+    "**Otomycosis:** itch, fungal debris or spores [2][10].",
+    "**Contact dermatitis, psoriasis, furunculosis** [2].",
+    "**Herpes zoster oticus (Ramsay Hunt):** vesicles, facial palsy [2].",
+    "**TMJ disorder, foreign body, canal carcinoma** [2]. Carcinoma can coexist with NOE [3]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Clinical diagnosis:** no labs or culture for uncomplicated diffuse disease [2][1].",
+    "**Culture:** recurrent, resistant or immunocompromised cases [2].",
+    "**Suspected NOE:** ESR and CRP (also to track response), glucose, culture before antibiotics, and canal biopsy to exclude cancer or cholesteatoma [3].",
+    "**NOE diagnostic criteria (COSNOE consensus):** canal edema, otorrhea, granulation, pain (often nocturnal), CT and MRI findings, failure of 2 or more weeks of treatment and at least 1 immune risk factor; cancer excluded on histology [6].",
+    "**Imaging:** CT shows bony erosion; MRI maps soft tissue, cranial nerve and intracranial spread [3]. FDG PET for treatment response: pooled sensitivity 95.2%, specificity 89.1% [8]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Separate diffuse acute otitis externa from mimics, assess pain and look for host factors [1]. Evidence: guideline.",
+    "**Step 2.** Uncomplicated: topical drops, analgesia, and aural toilet or a wick if the canal is blocked [1]. Evidence: guideline, level 1.",
+    "**Step 3.** Known or possible perforation or tube: non-ototoxic drops (quinolone) [1][2]. Evidence: guideline.",
+    "**Step 4.** No response in 48 to 72 hours: confirm the diagnosis, clean the canal, culture, consider fungus [1]. Evidence: guideline.",
+    "**Step 5.** Spread beyond the canal or high-risk host: systemic antibiotics; suspected NOE: urgent otolaryngology, imaging and biopsy [1][3]. Evidence: guideline, level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Analgesia:** acetaminophen or an NSAID; short opioid course only for severe pain (strong recommendation) [1][2].",
+    "**Topical drops:** antibiotic-steroid drops beat placebo (OR 11); no clinically meaningful difference between topical agents; acetic acid alone was less effective at 2 and 3 weeks [4]. Evidence: level 1.",
+    "**Non-antibiotic drops:** antiseptic, steroid and antibiotic monotherapies had similar cure rates [5]. Evidence: level 1.",
+    "**Doses:** ofloxacin 5 drops twice daily; ciprofloxacin-hydrocortisone 3 drops twice daily; neomycin-polymyxin B-hydrocortisone 3 to 4 drops 4 times daily (intact drum only); 65% to 90% resolve in 7 to 10 days [2].",
+    "**No oral antibiotics** for uncomplicated disease (strong recommendation) [1].",
+    "**Otomycosis:** topical azoles (clotrimazole most used); pooled eradication 73.6% across topical therapies [10]; azole comparisons are very uncertain [9].",
+    "**NOE:** systemic antipseudomonal therapy, usually a fluoroquinolone, with tight glucose control and debridement; surgery for sequestrum or abscess [3]. Most published patients got inpatient IV fluoroquinolone; no data link regimen to outcome [7]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology:** complete canal occlusion, no response by 72 hours, suspected NOE [2].",
+    "**NOE team:** infectious disease, endocrinology (glucose), radiology and nuclear medicine, sometimes neurosurgery [3][6]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic WICK** (Otobrain mnemonic, not from the literature): Wash out (aural toilet), Insert a wick if swollen shut, Choose quinolone if the drum may be open, Keep oral antibiotics for spread or high-risk hosts.",
+    "**Pearl:** drops fail most often because they do not reach the canal; teach the patient and clean or wick the ear [1].",
+    "**Pearl:** granulation at the bony-cartilaginous junction in an older diabetic patient is NOE until proven otherwise [3].",
+    "**Pitfall:** aminoglycoside drops through an unseen perforation [1][2].",
+    "**Pitfall:** stopping NOE treatment because the pain is gone; follow ESR or CRP [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**NOE standards:** consensus diagnostic criteria and a core outcome set to make studies comparable [6].",
+    "**PET for response:** FDG PET is good at ruling out persisting infection (negative likelihood ratio 0.05) [8].",
+    "**Antibiotic stewardship:** antiseptic and steroid drops work as well as antibiotic drops [5].",
+    "**Evidence gap:** NOE treatment duration and regimen lack prospective trials; AOE trials are low quality and no trial tested ear cleaning [7][4]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 12-year-old swimmer has 2 days of ear pain worse when the tragus is pressed; the canal is red and swollen with debris and the drum is not seen. She gets ofloxacin drops, a wick and ibuprofen [2][1]. (Composite case.)",
+    "**Atypical:** a 74-year-old man with poorly controlled diabetes has 6 weeks of night pain despite drops, canal floor granulations and new facial weakness. ESR is high; CT shows skull base erosion; biopsy excludes cancer. He starts IV antipseudomonal antibiotics [3][6]. (Composite case.)"
+   ]
+  }
+ ]
+}

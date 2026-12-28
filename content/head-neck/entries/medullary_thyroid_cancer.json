@@ -1,0 +1,216 @@
+{
+ "slug": "medullary-thyroid-carcinoma",
+ "name": "Medullary thyroid cancer",
+ "subsite": 8,
+ "subspecialty": "Head & neck",
+ "icd10": "C73",
+ "board_yield": "high",
+ "definition": "Medullary thyroid carcinoma, a C-cell cancer that secretes calcitonin and CEA; about a quarter is hereditary (MEN2, RET), it does not take up iodine, and surgery is the main cure.",
+ "refs": [
+  {
+   "key": "wells2015",
+   "pmid": "25810047",
+   "authors": "Wells SA, Asa SL, Dralle H, et al",
+   "title": "Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma",
+   "journal": "Thyroid",
+   "year": 2015,
+   "design": "ATA clinical practice guideline (67 recommendations)",
+   "level": "Guideline",
+   "doi": "10.1089/thy.2014.0335",
+   "key_article": true
+  },
+  {
+   "key": "trimboli2023",
+   "pmid": "36877452",
+   "authors": "Trimboli P, Mian C, Piccardo A, et al",
+   "title": "Diagnostic tests for medullary thyroid carcinoma: an umbrella review",
+   "journal": "Endocrine",
+   "year": 2023,
+   "design": "Umbrella review of 23 systematic reviews",
+   "level": "1",
+   "doi": "10.1007/s12020-023-03326-6",
+   "key_article": true
+  },
+  {
+   "key": "meijer2010",
+   "pmid": "19563448",
+   "authors": "Meijer JA, le Cessie S, van den Hout WB, et al",
+   "title": "Calcitonin and carcinoembryonic antigen doubling times as prognostic factors in medullary thyroid carcinoma: a structured meta-analysis",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": 2010,
+   "design": "Individual-data meta-analysis, 10 studies",
+   "level": "2",
+   "doi": "10.1111/j.1365-2265.2009.03666.x",
+   "key_article": true
+  },
+  {
+   "key": "pelizzo2015",
+   "pmid": "24064755",
+   "authors": "Pelizzo MR, Torresan F, Boschin IM, et al",
+   "title": "Early, Prophylactic Thyroidectomy in Hereditary Medullary Thyroid Carcinoma: A 26-year Monoinstitutional Experience",
+   "journal": "Am J Clin Oncol",
+   "year": 2015,
+   "design": "Single-institution series, 31 RET carriers",
+   "level": "4",
+   "doi": "10.1097/COC.0b013e3182a78fec",
+   "key_article": true
+  },
+  {
+   "key": "dibenedetto2024",
+   "pmid": "39839784",
+   "authors": "Di Benedetto G, Barca I, De Gregorio L, et al",
+   "title": "Medullary thyroid cancer in MEN2 pediatric/adolescent carriers of RET mutation: genotype/phenotype correlation and outcome in a retrospective series of 23 patients",
+   "journal": "Front Oncol",
+   "year": 2024,
+   "design": "Retrospective series, 23 pediatric RET carriers",
+   "level": "4",
+   "doi": "10.3389/fonc.2024.1464890"
+  },
+  {
+   "key": "wirth2020",
+   "pmid": "32846061",
+   "authors": "Wirth LJ, Sherman E, Robinson B, et al",
+   "title": "Efficacy of Selpercatinib in RET-Altered Thyroid Cancers",
+   "journal": "N Engl J Med",
+   "year": 2020,
+   "design": "Phase 1-2 trial (LIBRETTO-001)",
+   "level": "3",
+   "doi": "10.1056/NEJMoa2005651",
+   "key_article": true
+  },
+  {
+   "key": "hadoux2023",
+   "pmid": "37870969",
+   "authors": "Hadoux J, Elisei R, Brose MS, et al",
+   "title": "Phase 3 Trial of Selpercatinib in Advanced RET-Mutant Medullary Thyroid Cancer",
+   "journal": "N Engl J Med",
+   "year": 2023,
+   "design": "Phase 3 RCT (LIBRETTO-531), 291 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa2309719",
+   "key_article": true
+  },
+  {
+   "key": "elisei2013",
+   "pmid": "24002501",
+   "authors": "Elisei R, Schlumberger MJ, Müller SP, et al",
+   "title": "Cabozantinib in progressive medullary thyroid cancer",
+   "journal": "J Clin Oncol",
+   "year": 2013,
+   "design": "Phase 3 RCT (EXAM), 330 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.2012.48.4659",
+   "key_article": true
+  },
+  {
+   "key": "wells2012",
+   "pmid": "22025146",
+   "authors": "Wells SA, Robinson BG, Gagel RF, et al",
+   "title": "Vandetanib in patients with locally advanced or metastatic medullary thyroid cancer: a randomized, double-blind phase III trial",
+   "journal": "J Clin Oncol",
+   "year": 2012,
+   "design": "Phase 3 RCT (ZETA), 331 patients",
+   "level": "2",
+   "doi": "10.1200/JCO.2011.35.5040",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Frequency (standard teaching):** about 1% to 2% of thyroid cancers in the US; about 75% sporadic and 25% hereditary.",
+    "**Hereditary forms:** MEN2A (MTC, pheochromocytoma, hyperparathyroidism), MEN2B (MTC, pheochromocytoma, marfanoid habitus, mucosal neuromas, intestinal ganglioneuromatosis) [5].",
+    "**Genotype-risk link:** in 31 RET carriers, MTC was found in 100% with codon 634 and in 60% with codon 618 at prophylactic surgery [4]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Cell of origin (standard teaching):** parafollicular C cells (neural crest), which secrete calcitonin and CEA; not TSH-dependent and do not take up iodine.",
+    "**RET:** RET mutations occur in about 70% of MTC (germline in hereditary, somatic in many sporadic tumors) [6].",
+    "**ATA RET risk (standard teaching):** highest risk M918T (MEN2B); high risk C634 and A883F; moderate risk other codons.",
+    "**Progression (standard teaching):** C-cell hyperplasia to multifocal bilateral MTC in hereditary disease; early spread to central and lateral nodes."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Sporadic (standard teaching):** solitary nodule in the upper thyroid, often with nodes at diagnosis; diarrhea or flushing from high calcitonin in advanced disease.",
+    "**Hereditary:** found by RET screening of relatives, or by bilateral disease in a young patient; MEN2B face (bumpy lips and tongue) (standard teaching).",
+    "**Red flags:** high calcitonin, diarrhea, bone pain, adrenal mass (standard teaching)."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Other thyroid nodules and cancers:** follicular neoplasm, papillary carcinoma, anaplastic carcinoma; MTC may be called follicular neoplasm or suspicious on cytology [2].",
+    "**Raised calcitonin without MTC:** kidney failure, proton pump inhibitors, hypercalcemia, C-cell hyperplasia, other neuroendocrine tumors (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Calcitonin is the most reliable marker;** stimulation tests add nothing; ultrasound sensitivity is suboptimal; cytology detects MTC in just over half of cases, so measure calcitonin in the FNA washout [2].",
+    "**Before surgery:** serum calcitonin and CEA, neck ultrasound, germline RET testing in every patient, and exclude pheochromocytoma (plasma or urine metanephrines) and hyperparathyroidism (calcium) [1].",
+    "**Extent imaging (standard practice):** CT chest and liver MRI, bone imaging when calcitonin is over about 500 pg/mL or nodes are extensive.",
+    "**Staging (AJCC 8th, table from the AJCC manual, check against the source):** T and N as for differentiated thyroid cancer, no age split; I T1N0; II T2-T3 N0; III T1-T3 N1a; IVA T4a any N or T1-T3 N1b; IVB T4b; IVC M1 [1].",
+    "**Pathology (standard teaching):** calcitonin, chromogranin and CEA positive, thyroglobulin negative; amyloid stroma."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Pheochromocytoma first: if present, remove it before thyroid surgery [1]. Evidence: guideline.",
+    "**Step 2.** No lateral nodes or distant disease: total thyroidectomy with central (level VI) neck dissection [1]. Evidence: guideline.",
+    "**Step 3.** Lateral nodes on imaging: add lateral neck dissection (II to V) [1]. Evidence: guideline.",
+    "**Step 4.** RET carrier: prophylactic thyroidectomy timed by codon risk, in the first year of life for M918T and by age 5 for C634, with central dissection only when needed (ages from the ATA guideline, check against the source) [1][4]. Evidence: guideline.",
+    "**Step 5.** After surgery: calcitonin and CEA at about 3 months, then follow doubling times [3]. Evidence: level 2.",
+    "**Step 6.** Progressive metastatic disease: RET-selective inhibitor (selpercatinib) when RET-mutant; cabozantinib or vandetanib otherwise [7][8][9]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Doubling time:** calcitonin and CEA doubling time under 1 year predicts death (HR 21.5 for calcitonin) and recurrence; CEA doubling time predicts better than calcitonin [3].",
+    "**Selpercatinib (LIBRETTO-001):** response 73% in treatment-naive and 69% in pretreated RET-mutant MTC; 1-year PFS 92% and 82% [6].",
+    "**LIBRETTO-531:** selpercatinib vs cabozantinib or vandetanib: 12-month PFS 86.8% vs 65.7% (HR 0.28), response 69.4% vs 38.8%, discontinuation for adverse events 4.7% vs 26.8% [7].",
+    "**Cabozantinib (EXAM):** 140 mg daily, PFS 11.2 vs 4.0 months (HR 0.28) [8]. **Vandetanib (ZETA):** 300 mg daily, PFS HR 0.46 [9].",
+    "**No role (standard teaching):** radioiodine and TSH suppression do not treat MTC; levothyroxine is replacement only.",
+    "**Prophylactic surgery:** none of 21 carriers with MTC found at prophylactic thyroidectomy had nodal disease, with no permanent nerve palsy [4]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Genetics** (RET testing and cascade screening of relatives), **endocrinology** (pheochromocytoma, hyperparathyroidism), **medical oncology** [1][5].",
+    "**Pediatric surgery and anesthesia** for prophylactic thyroidectomy in children (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic C-CELL** (Otobrain mnemonic, not from the literature): Calcitonin and CEA, Check for pheochromocytoma first, Every patient gets RET testing, Level VI dissection always, Lacks iodine uptake.",
+    "**Pearl:** rule out pheochromocytoma before any MTC surgery [1].",
+    "**Pearl:** CEA doubling time is the stronger prognostic marker [3].",
+    "**Pitfall:** relying on cytology alone; send calcitonin in the FNA washout [2].",
+    "**Pitfall:** giving radioiodine for MTC."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Selective RET inhibitors** replaced multikinase inhibitors as first line for RET-mutant disease [7].",
+    "**Pediatric carriers:** disease events in 52.6% of children with MTC at surgery, supporting surgery before cancer develops [5].",
+    "**Evidence gap:** no overall survival benefit has yet been shown for multikinase inhibitors [9]; long-term RET inhibitor resistance is not yet characterized [7]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 52-year-old woman has a 2 cm upper-pole nodule, FNA suspicious, calcitonin 850 pg/mL, germline RET negative, metanephrines normal. Total thyroidectomy with central and lateral neck dissection: T2 N1b, stage IVA [1]. (Composite case.)",
+    "**Atypical:** a 4-year-old with a RET C634 mutation found by family screening has normal calcitonin. Prophylactic total thyroidectomy shows a 2 mm focus of MTC [4]. (Composite case.)"
+   ]
+  }
+ ]
+}

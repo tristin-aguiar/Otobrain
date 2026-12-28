@@ -1,0 +1,257 @@
+{
+ "slug": "eustachian-tube-dysfunction",
+ "name": "Eustachian tube dysfunction",
+ "subspecialty": "Otology",
+ "icd10": "H69.90",
+ "board_yield": "high",
+ "definition": "Failure of the Eustachian tube to open, regulate pressure or close properly; phenotypes are dilatory (obstructive), baro-challenge-induced and patulous.",
+ "refs": [
+  {
+   "key": "sp_etd",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555908/",
+   "authors": "Sutton AE, Ng J",
+   "title": "Eustachian Tube Physiology and Dysfunction",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "schilder2015",
+   "pmid": "26347263",
+   "doi": "10.1111/coa.12475",
+   "authors": "Schilder AG, Bhutta MF, Butler CC, et al",
+   "title": "Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis",
+   "journal": "Clin Otolaryngol",
+   "year": 2015,
+   "design": "International expert consensus",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "tucci2019",
+   "pmid": "31161864",
+   "doi": "10.1177/0194599819848423",
+   "authors": "Tucci DL, McCoul ED, Rosenfeld RM, et al",
+   "title": "Clinical Consensus Statement: Balloon Dilation of the Eustachian Tube",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2019,
+   "design": "AAO-HNSF clinical consensus statement (Delphi)",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "swords2025",
+   "pmid": "40008607",
+   "doi": "10.1002/14651858.CD013429.pub2",
+   "authors": "Swords C, Smith ME, Patel A, et al",
+   "title": "Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 9 RCTs (684 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "poe2018",
+   "pmid": "28940574",
+   "doi": "10.1002/lary.26827",
+   "authors": "Poe D, Anand V, Dean M, et al",
+   "title": "Balloon dilation of the eustachian tube for dilatory dysfunction: A randomized controlled trial",
+   "journal": "Laryngoscope",
+   "year": 2018,
+   "design": "Multicenter RCT, 2:1, 211 analyzed",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "meyer2018",
+   "pmid": "29912819",
+   "doi": "10.1097/MAO.0000000000001853",
+   "authors": "Meyer TA, O'Malley EM, Schlosser RJ, et al",
+   "title": "A Randomized Controlled Trial of Balloon Dilation as a Treatment for Persistent Eustachian Tube Dysfunction With 1-Year Follow-Up",
+   "journal": "Otol Neurotol",
+   "year": 2018,
+   "design": "Multicenter RCT, 60 participants",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "raj2026",
+   "pmid": "40944547",
+   "doi": "10.1002/lary.70131",
+   "authors": "Raj P, Karanth TK, Poe D",
+   "title": "Balloon Dilation of the Eustachian Tube for Adults With Chronic Obstructive Eustachian Tube Dysfunction: A Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2026,
+   "design": "Meta-analysis of RCTs",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "mccoul2012",
+   "pmid": "22374681",
+   "doi": "10.1002/lary.23223",
+   "authors": "McCoul ED, Anand VK, Christos PJ",
+   "title": "Validating the clinical assessment of eustachian tube dysfunction: The Eustachian Tube Dysfunction Questionnaire (ETDQ-7)",
+   "journal": "Laryngoscope",
+   "year": 2012,
+   "design": "Validation study, 75 patients",
+   "level": "3",
+   "key_article": true
+  },
+  {
+   "key": "llewellyn2014",
+   "pmid": "25029951",
+   "doi": "10.3310/hta18460",
+   "authors": "Llewellyn A, Norman G, Harden M, et al",
+   "title": "Interventions for adult Eustachian tube dysfunction: a systematic review",
+   "journal": "Health Technol Assess",
+   "year": 2014,
+   "design": "Systematic review (HTA), 19 studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "juszczak2019",
+   "pmid": "30644666",
+   "doi": "10.1002/alr.22275",
+   "authors": "Juszczak H, Aubin-Pouliot A, Sharon JD, et al",
+   "title": "Sinonasal risk factors for eustachian tube dysfunction: Cross-sectional findings from NHANES 2011-2012",
+   "journal": "Int Forum Allergy Rhinol",
+   "year": 2019,
+   "design": "Cross-sectional (NHANES), 1,253 adults",
+   "level": "3"
+  },
+  {
+   "key": "khan2026",
+   "pmid": "41776716",
+   "doi": "10.1177/19160216251407935",
+   "authors": "Khan U, Nam YSJ, MacKay C, et al",
+   "title": "Balloon Dilation for Chronic Eustachian Tube Dysfunction Under Local and General Anesthesia: A Systematic Review and Meta-Analysis",
+   "journal": "J Otolaryngol Head Neck Surg",
+   "year": 2026,
+   "design": "Systematic review and meta-analysis, 6 studies",
+   "level": "2"
+  },
+  {
+   "key": "pak2025",
+   "pmid": "39666743",
+   "doi": "10.1097/MAO.0000000000004373",
+   "authors": "Pak KY, Cutri RM, Nadeem W, et al",
+   "title": "GLP-1 Receptor Agonist Induced Eustachian Tube Dysfunction: Database and Systematic Review of Otolaryngologic Adverse Events",
+   "journal": "Otol Neurotol",
+   "year": 2025,
+   "design": "Case report, FAERS database and systematic review",
+   "level": "4"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Adults:** about 4.6% of US adults (nearly 11 million); more common with age and in men [1].",
+    "**Adolescents:** obstructive ETD in about 4.4% of US 12- to 19-year-olds [1].",
+    "**Associations:** persistent cold or flu (OR 2.15) and hay fever (OR 1.71) were linked to abnormal tympanometry in NHANES [10].",
+    "**Transient ETD** with colds, flying or diving is near universal and self-limited [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Normal function:** the cartilaginous tube is closed at rest and opens with swallowing and yawning through the tensor veli palatini; it ventilates, drains and protects the middle ear [1].",
+    "**Cellular:** in chronic inflammation the mucosa shows edema, goblet cell hyperplasia and poor mucociliary clearance [1].",
+    "**Dilatory (obstructive):** mucosal edema (URI, allergy, sinusitis), adenoids, cleft palate or a nasopharyngeal mass block opening; mucosa absorbs middle ear gas, so negative pressure retracts the drum and draws in effusion [1].",
+    "**Baro-challenge:** the tube cannot open fast enough for flying or diving; exam is normal between challenges [1][2].",
+    "**Patulous:** the tube stays open at rest after loss of peritubal tissue (weight loss, dehydration), so voice and breathing are heard in the ear [1].",
+    "**Children:** a shorter, more horizontal, immature tube explains higher rates of effusion and otitis media [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Symptoms:** aural fullness or pressure, popping, muffled hearing, tinnitus, pain [1][2].",
+    "**Patulous clues:** autophony of voice and breathing, better lying down or with a cold; the drum moves with breathing [1].",
+    "**Exam (dilatory):** retracted drum, reduced mobility or effusion [1].",
+    "**Red flag:** persistent unilateral ETD or effusion in an adult needs nasopharyngoscopy to exclude a mass, including nasopharyngeal carcinoma [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Nasopharyngeal mass:** unilateral effusion in an adult [1].",
+    "**Temporomandibular disorder:** fullness with jaw pain [1].",
+    "**Inner ear disease (Ménière disease, sudden hearing loss):** fullness with sensorineural loss or vertigo [1].",
+    "**Superior semicircular canal dehiscence:** autophony that mimics patulous ETD [1].",
+    "**Otitis media with effusion and adhesive otitis:** downstream results of dilatory ETD [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**No gold standard:** diagnosis combines history, otoscopy, tympanometry, audiometry and nasal endoscopy [1][2].",
+    "**Tympanometry:** type C supports negative pressure; type B means effusion; normal results do not exclude baro-challenge ETD [1].",
+    "**ETDQ-7:** 7-item symptom score; internal consistency 0.71, test-retest 0.78; separates ETD from controls but does not diagnose ETD on its own [8][1].",
+    "**Valsalva:** a successful Valsalva is neither sensitive nor specific [1].",
+    "**Tubomanometry and sonotubometry:** tertiary centers only [1].",
+    "**Imaging:** not routine; CT or MRI for suspected masses or skull base disease [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Name the phenotype (dilatory, baro-challenge or patulous); they need different treatment [2][1]. Evidence: consensus.",
+    "**Step 2.** Acute (under 3 months): observe, autoinflate, treat the nose [1]. Evidence: level 5.",
+    "**Step 3.** Chronic (over 3 months) or troublesome: specialist assessment with endoscopy, tympanometry and audiometry [1][3]. Evidence: consensus.",
+    "**Step 4.** Refractory dilatory ETD in adults: balloon dilation or tympanostomy tube [3][4]. Evidence: level 1, low certainty.",
+    "**Step 5.** Patulous ETD: stop decongestants, hydrate, address weight loss; never balloon dilate [1]. Evidence: level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Medical therapy:** a single RCT found nasal steroids did not improve symptoms or middle ear function; decongestants give only very short-term benefit [9]. Treat allergy for its own sake [1].",
+    "**Avoid:** prolonged topical decongestants (rhinitis medicamentosa) and antibiotics [1].",
+    "**Balloon dilation vs medical care (Poe RCT):** normal tympanogram at 6 weeks in 51.8% vs 13.9%; ETDQ-7 normalized in 56.2% vs 8.5%; no device-related serious events [5].",
+    "**Balloon dilation (Meyer RCT):** ETDQ-7 fell 2.9 vs 0.6 points at 6 weeks, held at 12 months; 72% done in the office under local [6].",
+    "**Cochrane:** vs non-surgical care, balloon dilation may lower ETDQ-7 by 1.66 points up to 3 months and improve tympanometry (RR 2.51), low to very low certainty [4].",
+    "**Meta-analysis:** type A tympanogram more likely after dilation (RR 4.68) [7]. Local anesthesia gives results similar to general [11].",
+    "**Tympanostomy tube:** bypasses the tube without fixing it; adenoidectomy helps selected children [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology:** chronic or unilateral symptoms, endoscopy, procedures [1].",
+    "**Audiology:** audiometry and tympanometry [1].",
+    "**Allergy:** allergic rhinitis [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic POP** (Otobrain mnemonic, not from the literature): Phenotype first, Obstruction needs a nasopharynx look in adults, Patulous gets no balloon or decongestant.",
+    "**Pearl:** unilateral effusion in an adult means nasopharyngoscopy [1].",
+    "**Pearl:** autophony relieved by lying down suggests patulous ETD [1].",
+    "**Pitfall:** treating every case of fullness as ETD; rule out inner ear disease, TMJ and canal dehiscence first [1].",
+    "**Pitfall:** relying on ETDQ-7 alone to choose balloon candidates [3][1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Office dilation:** local anesthesia protocols are safe and comparable to the operating room [11].",
+    "**GLP-1 agonists:** reports of patulous ETD with loss of tubal cushion bulk after rapid weight loss [12].",
+    "**Balloon dilation with tympanoplasty:** better air-bone gap closure in adhesive otitis media [7].",
+    "**Evidence gap:** no trial was at low risk of bias, sham data are minimal, and benefit beyond 3 months is uncertain [4]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 38-year-old with allergic rhinitis has 6 months of right ear fullness and popping despite nasal steroids. The drum is retracted, the tympanogram is type C and endoscopy is normal. He chooses balloon dilation [5][3]. (Composite case.)",
+    "**Atypical:** a 52-year-old who lost 25 kg on a GLP-1 agonist hears her own voice and breathing in both ears, relieved by lying down; the drums move with breathing. She is counseled to avoid decongestants and to hydrate [12][1]. (Composite case.)"
+   ]
+  }
+ ]
+}

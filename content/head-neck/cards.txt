@@ -1,0 +1,169 @@
+# format: slug|kind|front-or-cloze|back (basic only)|extra
+inflammatory-salivary-gland-disorders|cloze|More than {{c1::80}}% of salivary stones form in the {{c2::submandibular}} gland.||Submandibular for stones, parotid for infection.
+inflammatory-salivary-gland-disorders|basic|Which salivary gland is most often affected by acute bacterial (suppurative) sialadenitis?|The parotid gland.|Risk rises with dehydration, malnutrition, drying medications and chronic illness.
+inflammatory-salivary-gland-disorders|basic|Meal-related (prandial) gland swelling that settles over hours suggests what?|Obstruction (stone or stricture).|Ultrasound first, then sialendoscopy if conservative care fails.
+inflammatory-salivary-gland-disorders|cloze|Ultrasound for salivary stones: pooled sensitivity {{c1::0.90}}, specificity {{c2::0.97}}.||NPV is only 0.67 in the submandibular gland, so a negative scan does not exclude a submandibular stone.
+inflammatory-salivary-gland-disorders|basic|Leading cause of recurrent parotitis in vaccinated children?|Juvenile recurrent parotitis (JRP); mumps leads worldwide.|Usually resolves by puberty.
+inflammatory-salivary-gland-disorders|cloze|Sialendoscopy pooled success: {{c1::89.6}}% for stones vs {{c2::56.3}}% for stenoses.||Overall 80.9%; gland removal needed in 0% to 14%.
+inflammatory-salivary-gland-disorders|basic|Empiric coverage for suppurative parotitis should target which organisms?|Staphylococcus aureus and oral anaerobes, tailored to duct pus culture.|Example (standard practice): ampicillin-sulbactam IV; add vancomycin if MRSA suspected.
+inflammatory-salivary-gland-disorders|cloze|ACR/EULAR 2016 Sjögren criteria: anti-SSA/Ro and focal lymphocytic sialadenitis score {{c1::3}} points each; a total of {{c2::4}} or more classifies.||Ocular staining, Schirmer 5 mm or less in 5 min, and unstimulated flow 0.1 mL/min or less score 1 point each.
+inflammatory-salivary-gland-disorders|basic|Firm, persistent bilateral submandibular swelling in an adult: what disease must you test for?|IgG4-related disease (serum IgG4, biopsy).|Responds quickly to systemic glucocorticoids.
+inflammatory-salivary-gland-disorders|basic|Name 4 red flags in a swollen salivary gland that need same-day care.|Abscess, airway compromise, facial weakness, a mass fixed to deep tissue.|Parotid mass plus facial weakness is not infection until proven otherwise.
+benign-salivary-gland-neoplasms|basic|Most common salivary gland tumor?|Pleomorphic adenoma.|Warthin tumor is second among benign parotid tumors.
+benign-salivary-gland-neoplasms|basic|Classic patient with a Warthin tumor?|Older smoker with a parotid tail mass, sometimes bilateral or multiple.|Technetium-99m pertechnetate scintigraphy is positive in about 75%.
+benign-salivary-gland-neoplasms|cloze|Milan System risk of malignancy: benign neoplasm {{c1::2.8}}%, SUMP {{c2::37.7}}%, suspicious {{c3::83.8}}%, malignant 97.7%.||Atypia 30.5%; nondiagnostic 11.4%.
+benign-salivary-gland-neoplasms|cloze|Core needle biopsy of salivary masses: sensitivity about {{c1::99}}% vs {{c2::68}}% for FNA.||Similar specificity, fewer nondiagnostic samples.
+benign-salivary-gland-neoplasms|basic|Why excise a pleomorphic adenoma rather than watch it?|Growth, recurrence risk and malignant transformation (carcinoma ex pleomorphic adenoma).|
+benign-salivary-gland-neoplasms|basic|Which pleomorphic adenomas suit extracapsular dissection?|Up to 3 cm, mobile, in the superficial lobe.|
+benign-salivary-gland-neoplasms|cloze|Extracapsular dissection vs superficial parotidectomy: transient facial weakness {{c1::8.0% vs 20.4%}}; Frey syndrome {{c2::4.5% vs 26.1%}}.||No significant difference in recurrence; equivalence not proven.
+benign-salivary-gland-neoplasms|basic|Main cause of recurrent pleomorphic adenoma?|Surgical: enucleation or capsule rupture and spillage.|Recurrences are often multinodular.
+benign-salivary-gland-neoplasms|cloze|About 1 in {{c1::11}} recurrent pleomorphic adenomas harbors carcinoma.||Recurrence raises the odds of malignancy about 6-fold.
+benign-salivary-gland-neoplasms|basic|Long-standing parotid PA that suddenly grows: what do you suspect?|Carcinoma ex pleomorphic adenoma.|
+benign-salivary-gland-neoplasms|basic|Confident Warthin diagnosis in an elderly, high-risk patient: management?|Observation is reasonable.|
+malignant-salivary-gland-neoplasms|basic|Rule of thumb: how does gland size relate to malignancy risk?|The smaller the gland, the more likely a tumor is malignant (parotid about 20% to 25%, submandibular 40% to 50%, sublingual and minor 70% to 90%).|Teaching rule, not from the cited sources.
+malignant-salivary-gland-neoplasms|cloze|AJCC 8 major salivary T: T1 {{c1::2 cm or less}}; T2 over 2 to 4 cm; T3 {{c2::over 4 cm or extraparenchymal extension}} (no extraparenchymal extension in T1 to T2).||T4a skin, mandible, ear canal, facial nerve; T4b skull base, pterygoid plates, encased carotid.
+malignant-salivary-gland-neoplasms|basic|Major salivary cancer invading the facial nerve: T category (AJCC 8)?|T4a.|T4a also: skin, mandible, ear canal.
+malignant-salivary-gland-neoplasms|cloze|Non-viral AJCC 8 clinical N: N1 single ipsilateral {{c1::3 cm or less}}, ENE-negative; N3b = {{c2::clinical extranodal extension}}.||N2a 3 to 6 cm single ipsilateral, N2b multiple ipsilateral, N2c bilateral or contralateral, N3a over 6 cm.
+malignant-salivary-gland-neoplasms|cloze|Ultrasound-guided core biopsy sensitivity for salivary cancer: {{c1::0.905}} vs {{c2::0.601}} for FNA.||Specificity similar (0.979 vs 0.970).
+malignant-salivary-gland-neoplasms|basic|Salivary cancer histology with the highest occult nodal rate?|Salivary duct carcinoma (64%).|Undifferentiated 51%, carcinoma ex PA 34%, mucoepidermoid 20%, acinic cell and ACC 17%.
+malignant-salivary-gland-neoplasms|basic|Which cN0 salivary cancers get elective neck dissection?|High-grade or T3 to T4 tumors.|Survival benefit seen in high-grade N0 disease (adjusted HR 0.49).
+malignant-salivary-gland-neoplasms|basic|Tumor adherent to a working, identifiable facial nerve: preserve or sacrifice?|Preserve if not encased; recurrence-free survival was similar (74.5% vs 76.6%).|Sacrifice raised odds of paralysis 11-fold.
+malignant-salivary-gland-neoplasms|basic|Which salivary cancer is known for perineural spread and late distant metastasis?|Adenoid cystic carcinoma.|Palate is the commonest minor gland site; do not call it cured at 5 years.
+malignant-salivary-gland-neoplasms|basic|Name 5 indications for postoperative radiotherapy in salivary cancer.|High grade, T3 to T4, close or positive margins, perineural invasion, nodal disease.|
+malignant-salivary-gland-neoplasms|basic|Targetable markers to test in recurrent or metastatic salivary duct carcinoma?|HER2 (trastuzumab-based therapy) and androgen receptor (androgen blockade).|
+oral-cavity-cancer|cloze|AJCC 8 oral cavity T1: {{c1::2 cm or less}} and DOI {{c2::5 mm or less}}.||DOI replaced tumor thickness in the 8th edition.
+oral-cavity-cancer|cloze|AJCC 8 oral cavity T2: 2 cm or less with DOI {{c1::over 5 mm}}, or over 2 to 4 cm with DOI {{c2::10 mm or less}}.||
+oral-cavity-cancer|basic|Does extrinsic tongue muscle invasion make an oral cavity cancer T4 in AJCC 8?|No; it no longer defines T4.|T4a = cortical bone, maxillary sinus or facial skin; T4b = masticator space, pterygoid plates, skull base, encased carotid.
+oral-cavity-cancer|basic|Superficial erosion of a tooth socket by gingival cancer: is it T4a?|No; superficial erosion of bone or tooth socket alone is not T4.|
+oral-cavity-cancer|cloze|Pathologic N in AJCC 8: a single ipsilateral node 3 cm or less WITH ENE is {{c1::pN2a}}.||Larger or multiple nodes with ENE are pN3b.
+oral-cavity-cancer|cloze|Oral cancer stage groups: III = {{c1::T3N0 or T1-3N1}}; IVA = {{c2::T4a or N2}}; IVB = T4b or N3.||
+oral-cavity-cancer|basic|cN0 T1 to T2 oral cancer: elective neck dissection or watchful waiting?|Elective neck dissection (3-year OS 80.0% vs 67.5%); sentinel node biopsy is an alternative where expertise exists.|D'Cruz RCT; Cochrane HR 0.64.
+oral-cavity-cancer|cloze|Oral cavity margins: histologic margins under {{c1::5}} mm roughly double local recurrence (RR 2.09).||4.0 to 4.9 mm behaved like 5 mm or more.
+oral-cavity-cancer|basic|Which postoperative features add concurrent cisplatin to radiotherapy?|Positive margins or extranodal (extracapsular) extension.|Two or more nodes alone did not benefit.
+oral-cavity-cancer|cloze|Malignant transformation: leukoplakia {{c1::9.5}}%, erythroplakia {{c2::33.1}}%, PVL {{c3::49.5}}%.||
+oral-cavity-cancer|basic|KEYNOTE-689: what was added and for whom?|Neoadjuvant plus adjuvant pembrolizumab in resectable CPS 10 or more disease; 36-month EFS 59.8% vs 45.9%.|
+oral-cavity-cancer|basic|Which oral cavity primary classically skips to level IV?|Oral tongue.|
+oropharyngeal-cancer|cloze|HPV prevalence in US oropharyngeal cancer rose from {{c1::16.3}}% (1984 to 1989) to {{c2::71.7}}% (2000 to 2004).||HPV-positive incidence rose 225%; HPV-negative fell 50%.
+oropharyngeal-cancer|basic|Adult with a new cystic lateral neck mass: what is it until proven otherwise?|Metastatic HPV-positive oropharyngeal SCC (not a branchial cleft cyst).|FNA with p16 testing; examine tonsils and base of tongue.
+oropharyngeal-cancer|basic|What surrogate marker decides which oropharyngeal staging system to use?|p16 immunostaining (HPV).|
+oropharyngeal-cancer|cloze|p16-positive OPC clinical N1 = {{c1::ipsilateral node(s) 6 cm or less}}; N2 = {{c2::bilateral or contralateral, 6 cm or less}}; N3 = over 6 cm.||Any number of ipsilateral nodes up to 6 cm is N1.
+oropharyngeal-cancer|cloze|p16-positive OPC clinical stage I = {{c1::T0-2 N0-1}}; stage III = {{c2::T4 or N3}}.||Stage II = T0-2 N2 or T3 N0-2; IV = M1.
+oropharyngeal-cancer|cloze|p16-positive pathologic N: pN1 = {{c1::4 or fewer}} positive nodes; pN2 = {{c2::5 or more}}.||
+oropharyngeal-cancer|basic|In p16-positive OPC, is T4 split into T4a and T4b?|No.|p16-negative keeps T4a and T4b.
+oropharyngeal-cancer|cloze|RTOG 1016: radiotherapy with cetuximab vs cisplatin, 5-year OS {{c1::77.9% vs 84.6%}}.||Cetuximab is inferior even in low-risk HPV-positive disease (De-ESCALaTE).
+oropharyngeal-cancer|basic|ORATOR: TORS plus neck dissection vs radiotherapy for early OPC, main finding?|No survival difference; swallowing scores converged by 5 years; more dry mouth with radiation, more pain with surgery.|
+oropharyngeal-cancer|basic|After chemoradiation for N2 to N3 disease, how do you decide on neck dissection?|PET/CT at 12 weeks; dissect only if incomplete response.|PET-NECK.
+oropharyngeal-cancer|cloze|KEYNOTE-048: pembrolizumab alone beat cetuximab-chemotherapy in CPS {{c1::20}} or more (median OS 14.9 vs 10.7 months).||Pembrolizumab with chemotherapy: 13.0 vs 10.7 months.
+nasopharyngeal-carcinoma|basic|Adult with unilateral middle ear effusion: what must you do before placing a tube?|Scope the nasopharynx to exclude nasopharyngeal carcinoma.|
+nasopharyngeal-carcinoma|basic|Most common cranial nerve palsy in NPC?|CN VI (abducens), causing diplopia.|V2 or V3 numbness from skull base or cavernous sinus spread.
+nasopharyngeal-carcinoma|cloze|Plasma EBV DNA screening for NPC: sensitivity {{c1::97.1}}%, specificity {{c2::98.6}}%.||Screen-detected cases were earlier (71% stage I to II vs 20%).
+nasopharyngeal-carcinoma|cloze|NPC N3 (AJCC 8): node over {{c1::6 cm}} or below the {{c2::caudal border of the cricoid}}.||AJCC 9 adds advanced radiologic ENE to N3.
+nasopharyngeal-carcinoma|basic|NPC with unilateral retropharyngeal nodes only: N category?|N1 (uni- or bilateral retropharyngeal nodes are N1).|
+nasopharyngeal-carcinoma|cloze|NPC T2 = {{c1::parapharyngeal space}} or medial pterygoid, lateral pterygoid or prevertebral muscles; T3 = {{c2::skull base}}, cervical vertebra, pterygoid structures or sinuses.||T4 = intracranial, cranial nerves, hypopharynx, orbit, parotid, beyond lateral pterygoid.
+nasopharyngeal-carcinoma|cloze|AJCC 9 NPC: stage IA = {{c1::T1-2N0}}; IB = {{c2::T1-2N1}}; IVA = M1a (3 or fewer lesions).||II = T3 or N2; III = T4 or N3; IVB = M1b.
+nasopharyngeal-carcinoma|basic|Primary treatment modality for NPC?|Radiotherapy (IMRT), with cisplatin from stage II up; surgery is for salvage.|
+nasopharyngeal-carcinoma|cloze|Locoregionally advanced NPC: induction {{c1::gemcitabine-cisplatin}} then cisplatin chemoradiation (3-year RFS 85.3% vs 76.5%).||Gemcitabine 1 g/m² days 1 and 8, cisplatin 80 mg/m² day 1, every 3 weeks for 3 cycles.
+nasopharyngeal-carcinoma|cloze|Adjuvant metronomic {{c1::capecitabine}} for 1 year in high-risk NPC raised 3-year FFS to 85.3% from 75.7%.||
+nasopharyngeal-carcinoma|basic|Pitfall in the workup of a neck node suspected to be NPC?|Excisional node biopsy before nasopharyngeal endoscopy and biopsy.|
+benign-nasopharyngeal-tumors|basic|Classic patient with juvenile nasopharyngeal angiofibroma?|Adolescent boy with unilateral nasal obstruction and recurrent epistaxis.|
+benign-nasopharyngeal-tumors|basic|Where does JNA arise?|Near the sphenopalatine foramen (posterolateral nasal wall).|Standard teaching.
+benign-nasopharyngeal-tumors|basic|Why not biopsy a suspected JNA in clinic?|Risk of severe bleeding; diagnose by CT and MRI.|
+benign-nasopharyngeal-tumors|basic|Classic CT sign of JNA?|Anterior bowing of the posterior maxillary wall (Holman-Miller sign) with a widened pterygopalatine fossa.|
+benign-nasopharyngeal-tumors|cloze|Preoperative JNA embolization: recurrence {{c1::9.3}}% with vs {{c2::14.4}}% without.||Blood loss about 798 mL lower.
+benign-nasopharyngeal-tumors|basic|Which JNA staging system adds residual internal carotid supply after embolization?|UPMC staging.|Best predicted staged surgery, transfusion and residual disease.
+benign-nasopharyngeal-tumors|basic|First-line surgical approach for JNA?|Endoscopic resection after embolization; multiportal for extensive disease.|
+benign-nasopharyngeal-tumors|basic|Small, stable residual JNA in a postpubertal patient: management?|Observe with MRI; it may stay stable or shrink.|Radiotherapy for growing unresectable residual.
+benign-nasopharyngeal-tumors|cloze|In adult nasopharyngeal biopsies, {{c1::97.4}}% were benign, mostly reactive lymphoid (adenoid) hyperplasia.||Malignancy rose with age.
+benign-nasopharyngeal-tumors|basic|When should adult adenoid tissue be biopsied?|Asymmetric mass, neck mass, middle ear effusion, or age over 40.|
+benign-nasopharyngeal-tumors|basic|Midline nasopharyngeal notochord-remnant cyst that can cause occipital headache when infected?|Tornwaldt cyst.|Observe; marsupialize if symptomatic.
+benign-oral-cavity-tumors|basic|Most common oral soft tissue mass?|Irritation fibroma (focal fibrous hyperplasia).|62% of reactive overgrowths.
+benign-oral-cavity-tumors|basic|Red, friable, bleeding gingival lesion in pregnancy?|Pyogenic granuloma ("pregnancy tumor").|
+benign-oral-cavity-tumors|basic|First step for a suspected reactive oral lesion?|Remove the irritant and re-examine in 2 weeks; biopsy anything that persists.|
+benign-oral-cavity-tumors|basic|Which oral tumor's overlying pseudoepitheliomatous hyperplasia can be misread as SCC?|Granular cell tumor (usually on the tongue).|Take a deep enough biopsy.
+benign-oral-cavity-tumors|basic|Most common site of minor salivary gland pleomorphic adenoma?|Hard palate.|Then upper lip and buccal mucosa.
+benign-oral-cavity-tumors|basic|Which gland is the source of a ranula?|The sublingual gland.|
+benign-oral-cavity-tumors|cloze|Ranula recurrence: excision with the sublingual gland {{c1::under 10}}% vs marsupialization or excision without the gland {{c2::15% to 30}}%.||
+benign-oral-cavity-tumors|basic|Plunging ranula presents how?|As a soft submandibular or upper neck mass.|
+benign-oral-cavity-tumors|cloze|Infantile hemangioma: propranolol {{c1::3}} mg/kg/day for 6 months succeeded in 60% vs 4% with placebo.||
+benign-oral-cavity-tumors|basic|Hard bony midline palatal or lingual mandibular swelling with normal mucosa?|Torus (palatinus or mandibularis); no workup needed.|
+benign-oral-cavity-tumors|basic|Congenital floor of mouth mass: excision or marsupialization?|Excision (recurrence 8.8% vs 80%); imaging matched pathology in only 59%.|
+oral-mucosal-lesions|basic|Definition of leukoplakia?|A white patch that cannot be wiped off and cannot be called another defined condition.|Homogeneous vs non-homogeneous.
+oral-mucosal-lesions|cloze|Erythroplakia: {{c1::42.8}}% were already carcinoma at first biopsy.||Transformation 33.1%.
+oral-mucosal-lesions|cloze|Malignant transformation: oral lichen planus {{c1::1.4}}%, oral lichenoid lesions {{c2::3.8}}%, submucous fibrosis 5.2%.||
+oral-mucosal-lesions|basic|Oral lesion with the highest overall malignant transformation rate?|Proliferative verrucous leukoplakia (49.5%).|Multifocal gingival plaques in older women; lifelong surveillance.
+oral-mucosal-lesions|basic|Lacy white bilateral buccal striae?|Oral lichen planus (Wickham striae).|Check skin, nails and genitals.
+oral-mucosal-lesions|basic|White plaques that wipe off leaving a red base?|Pseudomembranous candidiasis.|Check glucose and HIV when no cause is obvious.
+oral-mucosal-lesions|basic|Can brush cytology or light-based adjuncts replace biopsy of a suspicious oral lesion?|No; biopsy is the reference standard (light-based specificity only 0.50).|
+oral-mucosal-lesions|basic|Where should you biopsy a large leukoplakia?|The reddest, most nodular or most indurated area; map multifocal lesions.|
+oral-mucosal-lesions|basic|Does any treatment prevent leukoplakia from becoming cancer?|None proven; surveillance continues after excision or laser (4.5% transformation after laser).|
+oral-mucosal-lesions|basic|First-line treatment for symptomatic erosive oral lichen planus?|Topical corticosteroids (for example clobetasol gel); tacrolimus is an alternative.|
+oral-mucosal-lesions|basic|Severe or adult-onset recurrent aphthae: which labs?|Blood count, iron studies, B12, folate, celiac serology.|Standard practice.
+oral-mucosal-lesions|cloze|Visual oral cancer screening cut oral cancer deaths in tobacco or alcohol users (rate ratio {{c1::0.66}}).||Kerala cluster RCT.
+laryngeal-cancer|basic|Most common laryngeal cancer subsite?|Glottis (up to 65%), then supraglottis; subglottis is rare.|
+laryngeal-cancer|basic|Why does supraglottic cancer present late with nodes?|Silent until advanced, and it has rich bilateral lymphatics.|Treat both necks electively.
+laryngeal-cancer|basic|Vocal fold fixation: minimum T category?|T3.|
+laryngeal-cancer|cloze|Supraglottic T2: more than one adjacent supraglottic subsite, {{c1::glottis}}, or outside the supraglottis (base of tongue, vallecula, {{c2::medial piriform wall}}) without fixation.||
+laryngeal-cancer|cloze|Glottic T1a = {{c1::one vocal fold}}; T1b = {{c2::both folds}}, normal mobility.||
+laryngeal-cancer|cloze|Laryngeal T4a: through the {{c1::outer cortex of the thyroid cartilage}} or beyond the larynx; T4b: {{c2::prevertebral space}}, encased carotid or mediastinum.||
+laryngeal-cancer|cloze|Cartilage invasion: CT sensitivity {{c1::66}}% and specificity 90%; MRI sensitivity {{c2::88}}% and specificity 81%.||MRI more sensitive, CT more specific.
+laryngeal-cancer|cloze|RTOG 91-11 2-year larynx preservation: concurrent cisplatin-RT {{c1::88}}% vs induction 75% vs RT alone 70%.||10-year data: more non-cancer deaths with concurrent therapy.
+laryngeal-cancer|basic|VA Larynx trial main result?|Induction cisplatin-5FU then radiation matched laryngectomy survival (68% at 2 years) and preserved 64% of larynges.|
+laryngeal-cancer|basic|T4a laryngeal cancer with cartilage destruction: standard treatment?|Total laryngectomy with neck dissection and adjuvant therapy.|Organ preservation chemoradiation is a pitfall here.
+laryngeal-cancer|basic|Subglottic cancer: which nodal level and organ must you address?|Level VI (paratracheal) nodes and the thyroid.|
+laryngeal-cancer|basic|Options for voice after total laryngectomy?|Tracheoesophageal puncture with voice prosthesis, electrolarynx, esophageal speech.|
+papillary-thyroid-carcinoma|basic|Most common thyroid cancer?|Papillary thyroid carcinoma.|Nearly all of the rise in US thyroid cancer incidence since 1975.
+papillary-thyroid-carcinoma|basic|Classic nuclear and histologic features of PTC?|Nuclear grooves, pseudoinclusions, optically clear (Orphan Annie) nuclei; papillae and psammoma bodies.|
+papillary-thyroid-carcinoma|cloze|AJCC 8 differentiated thyroid cancer: the age cutoff is {{c1::55}} years.||Under 55: stage I, or stage II only with distant metastasis.
+papillary-thyroid-carcinoma|basic|A 40-year-old with PTC and lung metastases: AJCC 8 stage?|Stage II.|Under 55, distant metastasis is the only way to reach stage II.
+papillary-thyroid-carcinoma|cloze|Age 55 or older: gross invasion of strap muscles only = {{c1::T3b}} (stage II); invasion of larynx, trachea, esophagus or RLN = {{c2::T4a}} (stage III).||T4b (prevertebral fascia, encased carotid or IJV) = stage IVA; M1 = IVB.
+papillary-thyroid-carcinoma|cloze|Central compartment nodes (level VI or VII) are {{c1::N1a}}; lateral or retropharyngeal nodes are {{c2::N1b}}.||Check T and N table against the AJCC manual.
+papillary-thyroid-carcinoma|basic|Main oncogenic driver groups in PTC?|BRAF V600E (most common), RET fusions, and RAS in follicular-patterned tumors.|TCGA left only 3.5% without a known driver.
+papillary-thyroid-carcinoma|cloze|PTC-specific mortality with both BRAF V600E and TERT promoter mutations: {{c1::22.7}}% vs 0.6% with neither.||
+papillary-thyroid-carcinoma|basic|What is NIFTP and how is it treated?|Noninvasive follicular thyroid neoplasm with papillary-like nuclear features; lobectomy alone, no radioiodine.|All 109 noninvasive cases were disease-free at a median 13 years.
+papillary-thyroid-carcinoma|basic|Did total thyroidectomy improve survival over lobectomy for 1 to 4 cm PTC?|No (HR 0.96, 61,775 patients).|Adam 2014 NCDB.
+papillary-thyroid-carcinoma|basic|ESTIMABL2 result?|In low-risk DTC, no radioiodine was noninferior to ablation (95.6% vs 95.9% event-free at 3 years).|
+papillary-thyroid-carcinoma|cloze|Active surveillance of small PTC: pooled 5-year growth of 3 mm or more {{c1::5.3}}%, new nodal metastasis {{c2::1.6}}%.||Younger patients progress more often.
+papillary-thyroid-carcinoma|basic|Lenvatinib (SELECT) in radioiodine-refractory DTC: PFS?|18.3 vs 3.6 months with placebo.|Hypertension in 67.8%.
+follicular-thyroid-carcinoma|basic|Why can't FNA diagnose follicular carcinoma?|The diagnosis requires capsular or vascular invasion, seen only on histology.|FNA reads it as Bethesda IV (follicular neoplasm).
+follicular-thyroid-carcinoma|basic|How does follicular carcinoma typically spread?|Hematogenously, to lung and bone; nodal spread is uncommon.|
+follicular-thyroid-carcinoma|basic|Three WHO subtypes of FTC?|Minimally invasive (capsular only), encapsulated angioinvasive, widely invasive.|
+follicular-thyroid-carcinoma|cloze|10-year DFS by FTC subtype: minimally invasive {{c1::97.3}}%, encapsulated angioinvasive {{c2::84.2}}%, widely invasive 69.9%.||
+follicular-thyroid-carcinoma|basic|Which matters more for FTC prognosis: capsular or vascular invasion?|Vascular invasion.|Widely invasive FTC without vascular invasion behaves like minimally invasive.
+follicular-thyroid-carcinoma|cloze|Encapsulated angioinvasive FTC: distant metastasis {{c1::31.7}}% with 4 or more invaded vessels vs 6.3% with fewer than 4.||Leong 2023.
+follicular-thyroid-carcinoma|basic|FTC belongs to which molecular group in WHO 2022?|RAS-like (with invasive encapsulated follicular variant PTC).|Other drivers: PAX8-PPARG, PTEN, TERT.
+follicular-thyroid-carcinoma|cloze|ThyroSeq v3 in Bethesda III and IV nodules: sensitivity {{c1::94}}%, specificity 82%, NPV {{c2::97}}%.||
+follicular-thyroid-carcinoma|basic|Minimally invasive FTC found at lobectomy: completion thyroidectomy?|Usually not needed.|
+follicular-thyroid-carcinoma|basic|Old name for oncocytic carcinoma?|Hürthle cell carcinoma.|Now a separate WHO entity; more often radioiodine-resistant.
+medullary-thyroid-carcinoma|basic|Cell of origin of medullary thyroid carcinoma?|Parafollicular C cells (neural crest), secreting calcitonin and CEA.|No iodine uptake; not TSH-dependent.
+medullary-thyroid-carcinoma|basic|What must be excluded before surgery for MTC?|Pheochromocytoma (plasma or urine metanephrines), plus hyperparathyroidism.|Remove a pheochromocytoma first.
+medullary-thyroid-carcinoma|basic|Which MTC patients need germline RET testing?|Every patient, including apparently sporadic cases.|About 25% of MTC is hereditary.
+medullary-thyroid-carcinoma|basic|Components of MEN2B?|MTC, pheochromocytoma, marfanoid habitus, mucosal neuromas, intestinal ganglioneuromatosis.|RET M918T; no hyperparathyroidism.
+medullary-thyroid-carcinoma|basic|Most reliable diagnostic marker for MTC?|Serum calcitonin (stimulation tests add nothing).|Also measure calcitonin in the FNA washout.
+medullary-thyroid-carcinoma|basic|Standard surgery for MTC without lateral nodes?|Total thyroidectomy with central (level VI) neck dissection.|Add lateral dissection for imaging-positive lateral nodes.
+medullary-thyroid-carcinoma|cloze|Calcitonin or CEA doubling time under {{c1::1 year}} predicts recurrence and death.||CEA doubling time predicts better than calcitonin.
+medullary-thyroid-carcinoma|basic|Role of radioiodine and TSH suppression in MTC?|None; levothyroxine is replacement only.|
+medullary-thyroid-carcinoma|cloze|LIBRETTO-531: selpercatinib vs cabozantinib or vandetanib, 12-month PFS {{c1::86.8% vs 65.7%}} (HR 0.28).||Discontinuation for adverse events 4.7% vs 26.8%.
+medullary-thyroid-carcinoma|cloze|Cabozantinib (EXAM) in progressive MTC: median PFS {{c1::11.2}} vs 4.0 months.||Vandetanib (ZETA): PFS HR 0.46.
+medullary-thyroid-carcinoma|basic|Timing of prophylactic thyroidectomy for RET M918T vs C634 carriers (ATA)?|M918T in the first year of life; C634 by age 5.|Check against the ATA guideline.
+anaplastic-thyroid-carcinoma|basic|AJCC 8 stage of every anaplastic thyroid carcinoma?|Stage IV (IVA intrathyroidal, IVB extrathyroidal or nodal, IVC distant).|
+anaplastic-thyroid-carcinoma|basic|Classic presentation of ATC?|Older patient with a rapidly enlarging, hard, fixed neck mass, hoarseness, dysphagia or stridor.|Often in long-standing goiter or prior DTC.
+anaplastic-thyroid-carcinoma|basic|Which test must be sent immediately once ATC is diagnosed?|BRAF V600E (immunohistochemistry or circulating tumor DNA).|Guides dabrafenib plus trametinib.
+anaplastic-thyroid-carcinoma|cloze|Dabrafenib plus trametinib in BRAF V600E ATC: response rate {{c1::69}}%, 12-month OS 80%.||Dabrafenib 150 mg twice daily, trametinib 2 mg daily.
+anaplastic-thyroid-carcinoma|cloze|ATC 2-year overall survival rose from {{c1::18}}% (2000 to 2013) to {{c2::42}}% (2017 to 2019).||Targeted therapy HR 0.49.
+anaplastic-thyroid-carcinoma|basic|Main rapid-growth thyroid mass to distinguish from ATC, which is treated without surgery?|Thyroid lymphoma (often in Hashimoto thyroiditis).|Core or open biopsy.
+anaplastic-thyroid-carcinoma|basic|WHO 2022: squamous cell carcinoma of the thyroid is now classified as what?|A subtype of anaplastic thyroid carcinoma.|
+anaplastic-thyroid-carcinoma|basic|Role of surgery after neoadjuvant BRAF/MEK therapy in ATC?|Resection of responding disease; 12-month OS 93.6% vs 38.5% without surgery (retrospective).|
+anaplastic-thyroid-carcinoma|cloze|Adding pembrolizumab to dabrafenib-trametinib: median OS {{c1::17.0 vs 9.0}} months (retrospective).||
+anaplastic-thyroid-carcinoma|basic|When should you avoid surgery for ATC up front?|When resection would leave gross disease; debulking delays systemic therapy.|
+benign-thyroid-nodules|cloze|High-frequency ultrasound finds thyroid nodules in about {{c1::68}}% of adults.||Guth 2009.
+benign-thyroid-nodules|basic|First two tests for a thyroid nodule?|TSH and thyroid and neck ultrasound.|Low TSH: radionuclide scan.
+benign-thyroid-nodules|basic|Should a hyperfunctioning (hot) nodule be biopsied?|No; hot nodules are rarely malignant.|
+benign-thyroid-nodules|cloze|Bethesda categories: III = {{c1::atypia of undetermined significance}}; IV = {{c2::follicular neoplasm}}; V = suspicious for malignancy.||
+benign-thyroid-nodules|cloze|Bethesda 2023 average risk of malignancy: II {{c1::4}}%, III 22%, IV 30%, V 74%, VI {{c2::97}}%.||Check against the Bethesda manual.
+benign-thyroid-nodules|cloze|ACR TI-RADS pooled sensitivity {{c1::0.89}}, specificity {{c2::0.70}}.||Best of 5 systems at selecting nodules for FNA.
+benign-thyroid-nodules|cloze|ACR TI-RADS FNA size thresholds: TR3 {{c1::2.5}} cm, TR4 {{c2::1.5}} cm, TR5 {{c3::1.0}} cm.||TR1 and TR2: no FNA.
+benign-thyroid-nodules|cloze|Benign nodules over 5 years: growth in {{c1::15.4}}% of patients, shrinkage in 18.5%, cancer in {{c2::0.3}}%.||Durante 2015.
+benign-thyroid-nodules|basic|Options for a Bethesda III or IV nodule?|Molecular testing, repeat FNA, or diagnostic lobectomy.|
+benign-thyroid-nodules|cloze|Afirma GEC: sensitivity 92%, specificity {{c1::52}}%; GSC raised specificity to {{c2::68}}%.||NPV about 96%.
+benign-thyroid-nodules|basic|Nonsurgical treatment for a symptomatic benign nodule?|Thermal ablation (radiofrequency best), durable over 3 years, complications about 3.8%.|
+benign-thyroid-nodules|basic|Is levothyroxine suppression recommended for benign nodules in iodine-sufficient areas?|No.|

@@ -1,0 +1,229 @@
+{
+ "slug": "benign-paroxysmal-positional-vertigo",
+ "name": "Benign paroxysmal positional vertigo",
+ "subspecialty": "Otology",
+ "icd10": "H81.10",
+ "board_yield": "high",
+ "definition": "Brief, recurrent vertigo triggered by head position, caused by displaced otoconia in a semicircular canal (usually posterior); the most common peripheral vestibular disorder.",
+ "refs": [
+  {
+   "key": "bhattacharyya2017",
+   "pmid": "28248609",
+   "doi": "10.1177/0194599816689667",
+   "authors": "Bhattacharyya N, Gubbels SP, Schwartz SR, et al",
+   "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+   "journal": "Otolaryngol Head Neck Surg",
+   "year": 2017,
+   "design": "AAO-HNSF clinical practice guideline",
+   "level": "Guideline",
+   "key_article": true
+  },
+  {
+   "key": "vonbrevern2015",
+   "pmid": "26756126",
+   "doi": "10.3233/VES-150553",
+   "authors": "von Brevern M, Bertholon P, Brandt T, et al",
+   "title": "Benign paroxysmal positional vertigo: Diagnostic criteria",
+   "journal": "J Vestib Res",
+   "year": 2015,
+   "design": "International consensus (Bárány Society)",
+   "level": "5",
+   "key_article": true
+  },
+  {
+   "key": "sp_bppv",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470308/",
+   "authors": "Koshi EJ, Sutton AE",
+   "title": "Benign Paroxysmal Positional Vertigo",
+   "journal": "StatPearls",
+   "year": 2025,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "vonbrevern2007",
+   "pmid": "17135456",
+   "doi": "10.1136/jnnp.2006.100420",
+   "authors": "von Brevern M, Radtke A, Lezius F, et al",
+   "title": "Epidemiology of benign paroxysmal positional vertigo: a population based study",
+   "journal": "J Neurol Neurosurg Psychiatry",
+   "year": 2007,
+   "design": "Population-based cross-sectional study",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "hilton2014",
+   "pmid": "25485940",
+   "doi": "10.1002/14651858.CD003162.pub3",
+   "authors": "Hilton MP, Pinder DK",
+   "title": "The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2014,
+   "design": "Cochrane review, 11 RCTs (745 patients)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "li2022",
+   "pmid": "34999620",
+   "doi": "10.1097/MAO.0000000000003464",
+   "authors": "Li D, Cheng D, Yang W, et al",
+   "title": "Current Therapies in Patients With Posterior Semicircular Canal BPPV, a Systematic Review and Network Meta-analysis",
+   "journal": "Otol Neurotol",
+   "year": 2022,
+   "design": "Network meta-analysis, 41 RCTs",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "xin2026",
+   "pmid": "41704888",
+   "doi": "10.3389/fneur.2026.1762375",
+   "authors": "Xin H, Fang N, Wu M",
+   "title": "Comparative efficacy and safety of repositioning maneuvers for posterior canal benign paroxysmal positional vertigo: a network meta-analysis",
+   "journal": "Front Neurol",
+   "year": 2026,
+   "design": "Network meta-analysis, 20 RCTs (2,089 patients)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "alashram2024",
+   "pmid": "38705895",
+   "doi": "10.1007/s00405-024-08712-y",
+   "authors": "Alashram AR",
+   "title": "Gufoni maneuver for treatment of horizontal canal benign paroxysmal positional vertigo: a systematic review of randomized controlled trials",
+   "journal": "Eur Arch Otorhinolaryngol",
+   "year": 2024,
+   "design": "Systematic review, 10 RCTs (1,025 patients)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "jeong2020",
+   "pmid": "32759193",
+   "doi": "10.1212/WNL.0000000000010343",
+   "authors": "Jeong SH, Kim JS, Kim HJ, et al",
+   "title": "Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: A randomized trial",
+   "journal": "Neurology",
+   "year": 2020,
+   "design": "Multicenter RCT, 1,050 patients",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "jeong2022",
+   "pmid": "32767116",
+   "doi": "10.1007/s00415-020-09952-8",
+   "authors": "Jeong SH, Lee SU, Kim JS",
+   "title": "Prevention of recurrent benign paroxysmal positional vertigo with vitamin D supplementation: a meta-analysis",
+   "journal": "J Neurol",
+   "year": 2022,
+   "design": "Meta-analysis, 5 trials (1,250 participants)",
+   "level": "2"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Population:** lifetime prevalence 2.4%, 1-year prevalence 1.6%, 1-year incidence 0.6%; 8% of people with moderate or severe dizziness; median episode 2 weeks [4].",
+    "**Burden:** 86% sought care or missed work or activities, but only 8% got effective treatment [4].",
+    "**Risk factors:** age, migraine, hypertension, hyperlipidemia, stroke [4]; female sex, head trauma (7% to 17% of cases, the commonest secondary cause), osteoporosis, low vitamin D, bed rest, vestibular neuritis; 50% to 70% are idiopathic [3]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** calcium carbonate otoconia detach from the utricle; links to low bone density and vitamin D deficiency suggest disordered calcium metabolism [3][9].",
+    "**Canalolithiasis:** free debris moves in a canal with gravity, dragging endolymph and deflecting the cupula; brief vertigo with latency and fatigue [3].",
+    "**Cupulolithiasis:** debris stuck to the cupula makes it gravity-sensitive; nystagmus lasts as long as the position is held [3].",
+    "**Organ:** the posterior canal is most affected because it is lowest when upright and supine; lateral and anterior canal forms are less common [3][1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** brief spinning vertigo triggered by lying down, rolling over in bed, looking up or bending; recurrent episodes; many feel unsteady between spells [3].",
+    "**Posterior canal (Dix-Hallpike):** torsional upbeating nystagmus with the affected ear down, after a 5 to 20 second latency, lasting under 60 seconds and fatiguing [1][3].",
+    "**Lateral canal (supine roll test):** horizontal geotropic or apogeotropic nystagmus [1][3].",
+    "**Red flags:** pure downbeat or direction-changing nystagmus without latency or fatigue, hearing loss, other neurologic signs, or failure of repeated maneuvers (central positional vertigo, posterior circulation stroke) [3][1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Vestibular migraine, Ménière disease, vestibular neuritis or labyrinthitis** [3].",
+    "**Posterior circulation TIA or stroke, multiple sclerosis, central positional vertigo** [3].",
+    "**Orthostatic hypotension, anxiety, cervicogenic dizziness, superior canal dehiscence** [3]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Dix-Hallpike:** the diagnostic standard for posterior canal BPPV (strong recommendation) [1][3].",
+    "**Supine roll test:** if the history fits and Dix-Hallpike shows horizontal or no nystagmus; it lateralizes the ear in 95.6% of geotropic and 75% of apogeotropic cases [1][3].",
+    "**No imaging or vestibular testing** when diagnostic criteria are met and nothing is atypical [1].",
+    "**Diagnostic criteria:** the Bárány Society defines canal- and mechanism-specific types, including probable and emerging forms [2].",
+    "**Accuracy:** the guideline and StatPearls give no pooled sensitivity or specificity for Dix-Hallpike against an independent standard; this is an evidence gap [1][3]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Positional vertigo: Dix-Hallpike both sides; if negative or horizontal, supine roll test [1]. Evidence: guideline, strong.",
+    "**Step 2.** Screen for red flags and fall risk; image only if findings are atypical [1]. Evidence: guideline.",
+    "**Step 3.** Posterior canal: Epley or Semont maneuver; no postural restrictions afterward [1][7]. Evidence: level 1, strong.",
+    "**Step 4.** Lateral canal: barbecue roll or Gufoni maneuver; refer anterior or lateral canal cases to a specialist if unsure [8][3]. Evidence: level 1 to 5.",
+    "**Step 5.** Reassess within 1 month; persistent symptoms need evaluation for unresolved BPPV or a central or other vestibular cause [1]. Evidence: guideline."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Epley vs sham or control:** complete resolution 56% vs 21% (OR 4.42); Dix-Hallpike conversion to negative OR 9.62; no difference vs Semont [5].",
+    "**Network meta-analyses:** Epley and Semont are best for cure at short term and the only ones still effective at 1 month; Brandt-Daroff is inferior [6][7].",
+    "**Lateral canal:** Gufoni beat sham but not other maneuvers such as barbecue roll [8].",
+    "**Medication:** no routine vestibular suppressants (strong recommendation against); meclizine 25 to 100 mg a day only for short-term severe nausea [1][3].",
+    "**Vitamin D and calcium:** vitamin D 400 IU with calcium carbonate 500 mg twice daily for 1 year (given when vitamin D was under 20 ng/mL) cut recurrences from 1.10 to 0.83 per person-year (NNT 3.7) [9]; pooled RR 0.37 [10].",
+    "**Vestibular rehabilitation and observation:** options [1].",
+    "**Surgery:** posterior canal occlusion or singular neurectomy in under 1% of refractory cases [3]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Primary and emergency care:** diagnose and treat at the first visit [1].",
+    "**Vestibular physical therapy:** maneuvers, rehabilitation, fall prevention [1][3].",
+    "**Otology or neurology:** atypical nystagmus, refractory or non-posterior canal disease [3]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic LIFT** (Otobrain mnemonic, not from the literature): Latency, Intensity crescendo, Fatigues, Torsional upbeat toward the down ear.",
+    "**Pearl:** treat at the visit; one Epley clears the Dix-Hallpike in most patients [5].",
+    "**Pearl:** no need for head-up sleeping or collars after the maneuver [1].",
+    "**Pitfall:** prescribing meclizine instead of a maneuver [1].",
+    "**Pitfall:** calling atypical positional nystagmus BPPV and missing a cerebellar lesion [3]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Vitamin D:** supplementation for patients with frequent recurrences and low levels [9][10].",
+    "**Maneuver rankings:** 2026 network meta-analysis confirms Epley and Semont as first line [7].",
+    "**Recurrence:** about 15% a year and 50% at 40 months in one series [3].",
+    "**Evidence gap:** recurrence-prevention trials are low quality, and lateral and anterior canal trials are few [7][8]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 64-year-old woman has 10 to 20 second spins when rolling to the right in bed. Right Dix-Hallpike gives torsional upbeating nystagmus after a short latency. One Epley ends her symptoms [1][5]. (Composite case.)",
+    "**Atypical:** a 58-year-old has positional vertigo with persistent downbeat nystagmus in every head-hanging position, no latency and no fatigue, plus mild gait ataxia. MRI shows a cerebellar lesion (central positional vertigo) [3][1]. (Composite case.)"
+   ]
+  }
+ ]
+}

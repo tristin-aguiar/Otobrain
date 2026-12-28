@@ -1,0 +1,241 @@
+{
+ "slug": "benign-nasopharyngeal-tumors",
+ "name": "Benign tumors of the nasopharynx",
+ "subsite": 4,
+ "subspecialty": "Head & neck",
+ "icd10": "D10.6",
+ "board_yield": "high",
+ "definition": "Benign masses of the nasopharynx, led by juvenile angiofibroma in adolescent boys and adenoid (lymphoid) hyperplasia in adults, plus Tornwaldt cyst and other rarer lesions.",
+ "refs": [
+  {
+   "key": "berkiten2014",
+   "pmid": "25654951",
+   "authors": "Berkiten G, Kumral TL, Yildirim G, et al",
+   "title": "Eight years of clinical findings and biopsy results of nasopharyngeal pathologies in 1647 adult patients: a retrospective study",
+   "journal": "B-ENT",
+   "year": 2014,
+   "design": "Retrospective series, 1,647 adult biopsies",
+   "level": "4",
+   "key_article": true
+  },
+  {
+   "key": "rodriguez2017",
+   "pmid": "29019747",
+   "authors": "Rodriguez DP, Orscheln ES, Koch BL",
+   "title": "Masses of the Nose, Nasal Cavity, and Nasopharynx in Children",
+   "journal": "Radiographics",
+   "year": 2017,
+   "design": "Imaging review (pediatric nasal and nasopharyngeal masses)",
+   "level": "5",
+   "doi": "10.1148/rg.2017170064",
+   "key_article": true
+  },
+  {
+   "key": "doody2019",
+   "pmid": "31148463",
+   "authors": "Doody J, Adil EA, Trenor CC, et al",
+   "title": "The Genetic and Molecular Determinants of Juvenile Nasopharyngeal Angiofibroma: A Systematic Review",
+   "journal": "Ann Otol Rhinol Laryngol",
+   "year": 2019,
+   "design": "Systematic review, 59 studies",
+   "level": "4",
+   "doi": "10.1177/0003489419850194",
+   "key_article": true
+  },
+  {
+   "key": "snyderman2010",
+   "pmid": "20566910",
+   "authors": "Snyderman CH, Pant H, Carrau RL, et al",
+   "title": "A new endoscopic staging system for angiofibromas",
+   "journal": "Arch Otolaryngol Head Neck Surg",
+   "year": 2010,
+   "design": "Retrospective case series (UPMC staging)",
+   "level": "4",
+   "doi": "10.1001/archoto.2010.83",
+   "key_article": true
+  },
+  {
+   "key": "rowan2017",
+   "pmid": "28180045",
+   "authors": "Rowan NR, Zwagerman NT, Heft-Neal ME, et al",
+   "title": "Juvenile Nasal Angiofibromas: A Comparison of Modern Staging Systems in an Endoscopic Era",
+   "journal": "J Neurol Surg B Skull Base",
+   "year": 2017,
+   "design": "Retrospective cohort comparing 4 staging systems, 34 patients",
+   "level": "4",
+   "doi": "10.1055/s-0036-1584903",
+   "key_article": true
+  },
+  {
+   "key": "alshaikh2015",
+   "pmid": "26053985",
+   "authors": "Alshaikh NA, Eleftheriadou A",
+   "title": "Juvenile nasopharyngeal angiofibroma staging: An overview",
+   "journal": "Ear Nose Throat J",
+   "year": 2015,
+   "design": "Narrative review of staging systems",
+   "level": "5",
+   "doi": "10.1177/014556131509400615",
+   "key_article": true
+  },
+  {
+   "key": "overdevest2018",
+   "pmid": "29130560",
+   "authors": "Overdevest JB, Amans MR, Zaki P, et al",
+   "title": "Patterns of vascularization and surgical morbidity in juvenile nasopharyngeal angiofibroma: A case series, systematic review, and meta-analysis",
+   "journal": "Head Neck",
+   "year": 2018,
+   "design": "Case series and meta-analysis, 828 cases",
+   "level": "3",
+   "doi": "10.1002/hed.24987",
+   "key_article": true
+  },
+  {
+   "key": "diaz2023",
+   "pmid": "36789781",
+   "authors": "Diaz A, Wang E, Bujnowski D, et al",
+   "title": "Embolization in Juvenile Nasopharyngeal Angiofibroma Surgery: A Systematic Review and Meta-Analysis",
+   "journal": "Laryngoscope",
+   "year": 2023,
+   "design": "Systematic review and meta-analysis, 61 studies (917 patients)",
+   "level": "3",
+   "doi": "10.1002/lary.30616",
+   "key_article": true
+  },
+  {
+   "key": "bertazzoni2019",
+   "pmid": "30507688",
+   "authors": "Bertazzoni G, Schreiber A, Ferrari M, et al",
+   "title": "Contemporary management of juvenile angiofibroma",
+   "journal": "Curr Opin Otolaryngol Head Neck Surg",
+   "year": 2019,
+   "design": "Narrative review",
+   "level": "5",
+   "doi": "10.1097/MOO.0000000000000505",
+   "key_article": true
+  },
+  {
+   "key": "huang2019",
+   "pmid": "31091377",
+   "authors": "Huang CY, Kang BH",
+   "title": "Tornwaldt's Cyst",
+   "journal": "N Engl J Med",
+   "year": 2019,
+   "design": "Clinical image (NEJM)",
+   "level": "5",
+   "doi": "10.1056/NEJMicm1811735"
+  },
+  {
+   "key": "chen2019",
+   "pmid": "31178151",
+   "authors": "Chen YP, Chan ATC, Le QT, et al",
+   "title": "Nasopharyngeal carcinoma",
+   "journal": "Lancet",
+   "year": 2019,
+   "design": "Seminar review (Lancet)",
+   "level": "5",
+   "doi": "10.1016/S0140-6736(19)30956-0",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Adults:** in 1,647 adult nasopharyngeal biopsies, 97.4% were benign; reactive lymphoid (adenoid) hyperplasia made up 92.71% of benign cases; malignancy rose with age [1].",
+    "**Children:** benign masses include juvenile angiofibroma (JNA), infantile hemangioma, dermoid, polyps and others [2].",
+    "**JNA (standard teaching):** rare, almost only in adolescent boys, about 0.5% of head and neck tumors."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**JNA molecular:** steroid hormone receptors, VEGF and Wnt/beta-catenin signaling recur across studies; the cause is still unknown [3].",
+    "**JNA origin (standard teaching):** arises at the sphenopalatine foramen, fills the nasopharynx and pterygopalatine fossa, and spreads through the pterygoid base, infratemporal fossa, orbit and skull base.",
+    "**JNA blood supply:** usually internal maxillary artery, but internal carotid supply in 35.6% and bilateral supply in 30.8% [7].",
+    "**Tornwaldt cyst (standard teaching):** midline remnant of the notochord-pharyngeal connection; usually an incidental MRI finding."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**JNA classic triad (standard teaching):** adolescent boy with unilateral nasal obstruction and recurrent, often heavy, epistaxis; later facial swelling, proptosis or a mass in the cheek.",
+    "**Adult adenoid hypertrophy:** nasal obstruction; hearing loss and a neck mass point toward malignancy [1].",
+    "**Tornwaldt cyst:** usually silent; when infected it can cause halitosis, postnasal drip or occipital headache [10]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Nasopharyngeal carcinoma:** the key exclusion in adults, especially with a neck node or unilateral effusion [1][11].",
+    "**Children:** rhabdomyosarcoma, antrochoanal polyp, hemangioma, encephalocele [2].",
+    "**Lymphoma** (adults, HIV), **minor salivary gland tumors**, **chordoma** (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Endoscopy:** do not biopsy a suspected JNA in clinic because of bleeding risk (standard teaching).",
+    "**Imaging:** CT for bone (widened pterygopalatine fossa, anterior bowing of the posterior maxillary wall) and contrast MRI for soft tissue and intracranial extent [2].",
+    "**Angiography** maps feeders and allows embolization [7][8].",
+    "**Staging systems:** Radkowski and Andrews-Fisch are the most used [6]; UPMC staging adds route of skull base extension and residual internal carotid supply after embolization [4].",
+    "**UPMC stages (summary):** I nasal cavity or medial pterygopalatine fossa; II paranasal sinuses or lateral pterygopalatine fossa, no residual vascularity; III skull base erosion, orbit or infratemporal fossa, no residual vascularity; IV skull base, orbit or infratemporal fossa with residual vascularity; V intracranial extension with residual vascularity (Va medial, Vb lateral) (from Snyderman 2010; check against the full paper).",
+    "**Adult adenoid tissue:** biopsy if asymmetric, with a neck mass, effusion or age over 40 [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Adolescent boy with unilateral obstruction and epistaxis: CT and MRI, no office biopsy [2]. Evidence: level 5.",
+    "**Step 2.** JNA: angiography with preoperative embolization [8]. Evidence: level 3.",
+    "**Step 3.** Endoscopic resection is first line; multiportal approaches for extensive disease [9]. Evidence: level 5.",
+    "**Step 4.** Early postoperative MRI; small stable residual disease in postpubertal patients can be watched; radiotherapy for unresectable growth [9]. Evidence: level 5.",
+    "**Step 5.** Adult with adenoid mass: biopsy to exclude carcinoma or lymphoma [1]. Evidence: level 4."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Embolization:** recurrence 9.3% with vs 14.4% without; blood loss about 798 mL lower; direct puncture embolization had fewer recurrences (0% vs 9.5%) and complications (1.8% vs 21.9%) than transarterial [8].",
+    "**Endoscopic surgery:** in one series 97% were resected endoscopically, 18% needed staged surgery and 29% had residual disease [5].",
+    "**Predicting difficulty:** UPMC stage best predicted staged surgery (AUC 0.89), transfusion (0.88) and residual disease (0.86) [5]; internal carotid or bilateral supply raises blood loss [7].",
+    "**Radiotherapy:** stereotactic or IMRT for growing residual disease near critical structures [9].",
+    "**Tornwaldt cyst:** observe; marsupialize endoscopically if infected or symptomatic (standard practice).",
+    "**Adult adenoid hypertrophy:** adenoidectomy if obstructive and biopsy benign (standard practice)."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Interventional neuroradiology** for embolization [8].",
+    "**Skull base team** (rhinology and neurosurgery) for intracranial disease [4].",
+    "**Radiation oncology** for unresectable residual disease [9]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic BOYS BLEED** (Otobrain mnemonic, not from the literature): Boy, Obstruction one side, Young (adolescent), Sphenopalatine origin; Bleeding, Leave the biopsy, Embolize, Endoscopic, Do an early MRI.",
+    "**Pearl:** residual internal carotid supply after embolization predicts blood loss, staged surgery and recurrence [4].",
+    "**Pearl:** small residual JNA may stay stable or shrink after puberty [9].",
+    "**Pitfall:** office biopsy of a vascular nasopharyngeal mass in a teenage boy.",
+    "**Pitfall:** calling an adult nasopharyngeal mass adenoids without a biopsy [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Direct puncture embolization** may outperform transarterial embolization [8].",
+    "**Molecular targets** (VEGF, Wnt/beta-catenin, androgen receptor) may support medical therapy and new staging [3].",
+    "**Evidence gap:** all JNA data are retrospective and small; no trial compares embolization techniques or radiotherapy with observation [8][9]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 14-year-old boy has 6 months of left nasal obstruction and three nosebleeds. CT shows a mass widening the left pterygopalatine fossa (UPMC II). Embolization then endoscopic resection; MRI at 3 months [4][8]. (Composite case.)",
+    "**Atypical:** a 46-year-old has bilateral nasal obstruction and a smooth nasopharyngeal mass. Biopsy shows lymphoid hyperplasia; HIV testing is positive [1]. (Composite case.)"
+   ]
+  }
+ ]
+}

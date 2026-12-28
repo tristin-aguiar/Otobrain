@@ -1,0 +1,334 @@
+{
+ "slug": "papillary-thyroid-carcinoma",
+ "name": "Papillary thyroid cancer",
+ "subsite": 8,
+ "subspecialty": "Head & neck",
+ "icd10": "C73",
+ "board_yield": "high",
+ "definition": "Papillary thyroid carcinoma, the most common thyroid cancer; usually indolent, driven by BRAF, RET or RAS alterations, staged by AJCC 8th edition with an age cutoff of 55, and increasingly managed with less surgery and less radioiodine.",
+ "refs": [
+  {
+   "key": "davies2014",
+   "pmid": "24557566",
+   "authors": "Davies L, Welch HG",
+   "title": "Current thyroid cancer trends in the United States",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2014,
+   "design": "SEER trend analysis, 1975 to 2009",
+   "level": "3",
+   "doi": "10.1001/jamaoto.2014.1",
+   "key_article": true
+  },
+  {
+   "key": "lim2017",
+   "pmid": "28362912",
+   "authors": "Lim H, Devesa SS, Sosa JA, et al",
+   "title": "Trends in Thyroid Cancer Incidence and Mortality in the United States, 1974-2013",
+   "journal": "JAMA",
+   "year": 2017,
+   "design": "SEER-9 registry analysis, 77,276 patients",
+   "level": "3",
+   "doi": "10.1001/jama.2017.2719",
+   "key_article": true
+  },
+  {
+   "key": "tcga2014",
+   "pmid": "25417114",
+   "authors": "Cancer Genome Atlas Research Network",
+   "title": "Integrated genomic characterization of papillary thyroid carcinoma",
+   "journal": "Cell",
+   "year": 2014,
+   "design": "Genomic characterization, 496 tumors (TCGA)",
+   "level": "3",
+   "doi": "10.1016/j.cell.2014.09.050"
+  },
+  {
+   "key": "xing2013",
+   "pmid": "23571588",
+   "authors": "Xing M, Alzahrani AS, Carson KA, et al",
+   "title": "Association between BRAF V600E mutation and mortality in patients with papillary thyroid cancer",
+   "journal": "JAMA",
+   "year": 2013,
+   "design": "Multicenter retrospective cohort, 1,849 patients",
+   "level": "3",
+   "doi": "10.1001/jama.2013.3190",
+   "key_article": true
+  },
+  {
+   "key": "liu2017",
+   "pmid": "27581851",
+   "authors": "Liu R, Bishop J, Zhu G, et al",
+   "title": "Mortality Risk Stratification by Combining BRAF V600E and TERT Promoter Mutations in Papillary Thyroid Cancer: Genetic Duet of BRAF and TERT Promoter Mutations in Thyroid Cancer Mortality",
+   "journal": "JAMA Oncol",
+   "year": 2017,
+   "design": "Genetic-clinical cohort, 1,051 patients",
+   "level": "3",
+   "doi": "10.1001/jamaoncol.2016.3288",
+   "key_article": true
+  },
+  {
+   "key": "nikiforov2016",
+   "pmid": "27078145",
+   "authors": "Nikiforov YE, Seethala RR, Tallini G, et al",
+   "title": "Nomenclature Revision for Encapsulated Follicular Variant of Papillary Thyroid Carcinoma: A Paradigm Shift to Reduce Overtreatment of Indolent Tumors",
+   "journal": "JAMA Oncol",
+   "year": 2016,
+   "design": "International multidisciplinary cohort and consensus, 210 patients",
+   "level": "3",
+   "doi": "10.1001/jamaoncol.2016.0386",
+   "key_article": true
+  },
+  {
+   "key": "baloch2022",
+   "pmid": "35288841",
+   "authors": "Baloch ZW, Asa SL, Barletta JA, et al",
+   "title": "Overview of the 2022 WHO Classification of Thyroid Neoplasms",
+   "journal": "Endocr Pathol",
+   "year": 2022,
+   "design": "WHO 2022 classification overview",
+   "level": "5",
+   "doi": "10.1007/s12022-022-09707-3"
+  },
+  {
+   "key": "haugen2016",
+   "pmid": "26462967",
+   "authors": "Haugen BR, Alexander EK, Bible KC, et al",
+   "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+   "journal": "Thyroid",
+   "year": 2016,
+   "design": "ATA clinical practice guideline",
+   "level": "Guideline",
+   "doi": "10.1089/thy.2015.0020",
+   "key_article": true
+  },
+  {
+   "key": "perrier2018",
+   "pmid": "29092098",
+   "authors": "Perrier ND, Brierley JD, Tuttle RM",
+   "title": "Differentiated and anaplastic thyroid carcinoma: Major changes in the American Joint Committee on Cancer eighth edition cancer staging manual",
+   "journal": "CA Cancer J Clin",
+   "year": 2018,
+   "design": "AJCC 8th edition staging review",
+   "level": "5",
+   "doi": "10.3322/caac.21439",
+   "key_article": true
+  },
+  {
+   "key": "tam2018",
+   "pmid": "30141373",
+   "authors": "Tam S, Boonsripitayanon M, Amit M, et al",
+   "title": "Survival in Differentiated Thyroid Cancer: Comparing the AJCC Cancer Staging Seventh and Eighth Editions",
+   "journal": "Thyroid",
+   "year": 2018,
+   "design": "Single-center cohort comparing AJCC 7th and 8th, 2,579 patients",
+   "level": "3",
+   "doi": "10.1089/thy.2017.0572"
+  },
+  {
+   "key": "ghaznavi2018",
+   "pmid": "29897011",
+   "authors": "Ghaznavi SA, Ganly I, Shaha AR, et al",
+   "title": "Using the American Thyroid Association Risk-Stratification System to Refine and Individualize the American Joint Committee on Cancer Eighth Edition Disease-Specific Survival Estimates in Differentiated Thyroid Cancer",
+   "journal": "Thyroid",
+   "year": 2018,
+   "design": "Registry cohort, 4,881 patients under 55",
+   "level": "3",
+   "doi": "10.1089/thy.2018.0186"
+  },
+  {
+   "key": "adam2014",
+   "pmid": "25203876",
+   "authors": "Adam MA, Pura J, Gu L, et al",
+   "title": "Extent of surgery for papillary thyroid cancer is not associated with survival: an analysis of 61,775 patients",
+   "journal": "Ann Surg",
+   "year": 2014,
+   "design": "National Cancer Database cohort, 61,775 patients",
+   "level": "3",
+   "doi": "10.1097/SLA.0000000000000925",
+   "key_article": true
+  },
+  {
+   "key": "leboulleux2022",
+   "pmid": "35263518",
+   "authors": "Leboulleux S, Bournaud C, Chougnet CN, et al",
+   "title": "Thyroidectomy without Radioiodine in Patients with Low-Risk Thyroid Cancer",
+   "journal": "N Engl J Med",
+   "year": 2022,
+   "design": "Phase 3 noninferiority RCT (ESTIMABL2), 730 evaluable patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa2111953",
+   "key_article": true
+  },
+  {
+   "key": "mallick2012",
+   "pmid": "22551128",
+   "authors": "Mallick U, Harmer C, Yap B, et al",
+   "title": "Ablation with low-dose radioiodine and thyrotropin alfa in thyroid cancer",
+   "journal": "N Engl J Med",
+   "year": 2012,
+   "design": "Noninferiority RCT (HiLo), 438 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1109589"
+  },
+  {
+   "key": "cho2019",
+   "pmid": "31368412",
+   "authors": "Cho SJ, Suh CH, Baek JH, et al",
+   "title": "Active Surveillance for Small Papillary Thyroid Cancer: A Systematic Review and Meta-Analysis",
+   "journal": "Thyroid",
+   "year": 2019,
+   "design": "Systematic review and meta-analysis",
+   "level": "2",
+   "doi": "10.1089/thy.2019.0159",
+   "key_article": true
+  },
+  {
+   "key": "ito2014",
+   "pmid": "24001104",
+   "authors": "Ito Y, Miyauchi A, Kihara M, et al",
+   "title": "Patient age is significantly related to the progression of papillary microcarcinoma of the thyroid under observation",
+   "journal": "Thyroid",
+   "year": 2014,
+   "design": "Observational cohort, 1,235 patients under surveillance",
+   "level": "3",
+   "doi": "10.1089/thy.2013.0367",
+   "key_article": true
+  },
+  {
+   "key": "koshkina2020",
+   "pmid": "32297926",
+   "authors": "Koshkina A, Fazelzad R, Sugitani I, et al",
+   "title": "Association of Patient Age With Progression of Low-risk Papillary Thyroid Carcinoma Under Active Surveillance: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2020,
+   "design": "Systematic review and meta-analysis, 5 studies",
+   "level": "2",
+   "doi": "10.1001/jamaoto.2020.0368"
+  },
+  {
+   "key": "vandijk2022",
+   "pmid": "35142816",
+   "authors": "van Dijk SPJ, Coerts HI, Gunput STG, et al",
+   "title": "Assessment of Radiofrequency Ablation for Papillary Microcarcinoma of the Thyroid: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Otolaryngol Head Neck Surg",
+   "year": 2022,
+   "design": "Systematic review and meta-analysis, 1,770 patients",
+   "level": "3",
+   "doi": "10.1001/jamaoto.2021.4381"
+  },
+  {
+   "key": "schlumberger2015",
+   "pmid": "25671254",
+   "authors": "Schlumberger M, Tahara M, Wirth LJ, et al",
+   "title": "Lenvatinib versus placebo in radioiodine-refractory thyroid cancer",
+   "journal": "N Engl J Med",
+   "year": 2015,
+   "design": "Phase 3 RCT (SELECT), 392 patients",
+   "level": "2",
+   "doi": "10.1056/NEJMoa1406470",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Incidence:** US thyroid cancer incidence nearly tripled from 4.9 to 14.3 per 100,000 (1975 to 2009), almost entirely papillary thyroid carcinoma (PTC), while mortality stayed about 0.5 per 100,000; the rise in women was almost 4 times that in men [1].",
+    "**Overdiagnosis and true increase:** most of the rise is small cancers found on imaging, but distant-stage PTC incidence and incidence-based mortality also rose (mortality 1.1% per year, 2.9% per year for distant PTC) [2].",
+    "**Risk factors (standard teaching):** childhood radiation exposure, family history of thyroid cancer, and familial syndromes (FAP, Cowden, Carney complex)."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular:** PTC is driven by MAPK pathway alterations, mainly BRAF V600E and RET fusions, with RAS in follicular-patterned tumors; genomic study left only 3.5% without a known driver [3].",
+    "**BRAF and TERT:** PTC-specific mortality was 0.6% with neither mutation, 2.4% with BRAF V600E alone, 6.3% with TERT promoter alone and 22.7% with both [5].",
+    "**WHO 2022:** PTC subtypes (classic, tall cell, hobnail, columnar and others) are the BRAF-like group; invasive encapsulated follicular variant PTC and follicular carcinoma are RAS-like; papillary microcarcinoma is no longer a subtype and is subtyped like larger tumors [7].",
+    "**NIFTP:** noninvasive encapsulated follicular variant was renamed noninvasive follicular thyroid neoplasm with papillary-like nuclear features; all 109 such patients were disease-free at a median 13 years, most after lobectomy alone [6].",
+    "**Histology (standard teaching):** papillae, psammoma bodies, and nuclear features (grooves, pseudoinclusions, optically clear 'Orphan Annie' nuclei); spreads by lymphatics to central (VI) then lateral nodes."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**Typical (standard teaching):** painless thyroid nodule found on exam or incidentally on imaging; euthyroid.",
+    "**Nodes:** a lateral neck node can be the first sign, sometimes cystic in young adults (standard teaching).",
+    "**Red flags (standard teaching):** hoarseness (recurrent laryngeal nerve), dysphagia, hemoptysis, stridor, fixed mass or rapid growth."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Other thyroid nodules:** benign follicular nodular disease, follicular adenoma, NIFTP, follicular carcinoma, medullary carcinoma [7].",
+    "**Cystic lateral neck mass in an adult:** metastatic PTC or HPV-positive oropharyngeal cancer before branchial cleft cyst (standard teaching)."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Ultrasound of thyroid and neck nodes, TSH, FNA** reported by Bethesda; preoperative laryngeal exam if voice change or extensive disease [8].",
+    "**Cross-sectional imaging (CT with contrast or MRI)** for fixed, bulky or invasive disease [8].",
+    "**AJCC 8th stage groups, under 55:** stage I without distant metastasis, stage II with distant metastasis [9].",
+    "**AJCC 8th stage groups, 55 or older:** I T1-T2 N0/NX; II T1-T2 N1, or T3a (over 4 cm, confined) any N, or T3b (gross invasion of strap muscles only); III T4a (subcutaneous tissue, larynx, trachea, esophagus or recurrent laryngeal nerve); IVA T4b (prevertebral fascia, encased carotid or internal jugular); IVB M1 [9].",
+    "**T and N detail (table from the AJCC manual, check against the source):** T1a 1 cm or less, T1b over 1 to 2 cm, T2 over 2 to 4 cm, all confined to the thyroid; minor microscopic extrathyroidal extension no longer upstages; N1a levels VI or VII, N1b lateral (I to V) or retropharyngeal [9].",
+    "**Stage shift:** with the age cutoff raised to 55, stage I to II rose from 67% to 95% of patients and 10-year disease-specific survival for stage II fell to 88.3% [10].",
+    "**ATA risk of recurrence** (low, intermediate, high) is separate from AJCC stage [8]; combined with stage it refines survival under 55 (10-year disease-specific survival 100% for stage I low risk vs 61% for stage II high risk aged 45 to 55) [11]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Low-risk microcarcinoma (1 cm or less, no nodes, extension or invasion of nerve or trachea): offer active surveillance as an alternative to surgery [8][15]. Evidence: level 2.",
+    "**Step 2.** Tumor 1 to 4 cm without nodes or extension: lobectomy or total thyroidectomy [8]; extent of surgery did not change survival [12]. Evidence: level 3.",
+    "**Step 3.** Over 4 cm, gross extrathyroidal extension, clinical nodes or distant metastasis: total thyroidectomy with therapeutic neck dissection of involved compartments [8]. Evidence: guideline.",
+    "**Step 4.** After surgery, assign ATA risk and decide on radioiodine: none for most low-risk patients [13]; adjuvant for intermediate; treatment for high risk [8]. Evidence: level 2.",
+    "**Step 5.** TSH suppression and surveillance with ultrasound and thyroglobulin, tailored to response to therapy [8]. Evidence: guideline.",
+    "**Step 6.** Progressive radioiodine-refractory disease: multikinase or targeted therapy [19]. Evidence: level 2."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Extent of surgery:** in 61,775 patients with 1 to 4 cm PTC, total thyroidectomy and lobectomy gave similar survival (HR 0.96) [12].",
+    "**Radioiodine in low-risk disease (ESTIMABL2):** no radioiodine was noninferior to 1.1 GBq ablation; 95.6% vs 95.9% event-free at 3 years [13].",
+    "**Ablation dose (HiLo):** 1.1 GBq (30 mCi) matched 3.7 GBq (100 mCi) (ablation success 85.0% vs 88.9%) with fewer adverse events (21% vs 33%) and fewer hospital stays of 3 days or more [14].",
+    "**Active surveillance:** pooled 5-year growth of 3 mm or more 5.3% and new nodal metastasis 1.6% [15]; no distant metastasis or deaths among 1,235 patients observed [16]; younger patients progress more often [17].",
+    "**Radiofrequency ablation of microcarcinoma:** complete disappearance 79%, progression 1.5%, 3 major complications in 1,770 patients [18].",
+    "**Radioiodine-refractory disease (SELECT):** lenvatinib 24 mg daily: PFS 18.3 vs 3.6 months, response 64.8%; hypertension in 67.8% [19].",
+    "**Levothyroxine (standard practice):** TSH goal by risk, for example 0.5 to 2 mU/L for low risk with excellent response and below 0.1 mU/L for structural disease."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Endocrinology** (radioiodine, TSH goals, thyroglobulin follow-up), **nuclear medicine**, **pathology** (subtype, NIFTP, molecular), and **medical oncology** for refractory disease [8].",
+    "**Speech pathology** for voice change after surgery; **genetics** for familial cases (standard practice)."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic PAPILLARY** (Otobrain mnemonic, not from the literature): Psammoma bodies, Age 55 decides stage, Painless nodule, Indolent mostly, Lymph nodes common, Lobectomy is often enough, Ablation only when needed, RET and RAS and BRAF, Young people grow more on surveillance.",
+    "**Pearl:** under 55, distant metastasis is still only stage II [9].",
+    "**Pearl:** BRAF plus TERT promoter mutations mark the highest-risk PTC [5].",
+    "**Pitfall:** sending a NIFTP patient for completion thyroidectomy and radioiodine [6].",
+    "**Pitfall:** skipping a lateral neck ultrasound before surgery; missed nodes drive persistent disease."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**De-escalation:** no radioiodine for low-risk disease [13], lobectomy for 1 to 4 cm tumors [12], and active surveillance or ablation for microcarcinoma [18].",
+    "**Molecular risk:** BRAF V600E was linked to higher PTC mortality (5.3% vs 1.1%) but not independently of tumor features [4].",
+    "**Evidence gap:** extent-of-surgery data are observational [12]; long-term surveillance data come mostly from Japan [16]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 38-year-old woman has a 1.8 cm nodule, Bethesda VI, no nodes on ultrasound. Lobectomy shows classic PTC, pT1b N0 (stage I), ATA low risk: levothyroxine only if needed, no radioiodine [12][13]. (Composite case.)",
+    "**Atypical:** a 67-year-old man has a 3 cm PTC with gross tracheal invasion and lateral nodes. Total thyroidectomy with tracheal shave, central and lateral neck dissection: T4a N1b, stage III; radioiodine therapy [9][8]. (Composite case.)"
+   ]
+  }
+ ]
+}

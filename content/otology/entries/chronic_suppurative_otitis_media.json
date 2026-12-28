@@ -1,0 +1,260 @@
+{
+ "slug": "chronic-suppurative-otitis-media",
+ "name": "Chronic suppurative otitis media",
+ "subspecialty": "Otology",
+ "icd10": "H66.3",
+ "board_yield": "high",
+ "definition": "Chronic infection of the middle ear and mastoid with persistent or recurrent otorrhea through a tympanic membrane perforation, usually with conductive hearing loss.",
+ "refs": [
+  {
+   "key": "sp_csom",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554592/",
+   "authors": "Jeyakumar A, Sutton AE",
+   "title": "Chronic Suppurative Otitis",
+   "journal": "StatPearls",
+   "year": 2026,
+   "design": "Narrative review",
+   "level": "5"
+  },
+  {
+   "key": "brennan2025",
+   "pmid": "40484407",
+   "doi": "10.1002/14651858.CD013051.pub3",
+   "authors": "Brennan-Jones CG, Head K, Chong LY, et al",
+   "title": "Topical antibiotics for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 18 RCTs (1,783 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "chong2025t",
+   "pmid": "40484402",
+   "doi": "10.1002/14651858.CD013053.pub3",
+   "authors": "Chong LY, Head K, Webster KE, et al",
+   "title": "Topical versus systemic antibiotics for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 6 RCTs (445 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "chong2025s",
+   "pmid": "40484405",
+   "doi": "10.1002/14651858.CD013052.pub3",
+   "authors": "Chong LY, Head K, Webster KE, et al",
+   "title": "Systemic antibiotics for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 21 RCTs (2,525 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "head2025a",
+   "pmid": "40484403",
+   "doi": "10.1002/14651858.CD013055.pub3",
+   "authors": "Head K, Chong LY, Bhutta MF, et al",
+   "title": "Topical antiseptics for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 6 RCTs",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "cochrane2025ab",
+   "pmid": "40484400",
+   "doi": "10.1002/14651858.CD013056.pub3",
+   "authors": "Head K, Chong LY, Bhutta MF, et al",
+   "title": "Antibiotics versus topical antiseptics for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 15 RCTs (2,371 participants)",
+   "level": "1",
+   "key_article": true
+  },
+  {
+   "key": "brennan2025s",
+   "pmid": "40484406",
+   "doi": "10.1002/14651858.CD013054.pub3",
+   "authors": "Brennan-Jones CG, Head K, Chong LY, et al",
+   "title": "Topical antibiotics with steroids for chronic suppurative otitis media",
+   "journal": "Cochrane Database Syst Rev",
+   "year": 2025,
+   "design": "Cochrane review, 19 RCTs (at least 2,044 participants)",
+   "level": "1"
+  },
+  {
+   "key": "onifade2025",
+   "pmid": "40178730",
+   "doi": "10.1007/s44197-025-00396-9",
+   "authors": "Onifade A, Katolo HW, Mookerjee S, et al",
+   "title": "Epidemiology of Chronic Suppurative Otitis Media: Systematic Review To Estimate Global Prevalence",
+   "journal": "J Epidemiol Glob Health",
+   "year": 2025,
+   "design": "Systematic review, 29 cross-sectional studies",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "monasta2012",
+   "pmid": "22558393",
+   "doi": "10.1371/journal.pone.0036226",
+   "authors": "Monasta L, Ronfani L, Marchetti F, et al",
+   "title": "Burden of disease caused by otitis media: systematic review and global estimates",
+   "journal": "PLoS One",
+   "year": 2012,
+   "design": "Systematic review, 114 papers",
+   "level": "3"
+  },
+  {
+   "key": "jalali2017",
+   "pmid": "27933630",
+   "doi": "10.1002/lary.26451",
+   "authors": "Jalali MM, Motasaddi M, Kouhi A, et al",
+   "title": "Comparison of cartilage with temporalis fascia tympanoplasty: A meta-analysis of comparative studies",
+   "journal": "Laryngoscope",
+   "year": 2017,
+   "design": "Meta-analysis, 37 studies (3,606 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "gkrinia2024",
+   "pmid": "38415937",
+   "doi": "10.1002/lary.31365",
+   "authors": "Gkrinia E, Ntziovara AM, Brotis AG, et al",
+   "title": "Endoscopic Versus Microscopic Tympanoplasty: A Systematic Review and Metanalysis",
+   "journal": "Laryngoscope",
+   "year": 2024,
+   "design": "Meta-analysis, 33 studies (2,646 patients)",
+   "level": "2",
+   "key_article": true
+  },
+  {
+   "key": "lingam2017",
+   "pmid": "28195998",
+   "doi": "10.1097/MAO.0000000000001353",
+   "authors": "Lingam RK, Bassett P",
+   "title": "A Meta-Analysis on the Diagnostic Performance of Non-Echoplanar Diffusion-Weighted Imaging in Detecting Middle Ear Cholesteatoma: 10 Years On",
+   "journal": "Otol Neurotol",
+   "year": 2017,
+   "design": "Diagnostic meta-analysis, 26 studies (1,152 episodes)",
+   "level": "2",
+   "key_article": true
+  }
+ ],
+ "sections": [
+  {
+   "title": "Epidemiology",
+   "lines": [
+    "**Global prevalence:** pooled estimate 3.8%, about 297 million people; 85% live in low- and middle-income countries, 21.5% have bilateral disease and 62% (184 million) have disabling hearing loss [8].",
+    "**Incidence:** 4.76 new cases per 1,000 people a year, about 31 million cases, 22.6% in children under 5 [9].",
+    "**By setting:** about 1% to 3% in high-income countries; a leading cause of preventable hearing loss [1].",
+    "**Risk factors:** recurrent or undertreated AOM, overcrowding, malnutrition, smoke exposure, cleft palate, Down syndrome, immune deficiency and a parent with CSOM; higher rates in Indigenous populations including American Indian and Inuit children; no sex difference [1]."
+   ]
+  },
+  {
+   "title": "Pathophysiology",
+   "lines": [
+    "**Molecular and microbial:** usually polymicrobial (P aeruginosa, S aureus, Proteus, Klebsiella, anaerobes, sometimes fungi); biofilms protect bacteria from host defenses and antibiotics [1].",
+    "**Cellular:** T cell mediated granulation tissue, squamous metaplasia of the ciliated mucosa, goblet cell hyperplasia and lymphoplasmacytic infiltrate with fibrosis [1].",
+    "**Tissue:** a persistent perforation lets canal bacteria and water reach the middle ear; Eustachian tube dysfunction keeps the mucosa edematous and stops healing [1].",
+    "**Organ:** enzymes and inflammation erode the ossicles (conductive loss); spread to the mastoid, labyrinth or skull base causes mastoiditis, sensorineural loss or intracranial infection [1].",
+    "**Types:** tubotympanic (central perforation, low complication risk) vs atticoantral (attic and posterosuperior, linked to cholesteatoma, \"danger\" type) [1]."
+   ]
+  },
+  {
+   "title": "Presenting findings",
+   "lines": [
+    "**History:** painless, often foul otorrhea, classically lasting more than 6 weeks, worse after water exposure; progressive hearing loss; in children, speech delay or inattention [1].",
+    "**Exam:** perforation (central or marginal) with mucopus, edematous mucosa, granulation tissue or an aural polyp; Rinne negative and Weber to the affected ear [1].",
+    "**Red flags:** severe pain, headache, vertigo or nystagmus, facial weakness, postauricular swelling, fever, neck stiffness, bleeding or a marginal or attic perforation (cholesteatoma) [1]."
+   ]
+  },
+  {
+   "title": "Differential diagnosis",
+   "lines": [
+    "**Cholesteatoma:** keratin debris, attic or marginal defect; needs surgery [1].",
+    "**Otitis externa, including necrotizing otitis externa:** intact drum; diabetic or immunocompromised patient with severe pain or cranial neuropathy [1].",
+    "**AOM with perforation:** sudden onset, self-limited [1].",
+    "**Tuberculous otitis, granulomatosis with polyangiitis, sarcoidosis:** multiple perforations, pale granulations, hearing loss out of proportion [1].",
+    "**Squamous cell carcinoma:** bleeding, friable tissue, pain, refractory disease; biopsy [1].",
+    "**Foreign body:** unilateral otorrhea in a child [1]."
+   ]
+  },
+  {
+   "title": "Complete workup",
+   "lines": [
+    "**Otomicroscopy after suction:** confirms perforation and looks for cholesteatoma; diagnosis is clinical [1].",
+    "**Culture:** for refractory, recurrent or complicated disease [1].",
+    "**Audiometry:** pure-tone audiometry in every patient; tympanometry is flat with large volume [1].",
+    "**HRCT temporal bone:** for surgical planning or suspected complications (ossicular erosion, tegmen, mastoid) [1].",
+    "**MRI with non-EPI DWI:** for suspected cholesteatoma or intracranial spread; pooled sensitivity 91% and specificity 92% for cholesteatoma [12][1].",
+    "**Labs:** CBC and inflammatory markers only for suspected complications [1]."
+   ]
+  },
+  {
+   "title": "Clinical decision-making pathway",
+   "lines": [
+    "**Step 1.** Clean the ear and look for cholesteatoma or complications; if present, image and refer [1]. Evidence: level 5.",
+    "**Step 2.** Uncomplicated CSOM: aural toilet plus topical quinolone drops [2][3]. Evidence: level 1, low certainty.",
+    "**Step 3.** Still draining at 2 to 4 weeks: culture, repeat microscopic cleaning, treat granulation tissue, review adherence [1]. Evidence: level 5.",
+    "**Step 4.** Systemic antibiotics only for complications or failure of topical therapy [1][4]. Evidence: level 1 to 5.",
+    "**Step 5.** Persistent otorrhea after 4 to 6 weeks of treatment, a nonhealing perforation, cholesteatoma or conductive loss: tympanoplasty with or without mastoidectomy [1]. Evidence: level 5."
+   ]
+  },
+  {
+   "title": "Treatment",
+   "lines": [
+    "**Topical quinolone vs placebo (with aural toilet):** 84% vs 12% dry at 1 to 2 weeks (RR 6.74), from 1 small trial [2]. Evidence: level 1, very low certainty.",
+    "**Topical vs oral ciprofloxacin:** topical drops dried more ears at 1 to 2 weeks (RR 1.50) [3]. Evidence: level 1, low certainty.",
+    "**Adding oral ciprofloxacin to drops:** little or no added benefit (RR 1.05) [4]. Evidence: level 1, low certainty.",
+    "**Quinolone vs boric acid drops:** quinolones likely dry more ears at 2 weeks (RR 1.86; NNT 4) [6]. Evidence: level 1, moderate certainty.",
+    "**Antiseptics (acetic acid, boric acid, povidone-iodine):** an option where antibiotics are unavailable; effect very uncertain [5][1].",
+    "**Aminoglycoside drops:** cheaper but ototoxic through a perforation; avoid when a quinolone is available [1].",
+    "**Steroid combinations:** commonly used, but the added value of a steroid is uncertain [7]. Granulation tissue: topical steroid drops or silver nitrate cautery [1].",
+    "**Tympanoplasty:** cartilage grafts take more often than temporalis fascia (92% vs 82%; NNT 11) with similar hearing [10]. Endoscopic and microscopic tympanoplasty have similar graft success; endoscopic has fewer wound infections and shorter surgery [11].",
+    "**Hearing rehabilitation:** air- or bone-conduction aids when surgery is not possible; keep the ear dry [1]."
+   ]
+  },
+  {
+   "title": "Consultations and multidisciplinary care",
+   "lines": [
+    "**Otolaryngology:** microscopic cleaning, refractory disease, cholesteatoma, surgery [1].",
+    "**Audiology:** baseline and follow-up hearing, aids or bone-conduction devices [1].",
+    "**Infectious disease, neurosurgery, neurology:** meningitis, brain abscess, sigmoid sinus thrombosis [1].",
+    "**Radiology and primary care:** imaging review; treat allergy, recurrent URI and immune deficiency [1]."
+   ]
+  },
+  {
+   "title": "Teaching pearls and practical tips",
+   "lines": [
+    "**Mnemonic DRAIN** (Otobrain mnemonic, not from the literature): Dry mop and suction first, Rule out cholesteatoma, Apply quinolone drops, Image if complicated, No aminoglycosides through a hole.",
+    "**Pearl:** drops beat oral antibiotics, but only reach the middle ear if the canal is cleaned first [3][1].",
+    "**Pearl:** a marginal or attic perforation means cholesteatoma until proven otherwise [1].",
+    "**Pitfall:** refractory otorrhea with bleeding or pain in an older adult may be carcinoma; biopsy [1].",
+    "**Pitfall:** labelling all chronic drainage CSOM without seeing the drum [1]."
+   ]
+  },
+  {
+   "title": "Current research and recent advances",
+   "lines": [
+    "**Updated Cochrane suite (2025):** most CSOM trials are small with high risk of bias; certainty is low to very low, and no trial reported quality of life [2][3].",
+    "**Burden re-estimated:** 297 million affected, largely in low- and middle-income countries [8].",
+    "**Endoscopic ear surgery:** comparable results with less morbidity [11].",
+    "**Evidence gap:** few trials report outcomes past 4 weeks, hearing or ototoxicity, so long-term drop safety and the best antiseptic are unknown [2][5]."
+   ]
+  },
+  {
+   "title": "Clinical examples",
+   "lines": [
+    "**Typical:** a 9-year-old has 3 months of painless left otorrhea after swimming and mild hearing loss. Suction shows a dry-edged central perforation with mucopus. Ciprofloxacin drops and cleaning dry the ear; tympanoplasty is planned [1][10]. (Composite case.)",
+    "**Atypical:** a 45-year-old with lifelong draining ear develops headache, fever and vertigo. Exam shows an attic defect with keratin; MRI DWI shows cholesteatoma and a temporal lobe abscess. He needs IV antibiotics, neurosurgery and mastoidectomy [1][12]. (Composite case.)"
+   ]
+  }
+ ]
+}
