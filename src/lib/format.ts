@@ -6,6 +6,17 @@ export type Section = { title: string; lines: string[] };
 export type Block = { title: string; body: string };
 export type QA = { q: string; a: string };
 
+// Split on Windows (\r\n), old Mac (\r) and Unix (\n) line endings.
+export function splitLines(text: string): string[] {
+  return text.replace(/\r\n?/g, "\n").split("\n");
+}
+
+function asStringList(v: unknown): string[] {
+  if (v == null) return [];
+  if (Array.isArray(v)) return v.map((x) => String(x));
+  return splitLines(String(v));
+}
+
 export function slugify(s: string) {
   return s
     .toLowerCase()
@@ -18,17 +29,25 @@ export function slugify(s: string) {
 
 // One item per line; blank lines and leading "- " or "1. " are dropped.
 export function parseLines(text: string): string[] {
-  return text
-    .split(/\r?\n/)
+  return splitLines(text)
     .map((l) => l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, "").trim())
     .filter(Boolean);
 }
-export const linesToText = (v: string[] | null | undefined) => (v || []).join("\n");
+export const linesToText = (v: string[] | string | null | undefined) => asStringList(v).join("\n");
+
+// Formatted library text: keep blank lines, bullets and headings as written.
+export function parseRich(text: string): string[] {
+  const lines = splitLines(text).map((l) => l.replace(/\s+$/, ""));
+  while (lines.length && !lines[0].trim()) lines.shift();
+  while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
+  return lines;
+}
+export const richToText = (v: string[] | string | null | undefined) => asStringList(v).join("\n");
 
 // "## Heading" starts a section; the lines under it are its bullet points.
 export function parseSections(text: string): Section[] {
   const out: Section[] = [];
-  for (const raw of text.split(/\r?\n/)) {
+  for (const raw of splitLines(text)) {
     const line = raw.trim();
     if (!line) continue;
     const h = line.match(/^#{1,3}\s+(.*)$/);
@@ -55,7 +74,7 @@ export const blocksToText = (v: Block[] | null | undefined) => (v || []).map((b)
 // Lines starting "Q:" and "A:".
 export function parseQA(text: string): QA[] {
   const out: QA[] = [];
-  for (const raw of text.split(/\r?\n/)) {
+  for (const raw of splitLines(text)) {
     const line = raw.trim();
     const q = line.match(/^Q[:.)]\s*(.*)$/i);
     const a = line.match(/^A[:.)]\s*(.*)$/i);
@@ -73,8 +92,7 @@ export const qaToText = (v: QA[] | null | undefined) => (v || []).map((x) => `Q:
 
 // Pipe-separated rows, e.g. "Name | 2019 | Takeaway | https://…".
 export function parseRows(text: string, keys: string[]): Record<string, string>[] {
-  return text
-    .split(/\r?\n/)
+  return splitLines(text)
     .map((l) => l.trim())
     .filter(Boolean)
     .map((l) => {
@@ -86,6 +104,44 @@ export function parseRows(text: string, keys: string[]): Record<string, string>[
 }
 export const rowsToText = (v: Record<string, string>[] | null | undefined, keys: string[]) =>
   (v || []).map((r) => keys.map((k) => r[k] || "").join(" | ").replace(/(\s\|\s)+$/, "")).join("\n");
+
+// Editor textarea value for a stored library field. Arrays must join with
+// newlines: String(array) comma-joins them and a later save collapses the list.
+export function fieldValueToText(type: string, value: unknown, rowKeys: string[] = []): string {
+  if (value == null) return "";
+  switch (type) {
+    case "lines": return linesToText(value as string[] | string);
+    case "rich": return richToText(value as string[] | string);
+    case "sections": return sectionsToText(value as Section[]);
+    case "blocks": return blocksToText(value as Block[]);
+    case "qa": return qaToText(value as QA[]);
+    case "rows": return rowsToText(value as Record<string, string>[], rowKeys);
+    case "textarea":
+      return Array.isArray(value) ? richToText(value as string[]) : splitLines(String(value)).join("\n");
+    default:
+      if (Array.isArray(value)) return value.map(String).join("\n");
+      return String(value);
+  }
+}
+
+// Stored library field value parsed from editor or import text.
+export function textToFieldValue(type: string, text: string, rowKeys: string[] = []): unknown {
+  switch (type) {
+    case "lines": return parseLines(text);
+    case "rich": return parseRich(text);
+    case "sections": return parseSections(text).filter((s) => s.lines.some((l) => l.trim()));
+    case "blocks": return parseBlocks(text).filter((b) => b.body.trim());
+    case "qa": return parseQA(text);
+    case "rows": return parseRows(text, rowKeys).filter((r) => Object.values(r).some(Boolean));
+    case "textarea": {
+      const normalized = splitLines(text).join("\n").trim();
+      return normalized || null;
+    }
+    case "subsite": return text ? Number(text) : null;
+    case "date": return text || null;
+    default: return text.trim() || null;
+  }
+}
 
 // Minimal, safe Markdown for posts: ## headings, - bullets, paragraphs,
 // **bold** and [links](https://…). Returns plain data; React renders it.
@@ -99,7 +155,7 @@ export function parseMarkdown(md: string): MdNode[] {
     if (para.length) out.push({ t: "p", text: para.join(" ") });
     para = [];
   };
-  for (const raw of md.split(/\r?\n/)) {
+  for (const raw of splitLines(md)) {
     const line = raw.trim();
     if (!line) { flush(); continue; }
     if (line.startsWith("### ")) { flush(); out.push({ t: "h3", text: line.slice(4) }); continue; }

@@ -88,6 +88,7 @@ Do not delete those branches until their files are on `main`.
 ## Unfinished and known problems
 
 - All 45 pathology entries, 10 basic science topics and 552 cards are waiting for Tristin's review.
+- Opening a consult guide in the editor and saving it used to collapse each formatted section into one comma-joined line (the page then showed `.,- ` between bullets). That save path is fixed. A guide that was already saved that way stays collapsed until its original Markdown is imported again with Update, or the line breaks are restored in the editor. Do not change live guide rows without Tristin's approval.
 - The peritonsillar, retropharyngeal and parapharyngeal abscess guides are published and tagged Routine. The urgency needs a clinical decision from Tristin.
 - Some cancer staging tables and three BPPV guideline numbers still need checking against the original sources.
 - Basic science topics still use the older, shorter format.

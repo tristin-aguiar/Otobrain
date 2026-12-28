@@ -11,10 +11,11 @@ npm ci
 npm run dev      # needs .env.local, see docs/HANDOFF.md
 npx tsc --noEmit
 npm run lint
+npm test
 npm run build
 ```
 
-There are no automated tests and no CI beyond Vercel's build. Run the type check, lint and build before opening a pull request.
+There is no CI beyond Vercel's build. Run the type check, lint, tests and build before opening a pull request.
 
 ## Rules
 
