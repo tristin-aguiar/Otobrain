@@ -72,7 +72,8 @@ async function sendEmail(to: string, n: Note) {
 
 async function sendPush(userId: string, n: Note) {
   if (!(await loadSecrets()).vapid) return 0;
-  const { data: subs } = await db.from("push_subscriptions").select("id, endpoint, p256dh, auth").eq("user_id", userId);
+  const { data: subs, error } = await db.from("push_subscriptions").select("id, endpoint, p256dh, auth").eq("user_id", userId);
+  if (error) throw error;
   let sent = 0;
   for (const s of subs ?? []) {
     try {
@@ -87,21 +88,24 @@ async function sendPush(userId: string, n: Note) {
 }
 
 async function settingsFor(userId: string) {
-  const { data } = await db.from("calendar_settings").select("email_reminders, push_reminders").eq("user_id", userId).maybeSingle();
+  const { data, error } = await db.from("calendar_settings").select("email_reminders, push_reminders").eq("user_id", userId).maybeSingle();
+  if (error) throw error;
   return { email: data?.email_reminders ?? true, push: data?.push_reminders ?? true };
 }
 
 async function runDue() {
   const now = new Date();
   const oldest = new Date(now.getTime() - 6 * 3600_000); // don't send reminders more than 6 hours late
-  const { data: due } = await db.from("calendar_items")
+  const { data: due, error: dueError } = await db.from("calendar_items")
     .select("id").is("reminded_at", null).eq("done", false)
     .lte("remind_at", now.toISOString()).gte("remind_at", oldest.toISOString()).limit(200);
+  if (dueError) throw dueError;
   if (!due?.length) return { due: 0 };
   // Claim the rows first so an overlapping run can't send them twice.
-  const { data: claimed } = await db.from("calendar_items")
+  const { data: claimed, error: claimError } = await db.from("calendar_items")
     .update({ reminded_at: now.toISOString() }).in("id", due.map((d) => d.id)).is("reminded_at", null)
     .select("id, user_id, kind, day, title, start_time, end_time");
+  if (claimError) throw claimError;
   let emails = 0, pushes = 0;
   const emailOf = new Map<string, string | null>();
   for (const i of (claimed ?? []) as Item[]) {

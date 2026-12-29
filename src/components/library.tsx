@@ -8,7 +8,7 @@ import CardList from "@/components/CardList";
 import { EntryCardsDropdown, ReferencesDropdown } from "@/components/EntryDropdowns";
 import { SourcesCard, SourceCheck, type Source, type Verification } from "@/components/EntrySources";
 import type { Flashcard } from "@/lib/flashcards";
-import { publishEntryCards } from "@/lib/study-actions";
+import { markEntryReviewed, publishEntryCards } from "@/lib/study-actions";
 import { ConsultGuideEntry } from "@/components/consult-guide";
 import { SectionJumpBar } from "@/components/SectionJumpBar";
 import ResourcesPanel, { resourceCount } from "@/components/Resources";
@@ -385,6 +385,11 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                     <Link role="tab" aria-selected={deep} href={qBase + "?d=deep" + (filter ? `&f=${encodeURIComponent(filter)}` : "")} className="btn btn-sm" style={deep ? {} : { background: "transparent", border: 0, color: "var(--muted2)" }}>Deep dive</Link>
                   </div>
                 )}
+                {isAdmin && itemType && level === "none" && (
+                  <form action={markEntryReviewed.bind(null, itemType, entry.id, qBase)}>
+                    <button className="btn btn-sm" type="submit" title="Records you as the reviewer today and sets a re-review date one year out">Mark reviewed by me</button>
+                  </form>
+                )}
                 {isAdmin && <Link className="btn btn-sm" href={`${qBase}/edit`}>Edit</Link>}
               </div>
             </div>
@@ -479,7 +484,12 @@ export async function LibraryEntry({ sectionKey, slug, filter, depth, tab }: { s
                   </ReferencesDropdown>
                 </>
               ) : itemType === "basic_science" ? (
-                <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
+                <>
+                  <EntryCardsDropdown cards={cards} deckKey={`${itemType}:${entry.id}`} label={entry[sec.titleField]} isAdmin={isAdmin} />
+                  {(sources.length > 0 || (entry.further_reading || []).length > 0) && (
+                    <SourcesCard sources={sources} further={entry.further_reading || []} />
+                  )}
+                </>
               ) : null}
               <Notes itemType={sec.noteType} itemId={entry.id} path={qBase} />
             </>

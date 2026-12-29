@@ -1,6 +1,6 @@
 # Otobrain handoff
 
-State of the product on 27 December 2026, for anyone, human or assistant, picking up the work. Rules for making changes are in [AGENTS.md](../AGENTS.md).
+State of the product on 29 December 2026, for anyone, human or assistant, picking up the work. Rules for making changes are in [AGENTS.md](../AGENTS.md).
 
 ## What it is
 
@@ -43,7 +43,7 @@ Reminder secrets are separate: the cron secret and push private key are in Supab
 | `src/lib/supabase/` | Database clients. They act as the signed-in user, so row-level security applies |
 | `src/middleware.ts` | Sends signed-out visitors to login |
 | `src/workers/transcribe.worker.ts` | Voice to text on the user's own device (Whisper). Audio goes to no speech service |
-| `supabase/migrations/` | Full database history, `0001` to `0019`. `0001` to `0018` are applied to the live database. `0019` adds optional consult-guide columns and must be run before importing a guide that uses the new opening sections |
+| `supabase/migrations/` | Full database history, `0001` to `0020`. `0001` to `0019` are applied to the live database. `0020` is not applied until Tristin approves it; reminders do not send without it |
 | `supabase/functions/send-reminders/` | Email and phone reminders |
 | `content/` | Source files that build the library content |
 
@@ -64,7 +64,7 @@ Supabase's own migration list starts at `0008`, because `0001` to `0007` were ru
 
 | Section | In the database | Published |
 |---|---|---|
-| Consult guides | 91 | 16 |
+| Consult guides | 90 | 6 |
 | Pathology | 45 | 0 |
 | Basic science | 10 | 0 |
 | Flashcards | 552 | 0 |
@@ -89,10 +89,11 @@ Do not delete those branches until their files are on `main`.
 
 - All 45 pathology entries, 10 basic science topics and 552 cards are waiting for Tristin's review.
 - Opening a consult guide in the editor and saving it used to collapse each formatted section into one comma-joined line (the page then showed `.,- ` between bullets). That save path is fixed. A guide that was already saved that way stays collapsed until its original Markdown is imported again with Update, or the line breaks are restored in the editor. Do not change live guide rows without Tristin's approval.
-- The peritonsillar, retropharyngeal and parapharyngeal abscess guides are published and tagged Routine. The urgency needs a clinical decision from Tristin.
+- The peritonsillar, retropharyngeal and parapharyngeal abscess guides are unpublished and tagged Routine. The urgency needs a clinical decision from Tristin.
 - Some cancer staging tables and three BPPV guideline numbers still need checking against the original sources.
 - Basic science topics still use the older, shorter format.
 - Vercel preview sites have crashed at startup, probably because the two Supabase variables are not set for the Preview environment. Production is fine.
+- Calendar and journal reminders have not been sending, because the job had no access to its tables. `0020` plus a redeploy of `send-reminders` fixes it.
 - Reminder emails need a Resend account and a verified domain. Phone notifications do not.
 - Recording and voice to text have not been confirmed on a real iPhone.
 - Calendar occasionally shows a saved item only after a reload. The journal avoids this by not sharing `(site)/loading.tsx`.
